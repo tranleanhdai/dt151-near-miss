@@ -1,0 +1,51 @@
+{
+  "created_utc": "2026-11-29T07:34:27.542843+00:00",
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "label": "upgrade_20261129_v1",
+  "files": [
+    {
+      "path": "experiments/near_miss_upgrade/decision.py",
+      "sha256": "146183c269c5cc3fd9170c9e29c210deeefa362dd5b646413e32fd526627d778"
+    },
+    {
+      "path": "experiments/near_miss_upgrade/benchmark.py",
+      "sha256": "1db6b9296e8ead3417a7a8cf778f55d434550678b8cb6d2ef76d550bd818c145"
+    },
+    {
+      "path": "experiments/paper_alignment/scenarios.py",
+      "sha256": "8ae56196bb221664cc4efc0755e102fdd166b8daea90873a19f695e7c87b3986"
+    },
+    {
+      "path": "scripts/run_near_miss_upgrade.py",
+      "sha256": "9e40b55a058b74fccc4d80a6836543f5ff4670ecc26799c871f2123e63061143"
+    },
+    {
+      "path": "experiments/configs/near_miss_upgrade_protocol.json",
+      "sha256": "88cd4d67cf7ebd01bdcba93430359294a4ed43613801487a11df8161127018bb"
+    },
+    {
+      "path": "experiments/near_miss_upgrade_results/upgrade_20261129_v1/cases.json",
+      "sha256": "564fd8a9713ddcb7e0b13fa98c3068ec76f44c36c14a5129b5f44ce41ce3a34d"
+    },
+    {
+      "path": "experiments/near_miss_upgrade_results/upgrade_20261129_v1/example.json",
+      "sha256": "af6ab87235f751ca113e6fec5e3fc5a7cfb242e38650f5d6f72de75864aa7c1c"
+    },
+    {
+      "path": "experiments/near_miss_upgrade_results/upgrade_20261129_v1/predictions.json",
+      "sha256": "6be58066164f00c6d9e4d1853cb4e6b73422e6599a4ac9b60fadf3b5df3be2de"
+    },
+    {
+      "path": "experiments/near_miss_upgrade_results/upgrade_20261129_v1/protocol.json",
+      "sha256": "88cd4d67cf7ebd01bdcba93430359294a4ed43613801487a11df8161127018bb"
+    },
+    {
+      "path": "experiments/near_miss_upgrade_results/upgrade_20261129_v1/report.md",
+      "sha256": "dc7ff80fe0c91a3025cb435abca22a388b7de7f5a8d3f606993640e3257dbf97"
+    },
+    {
+      "path": "experiments/near_miss_upgrade_results/upgrade_20261129_v1/summary.json",
+      "sha256": "3305070ab9bf9103a5ce83ee5e6ad674179eb19f60f07131687a73af2c50e2d1"
+    }
+  ]
+}

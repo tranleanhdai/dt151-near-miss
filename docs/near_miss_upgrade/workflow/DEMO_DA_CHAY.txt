@@ -1,0 +1,51 @@
+DT151 — QUY TRÌNH CĂN CỨ V2 | TÌNH HUỐNG GIẢ LẬP
+Đối chiếu dữ kiện có cấu trúc; không tự đọc hay xác thực log.
+
+BƯỚC 1 | add | Nguoi phan tich demo
+  E1 | Biên bản diễn tập | observation_focus = event | reviewed=True
+  Căn cứ: Giả lập một lần gửi nhầm tài liệu; đối tượng đang xét là sự kiện.
+  Kết luận: insufficient_information -> insufficient_information
+  Giải thích: Chưa xác nhận được tình trạng tác động thực tế.
+  Hỏi tiếp: Tác động bất lợi đáng kể đã xảy ra chưa? Nêu phạm vi và thời gian kiểm tra; không có log không có nghĩa là không có tác động.
+
+BƯỚC 2 | add | Nguoi phan tich demo
+  E2 | Lời khai người gửi | significant_impact_occurred = False | reviewed=False
+  Căn cứ: Người gửi nghĩ đã hủy; chưa đối chiếu căn cứ.
+  Kết luận: insufficient_information -> insufficient_information
+  Giải thích: Chưa xác nhận được tình trạng tác động thực tế.
+  Hỏi tiếp: Tác động bất lợi đáng kể đã xảy ra chưa? Nêu phạm vi và thời gian kiểm tra; không có log không có nghĩa là không có tác động.
+
+BƯỚC 3 | add | Nguoi phan tich demo
+  E3 | Kết quả rà soát diễn tập | significant_impact_occurred = False | reviewed=True
+  Căn cứ: Giả định kiểm tra đầy đủ hàng đợi và các đường gửi: chưa có bản sao ra ngoài.
+  Kết luận: insufficient_information -> insufficient_information
+  Giải thích: Chưa đủ căn cứ về mức tác động tiềm tàng.
+  Hỏi tiếp: Trong bối cảnh này, sự kiện có khả năng gây tác động đáng kể không? Nêu tài sản, đường gây hại và tiêu chí mức đáng kể.
+
+BƯỚC 4 | add | Nguoi phan tich demo
+  E4 | Tiêu chí diễn tập | significant_impact_possible = True | reviewed=True
+  Căn cứ: Giả định tài liệu nhạy cảm và có đường gửi ra ngoài; lộ tài liệu là tác động đáng kể.
+  Kết luận: insufficient_information -> near_miss
+  Giải thích: Có khả năng tác động đáng kể và có căn cứ cho thấy tác động đó chưa xảy ra.
+
+BƯỚC 5 | add | Nguoi phan tich demo
+  E5 | Nguồn báo cáo đến muộn | significant_impact_occurred = True | reviewed=False
+  Căn cứ: Nguồn thứ hai khai báo đã truyền ra ngoài trong cùng phạm vi; cần đối chiếu.
+  Kết luận: near_miss -> insufficient_information
+  Giải thích: Chưa xác nhận được tình trạng tác động thực tế.
+  Hỏi tiếp: Đối chiếu các căn cứ trái nhau: E2, E3, E5. Rút căn cứ sai bằng lý do cụ thể hoặc tách phạm vi báo cáo. Tác động bất lợi đáng kể đã xảy ra chưa? Nêu phạm vi và thời gian kiểm tra; không có log không có nghĩa là không có tác động.
+
+BƯỚC 6 | withdraw | Nguoi phan tich demo
+  Rút E5: Diễn tập: đối chiếu ID cho thấy E5 gắn nhầm tài liệu. Rút khỏi hồ sơ này, giữ lịch sử.
+  Kết luận: insufficient_information -> near_miss
+  Giải thích: Có khả năng tác động đáng kể và có căn cứ cho thấy tác động đó chưa xảy ra.
+  Loại khỏi đánh giá: E5 withdrawn
+
+BƯỚC 7 | add | Nguoi phan tich demo
+  E6 | Báo cáo máy khác | significant_impact_occurred = True | reviewed=True
+  Căn cứ: Tác động ở máy khác không xác định tác động của phạm vi hiện tại.
+  Kết luận: near_miss -> near_miss
+  Giải thích: Có khả năng tác động đáng kể và có căn cứ cho thấy tác động đó chưa xảy ra.
+  Loại khỏi đánh giá: E5 withdrawn
+  Loại khỏi đánh giá: E6 different_context
+

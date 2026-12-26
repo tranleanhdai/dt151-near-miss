@@ -1,0 +1,13 @@
+{
+  "protocol_version": "1.0.0",
+  "seeds": [42, 123, 2026],
+  "variants": ["A", "B"],
+  "events_per_seed": 300,
+  "weights": {"title": 1, "description": 1, "category": 1, "occurred_at": 1, "severity": 1},
+  "paired_input_policy": "Identical deterministic payload corruption for both variants. No simulated guidance advantage.",
+  "feedback_policy": "Every accepted report receives the same immediate scripted analyst review; B public delivery is checked, A delivery is not applicable.",
+  "success_criteria": {"system_errors": 0, "accepted_clean_payloads": "100%", "reject_invalid_payloads": "100%", "lookup_B": "100%", "internal_feedback_exposed": 0},
+  "inferential_unit": "seed; three paired technical repetitions, not independent human participants",
+  "trust_score": "Not Available",
+  "hypotheses": {"H1": "Requires human guided-form study", "H2": "Requires matched human analyst schedule and feedback quality assessment", "H3": "Requires verified real participants", "H4": "Requires observed human tasks"}
+}

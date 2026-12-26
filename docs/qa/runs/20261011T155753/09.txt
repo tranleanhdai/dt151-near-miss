@@ -1,0 +1,7 @@
+seed42_B: 240/300 accepted; 0 system errors
+seed42_A: 240/300 accepted; 0 system errors
+seed123_B: 240/300 accepted; 0 system errors
+seed123_A: 240/300 accepted; 0 system errors
+seed2026_B: 240/300 accepted; 0 system errors
+seed2026_A: 240/300 accepted; 0 system errors
+Exported raw results, summary, seed-level statistics, six figures and checksums.

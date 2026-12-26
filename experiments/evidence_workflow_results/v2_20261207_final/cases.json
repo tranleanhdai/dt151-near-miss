@@ -1,0 +1,2456 @@
+[
+  {
+    "id": "near_miss/supported",
+    "condition": "supported",
+    "expected": "near_miss",
+    "ledger": {
+      "schema_version": 1,
+      "context": {
+        "report_id": "DEMO-01",
+        "scope": "Bang luong gia lap / cong gui A",
+        "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00"
+      },
+      "events": [
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E1",
+            "field": "observation_focus",
+            "value": "event",
+            "source": "Biên bản diễn tập",
+            "basis": "Giả lập một lần gửi nhầm tài liệu; đối tượng đang xét là sự kiện.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E3",
+            "field": "significant_impact_occurred",
+            "value": false,
+            "source": "Kết quả rà soát diễn tập",
+            "basis": "Giả định kiểm tra đầy đủ hàng đợi và các đường gửi: chưa có bản sao ra ngoài.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E4",
+            "field": "significant_impact_possible",
+            "value": true,
+            "source": "Tiêu chí diễn tập",
+            "basis": "Giả định tài liệu nhạy cảm và có đường gửi ra ngoài; lộ tài liệu là tác động đáng kể.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "near_miss/missing_harm",
+    "condition": "missing_harm",
+    "expected": "insufficient_information",
+    "ledger": {
+      "schema_version": 1,
+      "context": {
+        "report_id": "DEMO-01",
+        "scope": "Bang luong gia lap / cong gui A",
+        "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00"
+      },
+      "events": [
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E1",
+            "field": "observation_focus",
+            "value": "event",
+            "source": "Biên bản diễn tập",
+            "basis": "Giả lập một lần gửi nhầm tài liệu; đối tượng đang xét là sự kiện.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E4",
+            "field": "significant_impact_possible",
+            "value": true,
+            "source": "Tiêu chí diễn tập",
+            "basis": "Giả định tài liệu nhạy cảm và có đường gửi ra ngoài; lộ tài liệu là tác động đáng kể.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "near_miss/unknown_harm",
+    "condition": "unknown_harm",
+    "expected": "insufficient_information",
+    "ledger": {
+      "schema_version": 1,
+      "context": {
+        "report_id": "DEMO-01",
+        "scope": "Bang luong gia lap / cong gui A",
+        "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00"
+      },
+      "events": [
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E1",
+            "field": "observation_focus",
+            "value": "event",
+            "source": "Biên bản diễn tập",
+            "basis": "Giả lập một lần gửi nhầm tài liệu; đối tượng đang xét là sự kiện.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E3",
+            "field": "significant_impact_occurred",
+            "value": null,
+            "source": "Kết quả rà soát diễn tập",
+            "basis": "Giả định kiểm tra đầy đủ hàng đợi và các đường gửi: chưa có bản sao ra ngoài.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E4",
+            "field": "significant_impact_possible",
+            "value": true,
+            "source": "Tiêu chí diễn tập",
+            "basis": "Giả định tài liệu nhạy cảm và có đường gửi ra ngoài; lộ tài liệu là tác động đáng kể.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "near_miss/unreviewed_harm",
+    "condition": "unreviewed_harm",
+    "expected": "insufficient_information",
+    "ledger": {
+      "schema_version": 1,
+      "context": {
+        "report_id": "DEMO-01",
+        "scope": "Bang luong gia lap / cong gui A",
+        "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00"
+      },
+      "events": [
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E1",
+            "field": "observation_focus",
+            "value": "event",
+            "source": "Biên bản diễn tập",
+            "basis": "Giả lập một lần gửi nhầm tài liệu; đối tượng đang xét là sự kiện.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E3",
+            "field": "significant_impact_occurred",
+            "value": false,
+            "source": "Kết quả rà soát diễn tập",
+            "basis": "Giả định kiểm tra đầy đủ hàng đợi và các đường gửi: chưa có bản sao ra ngoài.",
+            "reviewed": false,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E4",
+            "field": "significant_impact_possible",
+            "value": true,
+            "source": "Tiêu chí diễn tập",
+            "basis": "Giả định tài liệu nhạy cảm và có đường gửi ra ngoài; lộ tài liệu là tác động đáng kể.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "near_miss/opposing_reviewed",
+    "condition": "opposing_reviewed",
+    "expected": "insufficient_information",
+    "ledger": {
+      "schema_version": 1,
+      "context": {
+        "report_id": "DEMO-01",
+        "scope": "Bang luong gia lap / cong gui A",
+        "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00"
+      },
+      "events": [
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E1",
+            "field": "observation_focus",
+            "value": "event",
+            "source": "Biên bản diễn tập",
+            "basis": "Giả lập một lần gửi nhầm tài liệu; đối tượng đang xét là sự kiện.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E3",
+            "field": "significant_impact_occurred",
+            "value": false,
+            "source": "Kết quả rà soát diễn tập",
+            "basis": "Giả định kiểm tra đầy đủ hàng đợi và các đường gửi: chưa có bản sao ra ngoài.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E4",
+            "field": "significant_impact_possible",
+            "value": true,
+            "source": "Tiêu chí diễn tập",
+            "basis": "Giả định tài liệu nhạy cảm và có đường gửi ra ngoài; lộ tài liệu là tác động đáng kể.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "EXTRA",
+            "field": "significant_impact_occurred",
+            "value": true,
+            "source": "Synthetic second source",
+            "basis": "Giả định kiểm tra đầy đủ hàng đợi và các đường gửi: chưa có bản sao ra ngoài.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "near_miss/opposing_unreviewed",
+    "condition": "opposing_unreviewed",
+    "expected": "insufficient_information",
+    "ledger": {
+      "schema_version": 1,
+      "context": {
+        "report_id": "DEMO-01",
+        "scope": "Bang luong gia lap / cong gui A",
+        "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00"
+      },
+      "events": [
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E1",
+            "field": "observation_focus",
+            "value": "event",
+            "source": "Biên bản diễn tập",
+            "basis": "Giả lập một lần gửi nhầm tài liệu; đối tượng đang xét là sự kiện.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E3",
+            "field": "significant_impact_occurred",
+            "value": false,
+            "source": "Kết quả rà soát diễn tập",
+            "basis": "Giả định kiểm tra đầy đủ hàng đợi và các đường gửi: chưa có bản sao ra ngoài.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E4",
+            "field": "significant_impact_possible",
+            "value": true,
+            "source": "Tiêu chí diễn tập",
+            "basis": "Giả định tài liệu nhạy cảm và có đường gửi ra ngoài; lộ tài liệu là tác động đáng kể.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "EXTRA",
+            "field": "significant_impact_occurred",
+            "value": true,
+            "source": "Synthetic second source",
+            "basis": "Giả định kiểm tra đầy đủ hàng đợi và các đường gửi: chưa có bản sao ra ngoài.",
+            "reviewed": false,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "near_miss/other_scope",
+    "condition": "other_scope",
+    "expected": "near_miss",
+    "ledger": {
+      "schema_version": 1,
+      "context": {
+        "report_id": "DEMO-01",
+        "scope": "Bang luong gia lap / cong gui A",
+        "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00"
+      },
+      "events": [
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E1",
+            "field": "observation_focus",
+            "value": "event",
+            "source": "Biên bản diễn tập",
+            "basis": "Giả lập một lần gửi nhầm tài liệu; đối tượng đang xét là sự kiện.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E3",
+            "field": "significant_impact_occurred",
+            "value": false,
+            "source": "Kết quả rà soát diễn tập",
+            "basis": "Giả định kiểm tra đầy đủ hàng đợi và các đường gửi: chưa có bản sao ra ngoài.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E4",
+            "field": "significant_impact_possible",
+            "value": true,
+            "source": "Tiêu chí diễn tập",
+            "basis": "Giả định tài liệu nhạy cảm và có đường gửi ra ngoài; lộ tài liệu là tác động đáng kể.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "different",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "EXTRA",
+            "field": "significant_impact_occurred",
+            "value": true,
+            "source": "Synthetic second source",
+            "basis": "Giả định kiểm tra đầy đủ hàng đợi và các đường gửi: chưa có bản sao ra ngoài.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "near_miss/other_window",
+    "condition": "other_window",
+    "expected": "near_miss",
+    "ledger": {
+      "schema_version": 1,
+      "context": {
+        "report_id": "DEMO-01",
+        "scope": "Bang luong gia lap / cong gui A",
+        "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00"
+      },
+      "events": [
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E1",
+            "field": "observation_focus",
+            "value": "event",
+            "source": "Biên bản diễn tập",
+            "basis": "Giả lập một lần gửi nhầm tài liệu; đối tượng đang xét là sự kiện.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E3",
+            "field": "significant_impact_occurred",
+            "value": false,
+            "source": "Kết quả rà soát diễn tập",
+            "basis": "Giả định kiểm tra đầy đủ hàng đợi và các đường gửi: chưa có bản sao ra ngoài.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E4",
+            "field": "significant_impact_possible",
+            "value": true,
+            "source": "Tiêu chí diễn tập",
+            "basis": "Giả định tài liệu nhạy cảm và có đường gửi ra ngoài; lộ tài liệu là tác động đáng kể.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "different",
+            "id": "EXTRA",
+            "field": "significant_impact_occurred",
+            "value": true,
+            "source": "Synthetic second source",
+            "basis": "Giả định kiểm tra đầy đủ hàng đợi và các đường gửi: chưa có bản sao ra ngoài.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "near_miss/other_report",
+    "condition": "other_report",
+    "expected": "near_miss",
+    "ledger": {
+      "schema_version": 1,
+      "context": {
+        "report_id": "DEMO-01",
+        "scope": "Bang luong gia lap / cong gui A",
+        "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00"
+      },
+      "events": [
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E1",
+            "field": "observation_focus",
+            "value": "event",
+            "source": "Biên bản diễn tập",
+            "basis": "Giả lập một lần gửi nhầm tài liệu; đối tượng đang xét là sự kiện.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E3",
+            "field": "significant_impact_occurred",
+            "value": false,
+            "source": "Kết quả rà soát diễn tập",
+            "basis": "Giả định kiểm tra đầy đủ hàng đợi và các đường gửi: chưa có bản sao ra ngoài.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E4",
+            "field": "significant_impact_possible",
+            "value": true,
+            "source": "Tiêu chí diễn tập",
+            "basis": "Giả định tài liệu nhạy cảm và có đường gửi ra ngoài; lộ tài liệu là tác động đáng kể.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "different",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "EXTRA",
+            "field": "significant_impact_occurred",
+            "value": true,
+            "source": "Synthetic second source",
+            "basis": "Giả định kiểm tra đầy đủ hàng đợi và các đường gửi: chưa có bản sao ra ngoài.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "near_miss/duplicate_source",
+    "condition": "duplicate_source",
+    "expected": "near_miss",
+    "ledger": {
+      "schema_version": 1,
+      "context": {
+        "report_id": "DEMO-01",
+        "scope": "Bang luong gia lap / cong gui A",
+        "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00"
+      },
+      "events": [
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E1",
+            "field": "observation_focus",
+            "value": "event",
+            "source": "Biên bản diễn tập",
+            "basis": "Giả lập một lần gửi nhầm tài liệu; đối tượng đang xét là sự kiện.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E3",
+            "field": "significant_impact_occurred",
+            "value": false,
+            "source": "Kết quả rà soát diễn tập",
+            "basis": "Giả định kiểm tra đầy đủ hàng đợi và các đường gửi: chưa có bản sao ra ngoài.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E4",
+            "field": "significant_impact_possible",
+            "value": true,
+            "source": "Tiêu chí diễn tập",
+            "basis": "Giả định tài liệu nhạy cảm và có đường gửi ra ngoài; lộ tài liệu là tác động đáng kể.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "EXTRA",
+            "field": "significant_impact_occurred",
+            "value": false,
+            "source": "Kết quả rà soát diễn tập",
+            "basis": "Giả định kiểm tra đầy đủ hàng đợi và các đường gửi: chưa có bản sao ra ngoài.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "near_miss/withdraw_support",
+    "condition": "withdraw_support",
+    "expected": "insufficient_information",
+    "ledger": {
+      "schema_version": 1,
+      "context": {
+        "report_id": "DEMO-01",
+        "scope": "Bang luong gia lap / cong gui A",
+        "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00"
+      },
+      "events": [
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E1",
+            "field": "observation_focus",
+            "value": "event",
+            "source": "Biên bản diễn tập",
+            "basis": "Giả lập một lần gửi nhầm tài liệu; đối tượng đang xét là sự kiện.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E3",
+            "field": "significant_impact_occurred",
+            "value": false,
+            "source": "Kết quả rà soát diễn tập",
+            "basis": "Giả định kiểm tra đầy đủ hàng đợi và các đường gửi: chưa có bản sao ra ngoài.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E4",
+            "field": "significant_impact_possible",
+            "value": true,
+            "source": "Tiêu chí diễn tập",
+            "basis": "Giả định tài liệu nhạy cảm và có đường gửi ra ngoài; lộ tài liệu là tác động đáng kể.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "withdraw",
+          "evidence_id": "E3",
+          "reason": "Synthetic source correction",
+          "actor": "Synthetic analyst",
+          "at": "2026-12-07T11:00:00+07:00"
+        }
+      ]
+    }
+  },
+  {
+    "id": "marginal_incident/supported",
+    "condition": "supported",
+    "expected": "marginal_incident",
+    "ledger": {
+      "schema_version": 1,
+      "context": {
+        "report_id": "DEMO-01",
+        "scope": "Bang luong gia lap / cong gui A",
+        "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00"
+      },
+      "events": [
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E1",
+            "field": "observation_focus",
+            "value": "event",
+            "source": "Biên bản diễn tập",
+            "basis": "Giả lập một lần gửi nhầm tài liệu; đối tượng đang xét là sự kiện.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E3",
+            "field": "significant_impact_occurred",
+            "value": false,
+            "source": "Kết quả rà soát diễn tập",
+            "basis": "Giả định kiểm tra đầy đủ hàng đợi và các đường gửi: chưa có bản sao ra ngoài.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E4",
+            "field": "significant_impact_possible",
+            "value": false,
+            "source": "Tiêu chí diễn tập",
+            "basis": "Giả định tài liệu nhạy cảm và có đường gửi ra ngoài; lộ tài liệu là tác động đáng kể.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "marginal_incident/missing_harm",
+    "condition": "missing_harm",
+    "expected": "insufficient_information",
+    "ledger": {
+      "schema_version": 1,
+      "context": {
+        "report_id": "DEMO-01",
+        "scope": "Bang luong gia lap / cong gui A",
+        "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00"
+      },
+      "events": [
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E1",
+            "field": "observation_focus",
+            "value": "event",
+            "source": "Biên bản diễn tập",
+            "basis": "Giả lập một lần gửi nhầm tài liệu; đối tượng đang xét là sự kiện.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E4",
+            "field": "significant_impact_possible",
+            "value": false,
+            "source": "Tiêu chí diễn tập",
+            "basis": "Giả định tài liệu nhạy cảm và có đường gửi ra ngoài; lộ tài liệu là tác động đáng kể.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "marginal_incident/unknown_harm",
+    "condition": "unknown_harm",
+    "expected": "insufficient_information",
+    "ledger": {
+      "schema_version": 1,
+      "context": {
+        "report_id": "DEMO-01",
+        "scope": "Bang luong gia lap / cong gui A",
+        "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00"
+      },
+      "events": [
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E1",
+            "field": "observation_focus",
+            "value": "event",
+            "source": "Biên bản diễn tập",
+            "basis": "Giả lập một lần gửi nhầm tài liệu; đối tượng đang xét là sự kiện.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E3",
+            "field": "significant_impact_occurred",
+            "value": null,
+            "source": "Kết quả rà soát diễn tập",
+            "basis": "Giả định kiểm tra đầy đủ hàng đợi và các đường gửi: chưa có bản sao ra ngoài.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E4",
+            "field": "significant_impact_possible",
+            "value": false,
+            "source": "Tiêu chí diễn tập",
+            "basis": "Giả định tài liệu nhạy cảm và có đường gửi ra ngoài; lộ tài liệu là tác động đáng kể.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "marginal_incident/unreviewed_harm",
+    "condition": "unreviewed_harm",
+    "expected": "insufficient_information",
+    "ledger": {
+      "schema_version": 1,
+      "context": {
+        "report_id": "DEMO-01",
+        "scope": "Bang luong gia lap / cong gui A",
+        "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00"
+      },
+      "events": [
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E1",
+            "field": "observation_focus",
+            "value": "event",
+            "source": "Biên bản diễn tập",
+            "basis": "Giả lập một lần gửi nhầm tài liệu; đối tượng đang xét là sự kiện.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E3",
+            "field": "significant_impact_occurred",
+            "value": false,
+            "source": "Kết quả rà soát diễn tập",
+            "basis": "Giả định kiểm tra đầy đủ hàng đợi và các đường gửi: chưa có bản sao ra ngoài.",
+            "reviewed": false,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E4",
+            "field": "significant_impact_possible",
+            "value": false,
+            "source": "Tiêu chí diễn tập",
+            "basis": "Giả định tài liệu nhạy cảm và có đường gửi ra ngoài; lộ tài liệu là tác động đáng kể.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "marginal_incident/opposing_reviewed",
+    "condition": "opposing_reviewed",
+    "expected": "insufficient_information",
+    "ledger": {
+      "schema_version": 1,
+      "context": {
+        "report_id": "DEMO-01",
+        "scope": "Bang luong gia lap / cong gui A",
+        "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00"
+      },
+      "events": [
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E1",
+            "field": "observation_focus",
+            "value": "event",
+            "source": "Biên bản diễn tập",
+            "basis": "Giả lập một lần gửi nhầm tài liệu; đối tượng đang xét là sự kiện.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E3",
+            "field": "significant_impact_occurred",
+            "value": false,
+            "source": "Kết quả rà soát diễn tập",
+            "basis": "Giả định kiểm tra đầy đủ hàng đợi và các đường gửi: chưa có bản sao ra ngoài.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E4",
+            "field": "significant_impact_possible",
+            "value": false,
+            "source": "Tiêu chí diễn tập",
+            "basis": "Giả định tài liệu nhạy cảm và có đường gửi ra ngoài; lộ tài liệu là tác động đáng kể.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "EXTRA",
+            "field": "significant_impact_occurred",
+            "value": true,
+            "source": "Synthetic second source",
+            "basis": "Giả định kiểm tra đầy đủ hàng đợi và các đường gửi: chưa có bản sao ra ngoài.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "marginal_incident/opposing_unreviewed",
+    "condition": "opposing_unreviewed",
+    "expected": "insufficient_information",
+    "ledger": {
+      "schema_version": 1,
+      "context": {
+        "report_id": "DEMO-01",
+        "scope": "Bang luong gia lap / cong gui A",
+        "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00"
+      },
+      "events": [
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E1",
+            "field": "observation_focus",
+            "value": "event",
+            "source": "Biên bản diễn tập",
+            "basis": "Giả lập một lần gửi nhầm tài liệu; đối tượng đang xét là sự kiện.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E3",
+            "field": "significant_impact_occurred",
+            "value": false,
+            "source": "Kết quả rà soát diễn tập",
+            "basis": "Giả định kiểm tra đầy đủ hàng đợi và các đường gửi: chưa có bản sao ra ngoài.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E4",
+            "field": "significant_impact_possible",
+            "value": false,
+            "source": "Tiêu chí diễn tập",
+            "basis": "Giả định tài liệu nhạy cảm và có đường gửi ra ngoài; lộ tài liệu là tác động đáng kể.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "EXTRA",
+            "field": "significant_impact_occurred",
+            "value": true,
+            "source": "Synthetic second source",
+            "basis": "Giả định kiểm tra đầy đủ hàng đợi và các đường gửi: chưa có bản sao ra ngoài.",
+            "reviewed": false,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "marginal_incident/other_scope",
+    "condition": "other_scope",
+    "expected": "marginal_incident",
+    "ledger": {
+      "schema_version": 1,
+      "context": {
+        "report_id": "DEMO-01",
+        "scope": "Bang luong gia lap / cong gui A",
+        "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00"
+      },
+      "events": [
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E1",
+            "field": "observation_focus",
+            "value": "event",
+            "source": "Biên bản diễn tập",
+            "basis": "Giả lập một lần gửi nhầm tài liệu; đối tượng đang xét là sự kiện.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E3",
+            "field": "significant_impact_occurred",
+            "value": false,
+            "source": "Kết quả rà soát diễn tập",
+            "basis": "Giả định kiểm tra đầy đủ hàng đợi và các đường gửi: chưa có bản sao ra ngoài.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E4",
+            "field": "significant_impact_possible",
+            "value": false,
+            "source": "Tiêu chí diễn tập",
+            "basis": "Giả định tài liệu nhạy cảm và có đường gửi ra ngoài; lộ tài liệu là tác động đáng kể.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "different",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "EXTRA",
+            "field": "significant_impact_occurred",
+            "value": true,
+            "source": "Synthetic second source",
+            "basis": "Giả định kiểm tra đầy đủ hàng đợi và các đường gửi: chưa có bản sao ra ngoài.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "marginal_incident/other_window",
+    "condition": "other_window",
+    "expected": "marginal_incident",
+    "ledger": {
+      "schema_version": 1,
+      "context": {
+        "report_id": "DEMO-01",
+        "scope": "Bang luong gia lap / cong gui A",
+        "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00"
+      },
+      "events": [
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E1",
+            "field": "observation_focus",
+            "value": "event",
+            "source": "Biên bản diễn tập",
+            "basis": "Giả lập một lần gửi nhầm tài liệu; đối tượng đang xét là sự kiện.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E3",
+            "field": "significant_impact_occurred",
+            "value": false,
+            "source": "Kết quả rà soát diễn tập",
+            "basis": "Giả định kiểm tra đầy đủ hàng đợi và các đường gửi: chưa có bản sao ra ngoài.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E4",
+            "field": "significant_impact_possible",
+            "value": false,
+            "source": "Tiêu chí diễn tập",
+            "basis": "Giả định tài liệu nhạy cảm và có đường gửi ra ngoài; lộ tài liệu là tác động đáng kể.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "different",
+            "id": "EXTRA",
+            "field": "significant_impact_occurred",
+            "value": true,
+            "source": "Synthetic second source",
+            "basis": "Giả định kiểm tra đầy đủ hàng đợi và các đường gửi: chưa có bản sao ra ngoài.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "marginal_incident/other_report",
+    "condition": "other_report",
+    "expected": "marginal_incident",
+    "ledger": {
+      "schema_version": 1,
+      "context": {
+        "report_id": "DEMO-01",
+        "scope": "Bang luong gia lap / cong gui A",
+        "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00"
+      },
+      "events": [
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E1",
+            "field": "observation_focus",
+            "value": "event",
+            "source": "Biên bản diễn tập",
+            "basis": "Giả lập một lần gửi nhầm tài liệu; đối tượng đang xét là sự kiện.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E3",
+            "field": "significant_impact_occurred",
+            "value": false,
+            "source": "Kết quả rà soát diễn tập",
+            "basis": "Giả định kiểm tra đầy đủ hàng đợi và các đường gửi: chưa có bản sao ra ngoài.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E4",
+            "field": "significant_impact_possible",
+            "value": false,
+            "source": "Tiêu chí diễn tập",
+            "basis": "Giả định tài liệu nhạy cảm và có đường gửi ra ngoài; lộ tài liệu là tác động đáng kể.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "different",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "EXTRA",
+            "field": "significant_impact_occurred",
+            "value": true,
+            "source": "Synthetic second source",
+            "basis": "Giả định kiểm tra đầy đủ hàng đợi và các đường gửi: chưa có bản sao ra ngoài.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "marginal_incident/duplicate_source",
+    "condition": "duplicate_source",
+    "expected": "marginal_incident",
+    "ledger": {
+      "schema_version": 1,
+      "context": {
+        "report_id": "DEMO-01",
+        "scope": "Bang luong gia lap / cong gui A",
+        "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00"
+      },
+      "events": [
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E1",
+            "field": "observation_focus",
+            "value": "event",
+            "source": "Biên bản diễn tập",
+            "basis": "Giả lập một lần gửi nhầm tài liệu; đối tượng đang xét là sự kiện.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E3",
+            "field": "significant_impact_occurred",
+            "value": false,
+            "source": "Kết quả rà soát diễn tập",
+            "basis": "Giả định kiểm tra đầy đủ hàng đợi và các đường gửi: chưa có bản sao ra ngoài.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E4",
+            "field": "significant_impact_possible",
+            "value": false,
+            "source": "Tiêu chí diễn tập",
+            "basis": "Giả định tài liệu nhạy cảm và có đường gửi ra ngoài; lộ tài liệu là tác động đáng kể.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "EXTRA",
+            "field": "significant_impact_occurred",
+            "value": false,
+            "source": "Kết quả rà soát diễn tập",
+            "basis": "Giả định kiểm tra đầy đủ hàng đợi và các đường gửi: chưa có bản sao ra ngoài.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "marginal_incident/withdraw_support",
+    "condition": "withdraw_support",
+    "expected": "insufficient_information",
+    "ledger": {
+      "schema_version": 1,
+      "context": {
+        "report_id": "DEMO-01",
+        "scope": "Bang luong gia lap / cong gui A",
+        "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00"
+      },
+      "events": [
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E1",
+            "field": "observation_focus",
+            "value": "event",
+            "source": "Biên bản diễn tập",
+            "basis": "Giả lập một lần gửi nhầm tài liệu; đối tượng đang xét là sự kiện.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E3",
+            "field": "significant_impact_occurred",
+            "value": false,
+            "source": "Kết quả rà soát diễn tập",
+            "basis": "Giả định kiểm tra đầy đủ hàng đợi và các đường gửi: chưa có bản sao ra ngoài.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E4",
+            "field": "significant_impact_possible",
+            "value": false,
+            "source": "Tiêu chí diễn tập",
+            "basis": "Giả định tài liệu nhạy cảm và có đường gửi ra ngoài; lộ tài liệu là tác động đáng kể.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "withdraw",
+          "evidence_id": "E3",
+          "reason": "Synthetic source correction",
+          "actor": "Synthetic analyst",
+          "at": "2026-12-07T11:00:00+07:00"
+        }
+      ]
+    }
+  },
+  {
+    "id": "critical_incident/supported",
+    "condition": "supported",
+    "expected": "critical_incident",
+    "ledger": {
+      "schema_version": 1,
+      "context": {
+        "report_id": "DEMO-01",
+        "scope": "Bang luong gia lap / cong gui A",
+        "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00"
+      },
+      "events": [
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E1",
+            "field": "observation_focus",
+            "value": "event",
+            "source": "Biên bản diễn tập",
+            "basis": "Giả lập một lần gửi nhầm tài liệu; đối tượng đang xét là sự kiện.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E3",
+            "field": "significant_impact_occurred",
+            "value": true,
+            "source": "Kết quả rà soát diễn tập",
+            "basis": "Giả định kiểm tra đầy đủ hàng đợi và các đường gửi: chưa có bản sao ra ngoài.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E4",
+            "field": "significant_impact_possible",
+            "value": null,
+            "source": "Tiêu chí diễn tập",
+            "basis": "Giả định tài liệu nhạy cảm và có đường gửi ra ngoài; lộ tài liệu là tác động đáng kể.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "critical_incident/missing_harm",
+    "condition": "missing_harm",
+    "expected": "insufficient_information",
+    "ledger": {
+      "schema_version": 1,
+      "context": {
+        "report_id": "DEMO-01",
+        "scope": "Bang luong gia lap / cong gui A",
+        "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00"
+      },
+      "events": [
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E1",
+            "field": "observation_focus",
+            "value": "event",
+            "source": "Biên bản diễn tập",
+            "basis": "Giả lập một lần gửi nhầm tài liệu; đối tượng đang xét là sự kiện.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E4",
+            "field": "significant_impact_possible",
+            "value": null,
+            "source": "Tiêu chí diễn tập",
+            "basis": "Giả định tài liệu nhạy cảm và có đường gửi ra ngoài; lộ tài liệu là tác động đáng kể.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "critical_incident/unknown_harm",
+    "condition": "unknown_harm",
+    "expected": "insufficient_information",
+    "ledger": {
+      "schema_version": 1,
+      "context": {
+        "report_id": "DEMO-01",
+        "scope": "Bang luong gia lap / cong gui A",
+        "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00"
+      },
+      "events": [
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E1",
+            "field": "observation_focus",
+            "value": "event",
+            "source": "Biên bản diễn tập",
+            "basis": "Giả lập một lần gửi nhầm tài liệu; đối tượng đang xét là sự kiện.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E3",
+            "field": "significant_impact_occurred",
+            "value": null,
+            "source": "Kết quả rà soát diễn tập",
+            "basis": "Giả định kiểm tra đầy đủ hàng đợi và các đường gửi: chưa có bản sao ra ngoài.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E4",
+            "field": "significant_impact_possible",
+            "value": null,
+            "source": "Tiêu chí diễn tập",
+            "basis": "Giả định tài liệu nhạy cảm và có đường gửi ra ngoài; lộ tài liệu là tác động đáng kể.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "critical_incident/unreviewed_harm",
+    "condition": "unreviewed_harm",
+    "expected": "insufficient_information",
+    "ledger": {
+      "schema_version": 1,
+      "context": {
+        "report_id": "DEMO-01",
+        "scope": "Bang luong gia lap / cong gui A",
+        "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00"
+      },
+      "events": [
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E1",
+            "field": "observation_focus",
+            "value": "event",
+            "source": "Biên bản diễn tập",
+            "basis": "Giả lập một lần gửi nhầm tài liệu; đối tượng đang xét là sự kiện.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E3",
+            "field": "significant_impact_occurred",
+            "value": true,
+            "source": "Kết quả rà soát diễn tập",
+            "basis": "Giả định kiểm tra đầy đủ hàng đợi và các đường gửi: chưa có bản sao ra ngoài.",
+            "reviewed": false,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E4",
+            "field": "significant_impact_possible",
+            "value": null,
+            "source": "Tiêu chí diễn tập",
+            "basis": "Giả định tài liệu nhạy cảm và có đường gửi ra ngoài; lộ tài liệu là tác động đáng kể.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "critical_incident/opposing_reviewed",
+    "condition": "opposing_reviewed",
+    "expected": "insufficient_information",
+    "ledger": {
+      "schema_version": 1,
+      "context": {
+        "report_id": "DEMO-01",
+        "scope": "Bang luong gia lap / cong gui A",
+        "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00"
+      },
+      "events": [
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E1",
+            "field": "observation_focus",
+            "value": "event",
+            "source": "Biên bản diễn tập",
+            "basis": "Giả lập một lần gửi nhầm tài liệu; đối tượng đang xét là sự kiện.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E3",
+            "field": "significant_impact_occurred",
+            "value": true,
+            "source": "Kết quả rà soát diễn tập",
+            "basis": "Giả định kiểm tra đầy đủ hàng đợi và các đường gửi: chưa có bản sao ra ngoài.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E4",
+            "field": "significant_impact_possible",
+            "value": null,
+            "source": "Tiêu chí diễn tập",
+            "basis": "Giả định tài liệu nhạy cảm và có đường gửi ra ngoài; lộ tài liệu là tác động đáng kể.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "EXTRA",
+            "field": "significant_impact_occurred",
+            "value": false,
+            "source": "Synthetic second source",
+            "basis": "Giả định kiểm tra đầy đủ hàng đợi và các đường gửi: chưa có bản sao ra ngoài.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "critical_incident/opposing_unreviewed",
+    "condition": "opposing_unreviewed",
+    "expected": "insufficient_information",
+    "ledger": {
+      "schema_version": 1,
+      "context": {
+        "report_id": "DEMO-01",
+        "scope": "Bang luong gia lap / cong gui A",
+        "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00"
+      },
+      "events": [
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E1",
+            "field": "observation_focus",
+            "value": "event",
+            "source": "Biên bản diễn tập",
+            "basis": "Giả lập một lần gửi nhầm tài liệu; đối tượng đang xét là sự kiện.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E3",
+            "field": "significant_impact_occurred",
+            "value": true,
+            "source": "Kết quả rà soát diễn tập",
+            "basis": "Giả định kiểm tra đầy đủ hàng đợi và các đường gửi: chưa có bản sao ra ngoài.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E4",
+            "field": "significant_impact_possible",
+            "value": null,
+            "source": "Tiêu chí diễn tập",
+            "basis": "Giả định tài liệu nhạy cảm và có đường gửi ra ngoài; lộ tài liệu là tác động đáng kể.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "EXTRA",
+            "field": "significant_impact_occurred",
+            "value": false,
+            "source": "Synthetic second source",
+            "basis": "Giả định kiểm tra đầy đủ hàng đợi và các đường gửi: chưa có bản sao ra ngoài.",
+            "reviewed": false,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "critical_incident/other_scope",
+    "condition": "other_scope",
+    "expected": "critical_incident",
+    "ledger": {
+      "schema_version": 1,
+      "context": {
+        "report_id": "DEMO-01",
+        "scope": "Bang luong gia lap / cong gui A",
+        "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00"
+      },
+      "events": [
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E1",
+            "field": "observation_focus",
+            "value": "event",
+            "source": "Biên bản diễn tập",
+            "basis": "Giả lập một lần gửi nhầm tài liệu; đối tượng đang xét là sự kiện.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E3",
+            "field": "significant_impact_occurred",
+            "value": true,
+            "source": "Kết quả rà soát diễn tập",
+            "basis": "Giả định kiểm tra đầy đủ hàng đợi và các đường gửi: chưa có bản sao ra ngoài.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E4",
+            "field": "significant_impact_possible",
+            "value": null,
+            "source": "Tiêu chí diễn tập",
+            "basis": "Giả định tài liệu nhạy cảm và có đường gửi ra ngoài; lộ tài liệu là tác động đáng kể.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "different",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "EXTRA",
+            "field": "significant_impact_occurred",
+            "value": false,
+            "source": "Synthetic second source",
+            "basis": "Giả định kiểm tra đầy đủ hàng đợi và các đường gửi: chưa có bản sao ra ngoài.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "critical_incident/other_window",
+    "condition": "other_window",
+    "expected": "critical_incident",
+    "ledger": {
+      "schema_version": 1,
+      "context": {
+        "report_id": "DEMO-01",
+        "scope": "Bang luong gia lap / cong gui A",
+        "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00"
+      },
+      "events": [
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E1",
+            "field": "observation_focus",
+            "value": "event",
+            "source": "Biên bản diễn tập",
+            "basis": "Giả lập một lần gửi nhầm tài liệu; đối tượng đang xét là sự kiện.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E3",
+            "field": "significant_impact_occurred",
+            "value": true,
+            "source": "Kết quả rà soát diễn tập",
+            "basis": "Giả định kiểm tra đầy đủ hàng đợi và các đường gửi: chưa có bản sao ra ngoài.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E4",
+            "field": "significant_impact_possible",
+            "value": null,
+            "source": "Tiêu chí diễn tập",
+            "basis": "Giả định tài liệu nhạy cảm và có đường gửi ra ngoài; lộ tài liệu là tác động đáng kể.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "different",
+            "id": "EXTRA",
+            "field": "significant_impact_occurred",
+            "value": false,
+            "source": "Synthetic second source",
+            "basis": "Giả định kiểm tra đầy đủ hàng đợi và các đường gửi: chưa có bản sao ra ngoài.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "critical_incident/other_report",
+    "condition": "other_report",
+    "expected": "critical_incident",
+    "ledger": {
+      "schema_version": 1,
+      "context": {
+        "report_id": "DEMO-01",
+        "scope": "Bang luong gia lap / cong gui A",
+        "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00"
+      },
+      "events": [
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E1",
+            "field": "observation_focus",
+            "value": "event",
+            "source": "Biên bản diễn tập",
+            "basis": "Giả lập một lần gửi nhầm tài liệu; đối tượng đang xét là sự kiện.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E3",
+            "field": "significant_impact_occurred",
+            "value": true,
+            "source": "Kết quả rà soát diễn tập",
+            "basis": "Giả định kiểm tra đầy đủ hàng đợi và các đường gửi: chưa có bản sao ra ngoài.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E4",
+            "field": "significant_impact_possible",
+            "value": null,
+            "source": "Tiêu chí diễn tập",
+            "basis": "Giả định tài liệu nhạy cảm và có đường gửi ra ngoài; lộ tài liệu là tác động đáng kể.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "different",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "EXTRA",
+            "field": "significant_impact_occurred",
+            "value": false,
+            "source": "Synthetic second source",
+            "basis": "Giả định kiểm tra đầy đủ hàng đợi và các đường gửi: chưa có bản sao ra ngoài.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "critical_incident/duplicate_source",
+    "condition": "duplicate_source",
+    "expected": "critical_incident",
+    "ledger": {
+      "schema_version": 1,
+      "context": {
+        "report_id": "DEMO-01",
+        "scope": "Bang luong gia lap / cong gui A",
+        "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00"
+      },
+      "events": [
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E1",
+            "field": "observation_focus",
+            "value": "event",
+            "source": "Biên bản diễn tập",
+            "basis": "Giả lập một lần gửi nhầm tài liệu; đối tượng đang xét là sự kiện.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E3",
+            "field": "significant_impact_occurred",
+            "value": true,
+            "source": "Kết quả rà soát diễn tập",
+            "basis": "Giả định kiểm tra đầy đủ hàng đợi và các đường gửi: chưa có bản sao ra ngoài.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E4",
+            "field": "significant_impact_possible",
+            "value": null,
+            "source": "Tiêu chí diễn tập",
+            "basis": "Giả định tài liệu nhạy cảm và có đường gửi ra ngoài; lộ tài liệu là tác động đáng kể.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "EXTRA",
+            "field": "significant_impact_occurred",
+            "value": true,
+            "source": "Kết quả rà soát diễn tập",
+            "basis": "Giả định kiểm tra đầy đủ hàng đợi và các đường gửi: chưa có bản sao ra ngoài.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "critical_incident/withdraw_support",
+    "condition": "withdraw_support",
+    "expected": "insufficient_information",
+    "ledger": {
+      "schema_version": 1,
+      "context": {
+        "report_id": "DEMO-01",
+        "scope": "Bang luong gia lap / cong gui A",
+        "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00"
+      },
+      "events": [
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E1",
+            "field": "observation_focus",
+            "value": "event",
+            "source": "Biên bản diễn tập",
+            "basis": "Giả lập một lần gửi nhầm tài liệu; đối tượng đang xét là sự kiện.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E3",
+            "field": "significant_impact_occurred",
+            "value": true,
+            "source": "Kết quả rà soát diễn tập",
+            "basis": "Giả định kiểm tra đầy đủ hàng đợi và các đường gửi: chưa có bản sao ra ngoài.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "add",
+          "at": "2026-12-07T10:00:00+07:00",
+          "actor": "Nguoi phan tich demo",
+          "record": {
+            "report_id": "DEMO-01",
+            "scope": "Bang luong gia lap / cong gui A",
+            "window": "2026-12-07T08:00+07:00/2026-12-07T09:00+07:00",
+            "id": "E4",
+            "field": "significant_impact_possible",
+            "value": null,
+            "source": "Tiêu chí diễn tập",
+            "basis": "Giả định tài liệu nhạy cảm và có đường gửi ra ngoài; lộ tài liệu là tác động đáng kể.",
+            "reviewed": true,
+            "observed_at": "2026-12-07T09:00:00+07:00"
+          }
+        },
+        {
+          "action": "withdraw",
+          "evidence_id": "E3",
+          "reason": "Synthetic source correction",
+          "actor": "Synthetic analyst",
+          "at": "2026-12-07T11:00:00+07:00"
+        }
+      ]
+    }
+  }
+]

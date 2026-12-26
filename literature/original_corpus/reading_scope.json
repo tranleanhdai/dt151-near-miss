@@ -1,0 +1,182 @@
+[
+  {
+    "record_id": "bib165",
+    "source_sha256": "e2071a95510e238febfaa6147df5c361795fc266cc623809f4812dab38881a3f",
+    "identity_check": "AI checked PDF title/authors against published reference",
+    "version_note": "Publisher or PMC full text",
+    "reading_scope": "Targeted reading of substantive passages; not exhaustive coding of every paragraph, table and supplement",
+    "evidence_locators": [
+      "page_0005_block_005",
+      "page_0005_block_006",
+      "page_0005_block_008",
+      "page_0005_block_009",
+      "page_0005_block_010",
+      "page_0005_block_011",
+      "page_0006_block_019",
+      "page_0007_block_007"
+    ],
+    "human_validation": "pending"
+  },
+  {
+    "record_id": "bib173",
+    "source_sha256": "309b9846d6f8cd217f48ae8fbefc5fee4d6e7911c0e487734d814cfc8c023afa",
+    "identity_check": "DOI/title metadata match with PMC identifier",
+    "version_note": "Publisher or PMC full text",
+    "reading_scope": "Targeted reading of substantive passages; not exhaustive coding of every paragraph, table and supplement",
+    "evidence_locators": [
+      "html_p_0034",
+      "html_p_0037",
+      "html_p_0041",
+      "html_p_0042",
+      "html_p_0046"
+    ],
+    "human_validation": "pending"
+  },
+  {
+    "record_id": "bib175",
+    "source_sha256": "7fcada1f7b11486b4fa198ec79e2cadbc311fb4359231c2c02def67a67421d8b",
+    "identity_check": "AI checked PDF title/authors against published reference",
+    "version_note": "Publisher or PMC full text",
+    "reading_scope": "Targeted reading of substantive passages; not exhaustive coding of every paragraph, table and supplement",
+    "evidence_locators": [
+      "page_0005_block_028",
+      "page_0006_block_013",
+      "page_0006_block_015",
+      "page_0006_block_019",
+      "page_0007_block_006",
+      "page_0007_block_007",
+      "page_0007_block_008",
+      "page_0007_block_010",
+      "page_0007_block_012..page_0007_block_013"
+    ],
+    "human_validation": "pending"
+  },
+  {
+    "record_id": "bib178",
+    "source_sha256": "f5fd6ac27d2b1f636006dab0c71e064a4405aa0faa8baf9846244163ae97a445",
+    "identity_check": "DOI/title metadata match with PMC identifier",
+    "version_note": "Publisher or PMC full text",
+    "reading_scope": "Targeted reading of substantive passages; not exhaustive coding of every paragraph, table and supplement",
+    "evidence_locators": [
+      "body_p_0051",
+      "body_p_0053",
+      "body_p_0056",
+      "body_p_0060",
+      "body_p_0070",
+      "body_p_0073"
+    ],
+    "human_validation": "pending"
+  },
+  {
+    "record_id": "bib26",
+    "source_sha256": "0902c0989b42c4eecf00b6308b7bd6f1780b48a7636d0d0ec205b0764d6bd831",
+    "identity_check": "DOI/title metadata match with PMC identifier",
+    "version_note": "Publisher or PMC full text",
+    "reading_scope": "Targeted reading of substantive passages; not exhaustive coding of every paragraph, table and supplement",
+    "evidence_locators": [
+      "html_p_0080",
+      "html_p_0093",
+      "html_p_0095",
+      "html_p_0099",
+      "html_p_0100",
+      "html_p_0101"
+    ],
+    "human_validation": "pending"
+  },
+  {
+    "record_id": "bib82",
+    "source_sha256": "e107d08fb215e364a7c2c1da58bf287469439c573c22b0733aa7e63735c49c08",
+    "identity_check": "DOI/title metadata match with PMC identifier",
+    "version_note": "Publisher or PMC full text",
+    "reading_scope": "Targeted reading of substantive passages; not exhaustive coding of every paragraph, table and supplement",
+    "evidence_locators": [
+      "html_p_0007",
+      "html_p_0008"
+    ],
+    "human_validation": "pending"
+  },
+  {
+    "record_id": "bib83",
+    "source_sha256": "c3af60df46007cb74199db68d32eb6b1bb7188bb6f516260b8ccb69e6a242a7d",
+    "identity_check": "DOI/title metadata match with PMC identifier",
+    "version_note": "Publisher or PMC full text",
+    "reading_scope": "Targeted reading of substantive passages; not exhaustive coding of every paragraph, table and supplement",
+    "evidence_locators": [
+      "html_p_0013",
+      "html_p_0039",
+      "html_p_0043",
+      "html_p_0045",
+      "html_p_0047",
+      "html_p_0050",
+      "html_p_0052",
+      "html_p_0059"
+    ],
+    "human_validation": "pending"
+  },
+  {
+    "record_id": "bib84",
+    "source_sha256": "23676fa66f7198676c9a91e7fba78f6d377f7e64a9bacb77b8d4af1dd20e354e",
+    "identity_check": "DOI/title metadata match with PMC identifier",
+    "version_note": "Publisher or PMC full text",
+    "reading_scope": "Targeted reading of substantive passages; not exhaustive coding of every paragraph, table and supplement",
+    "evidence_locators": [
+      "body_p_0003",
+      "body_p_0006",
+      "body_p_0009",
+      "body_p_0031",
+      "body_p_0041",
+      "body_p_0051",
+      "body_p_0053",
+      "body_p_0055"
+    ],
+    "human_validation": "pending"
+  },
+  {
+    "record_id": "bib92",
+    "source_sha256": "b0dfc7c1aa4578bec90668b3a014afbbcaaf42c90eb91d83fab37668b207aaff",
+    "identity_check": "AI checked PDF title/authors against published reference",
+    "version_note": "Publisher or PMC full text",
+    "reading_scope": "Targeted reading of substantive passages; not exhaustive coding of every paragraph, table and supplement",
+    "evidence_locators": [
+      "page_0001_block_015",
+      "page_0002_block_004",
+      "page_0003_block_002",
+      "page_0004_block_002",
+      "page_0004_block_004"
+    ],
+    "human_validation": "pending"
+  },
+  {
+    "record_id": "bib94",
+    "source_sha256": "6b046d82cfc54f657503e6c37de47a02d41f31ba1f565b404511262034313dbe",
+    "identity_check": "DOI/title metadata match with PMC identifier",
+    "version_note": "Publisher or PMC full text",
+    "reading_scope": "Targeted reading of substantive passages; not exhaustive coding of every paragraph, table and supplement",
+    "evidence_locators": [
+      "html_p_0045",
+      "html_p_0048",
+      "html_p_0049",
+      "html_p_0050",
+      "html_p_0053",
+      "html_p_0054",
+      "html_p_0055"
+    ],
+    "human_validation": "pending"
+  },
+  {
+    "record_id": "bib95",
+    "source_sha256": "9db4c87ab3c210d89d259b7a7ec6439785e9729df769903bf4ac9be18749ce19",
+    "identity_check": "AI checked PDF title/authors against published reference",
+    "version_note": "Author-hosted manuscript; PDF pagination differs from journal pagination",
+    "reading_scope": "Targeted reading of substantive passages; not exhaustive coding of every paragraph, table and supplement",
+    "evidence_locators": [
+      "page_0008_block_021..page_0008_block_024",
+      "page_0009_block_007..page_0009_block_011",
+      "page_0013_block_006..page_0013_block_009",
+      "page_0030_block_009..page_0030_block_015",
+      "page_0032_block_008..page_0032_block_020",
+      "page_0034_block_002..page_0034_block_003"
+    ],
+    "human_validation": "pending"
+  }
+]

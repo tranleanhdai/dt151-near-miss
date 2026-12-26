@@ -1,0 +1,11 @@
+{
+  "files": {
+    "application_checks.csv": "bca34f0476d74a973163e18b379edf95105a621f9f2b2f2b930e40600f590449",
+    "application_checks.json": "8645cb1dca7eeb5ddff3f25cf07bb6896272fefe35e45c0c5e3478207e506121",
+    "definition_checks.csv": "acf0aee1898d06f936845adf545ab0ac2e634afc301cf8d96cef2b63a1acbd7b",
+    "definition_checks.json": "0d5ef0232b358eb86dcaffe52a006c56de4dfd585efa49ad61a2c603d19a9f8d",
+    "feedback_controls.png": "4c114d523802c820ffc660e2021bcc8085745315524ff407becd37f6ced7a34a",
+    "summary.json": "8a37f8a914a2427f9c1e016c9b9928946bc0ec81a979983604249c1ddc033852",
+    "taxonomy_coverage.png": "d49fcc95ad6509223ece7dbce213d1cfbafdf71157998dbbe4b230d206730884"
+  }
+}

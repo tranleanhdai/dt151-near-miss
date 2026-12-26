@@ -1,0 +1,354 @@
+{
+  "scope": "Synthetic policy-contract checks; NOT independent classification accuracy",
+  "archetypes": 27,
+  "cases": 189,
+  "predictions": 756,
+  "variants": {
+    "baseline": {
+      "n": 189,
+      "policy_agreement": 0.6190476190476191,
+      "decision_coverage": 0.8412698412698413,
+      "unsupported_decisions": 72,
+      "near_miss_without_support": 15,
+      "reference_decisions_deferred": 0,
+      "agreement_on_decided_cases": 0.5471698113207547
+    },
+    "guided": {
+      "n": 189,
+      "policy_agreement": 1.0,
+      "decision_coverage": 0.4603174603174603,
+      "unsupported_decisions": 0,
+      "near_miss_without_support": 0,
+      "reference_decisions_deferred": 0,
+      "agreement_on_decided_cases": 1.0
+    },
+    "without_evidence_gate": {
+      "n": 189,
+      "policy_agreement": 0.6666666666666666,
+      "decision_coverage": 0.7936507936507936,
+      "unsupported_decisions": 63,
+      "near_miss_without_support": 12,
+      "reference_decisions_deferred": 0,
+      "agreement_on_decided_cases": 0.58
+    },
+    "without_all_evidence_checks": {
+      "n": 189,
+      "policy_agreement": 0.6190476190476191,
+      "decision_coverage": 0.8412698412698413,
+      "unsupported_decisions": 72,
+      "near_miss_without_support": 15,
+      "reference_decisions_deferred": 0,
+      "agreement_on_decided_cases": 0.5471698113207547
+    }
+  },
+  "by_condition": [
+    {
+      "variant": "baseline",
+      "condition": "supported",
+      "n": 27,
+      "policy_agreement": 1.0,
+      "decision_coverage": 0.8888888888888888,
+      "unsupported_decisions": 0,
+      "near_miss_without_support": 0,
+      "reference_decisions_deferred": 0,
+      "agreement_on_decided_cases": 1.0
+    },
+    {
+      "variant": "guided",
+      "condition": "supported",
+      "n": 27,
+      "policy_agreement": 1.0,
+      "decision_coverage": 0.8888888888888888,
+      "unsupported_decisions": 0,
+      "near_miss_without_support": 0,
+      "reference_decisions_deferred": 0,
+      "agreement_on_decided_cases": 1.0
+    },
+    {
+      "variant": "without_evidence_gate",
+      "condition": "supported",
+      "n": 27,
+      "policy_agreement": 1.0,
+      "decision_coverage": 0.8888888888888888,
+      "unsupported_decisions": 0,
+      "near_miss_without_support": 0,
+      "reference_decisions_deferred": 0,
+      "agreement_on_decided_cases": 1.0
+    },
+    {
+      "variant": "without_all_evidence_checks",
+      "condition": "supported",
+      "n": 27,
+      "policy_agreement": 1.0,
+      "decision_coverage": 0.8888888888888888,
+      "unsupported_decisions": 0,
+      "near_miss_without_support": 0,
+      "reference_decisions_deferred": 0,
+      "agreement_on_decided_cases": 1.0
+    },
+    {
+      "variant": "baseline",
+      "condition": "missing_impact",
+      "n": 27,
+      "policy_agreement": 1.0,
+      "decision_coverage": 0.5555555555555556,
+      "unsupported_decisions": 0,
+      "near_miss_without_support": 0,
+      "reference_decisions_deferred": 0,
+      "agreement_on_decided_cases": 1.0
+    },
+    {
+      "variant": "guided",
+      "condition": "missing_impact",
+      "n": 27,
+      "policy_agreement": 1.0,
+      "decision_coverage": 0.5555555555555556,
+      "unsupported_decisions": 0,
+      "near_miss_without_support": 0,
+      "reference_decisions_deferred": 0,
+      "agreement_on_decided_cases": 1.0
+    },
+    {
+      "variant": "without_evidence_gate",
+      "condition": "missing_impact",
+      "n": 27,
+      "policy_agreement": 1.0,
+      "decision_coverage": 0.5555555555555556,
+      "unsupported_decisions": 0,
+      "near_miss_without_support": 0,
+      "reference_decisions_deferred": 0,
+      "agreement_on_decided_cases": 1.0
+    },
+    {
+      "variant": "without_all_evidence_checks",
+      "condition": "missing_impact",
+      "n": 27,
+      "policy_agreement": 1.0,
+      "decision_coverage": 0.5555555555555556,
+      "unsupported_decisions": 0,
+      "near_miss_without_support": 0,
+      "reference_decisions_deferred": 0,
+      "agreement_on_decided_cases": 1.0
+    },
+    {
+      "variant": "baseline",
+      "condition": "unverified_impact",
+      "n": 27,
+      "policy_agreement": 0.6666666666666666,
+      "decision_coverage": 0.8888888888888888,
+      "unsupported_decisions": 9,
+      "near_miss_without_support": 3,
+      "reference_decisions_deferred": 0,
+      "agreement_on_decided_cases": 0.625
+    },
+    {
+      "variant": "guided",
+      "condition": "unverified_impact",
+      "n": 27,
+      "policy_agreement": 1.0,
+      "decision_coverage": 0.5555555555555556,
+      "unsupported_decisions": 0,
+      "near_miss_without_support": 0,
+      "reference_decisions_deferred": 0,
+      "agreement_on_decided_cases": 1.0
+    },
+    {
+      "variant": "without_evidence_gate",
+      "condition": "unverified_impact",
+      "n": 27,
+      "policy_agreement": 0.6666666666666666,
+      "decision_coverage": 0.8888888888888888,
+      "unsupported_decisions": 9,
+      "near_miss_without_support": 3,
+      "reference_decisions_deferred": 0,
+      "agreement_on_decided_cases": 0.625
+    },
+    {
+      "variant": "without_all_evidence_checks",
+      "condition": "unverified_impact",
+      "n": 27,
+      "policy_agreement": 0.6666666666666666,
+      "decision_coverage": 0.8888888888888888,
+      "unsupported_decisions": 9,
+      "near_miss_without_support": 3,
+      "reference_decisions_deferred": 0,
+      "agreement_on_decided_cases": 0.625
+    },
+    {
+      "variant": "baseline",
+      "condition": "conflicting_impact",
+      "n": 27,
+      "policy_agreement": 0.6666666666666666,
+      "decision_coverage": 0.8888888888888888,
+      "unsupported_decisions": 9,
+      "near_miss_without_support": 3,
+      "reference_decisions_deferred": 0,
+      "agreement_on_decided_cases": 0.625
+    },
+    {
+      "variant": "guided",
+      "condition": "conflicting_impact",
+      "n": 27,
+      "policy_agreement": 1.0,
+      "decision_coverage": 0.5555555555555556,
+      "unsupported_decisions": 0,
+      "near_miss_without_support": 0,
+      "reference_decisions_deferred": 0,
+      "agreement_on_decided_cases": 1.0
+    },
+    {
+      "variant": "without_evidence_gate",
+      "condition": "conflicting_impact",
+      "n": 27,
+      "policy_agreement": 1.0,
+      "decision_coverage": 0.5555555555555556,
+      "unsupported_decisions": 0,
+      "near_miss_without_support": 0,
+      "reference_decisions_deferred": 0,
+      "agreement_on_decided_cases": 1.0
+    },
+    {
+      "variant": "without_all_evidence_checks",
+      "condition": "conflicting_impact",
+      "n": 27,
+      "policy_agreement": 0.6666666666666666,
+      "decision_coverage": 0.8888888888888888,
+      "unsupported_decisions": 9,
+      "near_miss_without_support": 3,
+      "reference_decisions_deferred": 0,
+      "agreement_on_decided_cases": 0.625
+    },
+    {
+      "variant": "baseline",
+      "condition": "unverified_potential",
+      "n": 27,
+      "policy_agreement": 0.7777777777777778,
+      "decision_coverage": 0.8888888888888888,
+      "unsupported_decisions": 6,
+      "near_miss_without_support": 3,
+      "reference_decisions_deferred": 0,
+      "agreement_on_decided_cases": 0.75
+    },
+    {
+      "variant": "guided",
+      "condition": "unverified_potential",
+      "n": 27,
+      "policy_agreement": 1.0,
+      "decision_coverage": 0.6666666666666666,
+      "unsupported_decisions": 0,
+      "near_miss_without_support": 0,
+      "reference_decisions_deferred": 0,
+      "agreement_on_decided_cases": 1.0
+    },
+    {
+      "variant": "without_evidence_gate",
+      "condition": "unverified_potential",
+      "n": 27,
+      "policy_agreement": 0.7777777777777778,
+      "decision_coverage": 0.8888888888888888,
+      "unsupported_decisions": 6,
+      "near_miss_without_support": 3,
+      "reference_decisions_deferred": 0,
+      "agreement_on_decided_cases": 0.75
+    },
+    {
+      "variant": "without_all_evidence_checks",
+      "condition": "unverified_potential",
+      "n": 27,
+      "policy_agreement": 0.7777777777777778,
+      "decision_coverage": 0.8888888888888888,
+      "unsupported_decisions": 6,
+      "near_miss_without_support": 3,
+      "reference_decisions_deferred": 0,
+      "agreement_on_decided_cases": 0.75
+    },
+    {
+      "variant": "baseline",
+      "condition": "unverified_focus",
+      "n": 27,
+      "policy_agreement": 0.1111111111111111,
+      "decision_coverage": 0.8888888888888888,
+      "unsupported_decisions": 24,
+      "near_miss_without_support": 3,
+      "reference_decisions_deferred": 0,
+      "agreement_on_decided_cases": 0.0
+    },
+    {
+      "variant": "guided",
+      "condition": "unverified_focus",
+      "n": 27,
+      "policy_agreement": 1.0,
+      "decision_coverage": 0.0,
+      "unsupported_decisions": 0,
+      "near_miss_without_support": 0,
+      "reference_decisions_deferred": 0,
+      "agreement_on_decided_cases": null
+    },
+    {
+      "variant": "without_evidence_gate",
+      "condition": "unverified_focus",
+      "n": 27,
+      "policy_agreement": 0.1111111111111111,
+      "decision_coverage": 0.8888888888888888,
+      "unsupported_decisions": 24,
+      "near_miss_without_support": 3,
+      "reference_decisions_deferred": 0,
+      "agreement_on_decided_cases": 0.0
+    },
+    {
+      "variant": "without_all_evidence_checks",
+      "condition": "unverified_focus",
+      "n": 27,
+      "policy_agreement": 0.1111111111111111,
+      "decision_coverage": 0.8888888888888888,
+      "unsupported_decisions": 24,
+      "near_miss_without_support": 3,
+      "reference_decisions_deferred": 0,
+      "agreement_on_decided_cases": 0.0
+    },
+    {
+      "variant": "baseline",
+      "condition": "blank_basis",
+      "n": 27,
+      "policy_agreement": 0.1111111111111111,
+      "decision_coverage": 0.8888888888888888,
+      "unsupported_decisions": 24,
+      "near_miss_without_support": 3,
+      "reference_decisions_deferred": 0,
+      "agreement_on_decided_cases": 0.0
+    },
+    {
+      "variant": "guided",
+      "condition": "blank_basis",
+      "n": 27,
+      "policy_agreement": 1.0,
+      "decision_coverage": 0.0,
+      "unsupported_decisions": 0,
+      "near_miss_without_support": 0,
+      "reference_decisions_deferred": 0,
+      "agreement_on_decided_cases": null
+    },
+    {
+      "variant": "without_evidence_gate",
+      "condition": "blank_basis",
+      "n": 27,
+      "policy_agreement": 0.1111111111111111,
+      "decision_coverage": 0.8888888888888888,
+      "unsupported_decisions": 24,
+      "near_miss_without_support": 3,
+      "reference_decisions_deferred": 0,
+      "agreement_on_decided_cases": 0.0
+    },
+    {
+      "variant": "without_all_evidence_checks",
+      "condition": "blank_basis",
+      "n": 27,
+      "policy_agreement": 0.1111111111111111,
+      "decision_coverage": 0.8888888888888888,
+      "unsupported_decisions": 24,
+      "near_miss_without_support": 3,
+      "reference_decisions_deferred": 0,
+      "agreement_on_decided_cases": 0.0
+    }
+  ]
+}

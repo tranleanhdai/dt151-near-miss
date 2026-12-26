@@ -1,0 +1,28 @@
+{
+  "status": "published_table_reconstruction_only",
+  "generated_at_utc": "2026-10-12T03:54:35.443294+00:00",
+  "source_url": "https://oup.silverchair-cdn.com/article-minimal/8238596",
+  "source_sha256": "f401214ae11218d4a0385df1558840bdb850f85af55d8208037f6d6181cc6dc9",
+  "records": 37,
+  "themes": 14,
+  "theme_assignments": 209,
+  "theme_counts": {
+    "Case-focused": 19,
+    "Feedback": 18,
+    "Impunity": 28,
+    "Integration": 12,
+    "Management support": 18,
+    "Shared ownership and accountability": 9,
+    "Standardization": 19,
+    "Competence": 27,
+    "Confidentiality": 13,
+    "Ease of use": 15,
+    "Independence": 6,
+    "Speed and adaptivity": 8,
+    "System orientation": 9,
+    "Voluntariness": 8
+  },
+  "duplicate_layout_copies": 4,
+  "independent_search_records": null,
+  "independently_included_full_texts": null
+}

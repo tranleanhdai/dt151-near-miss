@@ -1,0 +1,76 @@
+{
+  "generator_version": "1.0.0",
+  "created_at": "2026-10-11T06:37:11.807036+00:00",
+  "schema": [
+    "event_id",
+    "event_type",
+    "title",
+    "description",
+    "occurred_at",
+    "severity",
+    "expected_category",
+    "expected_required_fields",
+    "is_near_miss",
+    "source_type",
+    "generator_version",
+    "seed"
+  ],
+  "source": "DT151 authored synthetic scenarios; no external dataset",
+  "license": "CC0-1.0 for generated data",
+  "files": [
+    {
+      "path": "data/synthetic/events_seed42.csv",
+      "seed": 42,
+      "sha256": "bec106b84cb679c74dcc9cc2c4168362a09fd14a6db29185f2b8a99524af927f",
+      "quality": {
+        "rows": 300,
+        "duplicate_ids": 0,
+        "duplicate_rows": 0,
+        "missing_cells": 0,
+        "category_counts": {
+          "other": 60,
+          "phishing": 80,
+          "unauthorized_access": 50,
+          "misconfiguration": 60,
+          "suspicious_link": 50
+        }
+      }
+    },
+    {
+      "path": "data/synthetic/events_seed123.csv",
+      "seed": 123,
+      "sha256": "652f6f156ae7610bd57c6293077611f843532dea5d36abfeaa3c974c367dd889",
+      "quality": {
+        "rows": 300,
+        "duplicate_ids": 0,
+        "duplicate_rows": 0,
+        "missing_cells": 0,
+        "category_counts": {
+          "misconfiguration": 60,
+          "other": 60,
+          "suspicious_link": 50,
+          "unauthorized_access": 50,
+          "phishing": 80
+        }
+      }
+    },
+    {
+      "path": "data/synthetic/events_seed2026.csv",
+      "seed": 2026,
+      "sha256": "b8147143353fdd7f9e1fdf2b10b9d3fba1fe6bd2adaba123cf29e680c4787011",
+      "quality": {
+        "rows": 300,
+        "duplicate_ids": 0,
+        "duplicate_rows": 0,
+        "missing_cells": 0,
+        "category_counts": {
+          "unauthorized_access": 50,
+          "suspicious_link": 50,
+          "phishing": 80,
+          "other": 60,
+          "misconfiguration": 60
+        }
+      }
+    }
+  ]
+}

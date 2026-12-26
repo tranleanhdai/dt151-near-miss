@@ -1,0 +1,38 @@
+[
+  {
+    "path": "experiments/near_miss_upgrade/workflow.py",
+    "sha256": "14a3e43e25de2e115b16f342d1164ca7716dd0b7302c1fd5e090391f1f8f3089"
+  },
+  {
+    "path": "experiments/near_miss_upgrade/decision.py",
+    "sha256": "146183c269c5cc3fd9170c9e29c210deeefa362dd5b646413e32fd526627d778"
+  },
+  {
+    "path": "scripts/evaluate_evidence_workflow.py",
+    "sha256": "4777e05907c4439dbfe39296fe5576c7137ab05918da45fec1e4c5b575c23cda"
+  },
+  {
+    "path": "scripts/prepare_evidence_workflow.py",
+    "sha256": "78858b79922e606dd4ff36aaa3eb51254d9742af0780894c7045b3faeaf93ec9"
+  },
+  {
+    "path": "scripts/evidence_workflow.py",
+    "sha256": "1aca7252d5f9fc2c5eba1dc28a846ce0e589b353ca58f388beb572a397a7b2a2"
+  },
+  {
+    "path": "experiments/evidence_workflow_results/v2_20261207/cases.json",
+    "sha256": "1d556eb1f66c55ad856d0b177f1545201943948c8749ae688d557276f32c95c3"
+  },
+  {
+    "path": "experiments/evidence_workflow_results/v2_20261207/predictions.json",
+    "sha256": "026fe1b1dac575d3d585dd64b341ca7951fb23735d3f0ee81ecda77c0becdb7c"
+  },
+  {
+    "path": "experiments/evidence_workflow_results/v2_20261207/report.md",
+    "sha256": "e6fa1cbd4926007d49136d08eb3ffb9d83dfe817787f2976c4d7dab1938250f4"
+  },
+  {
+    "path": "experiments/evidence_workflow_results/v2_20261207/summary.json",
+    "sha256": "004b40b9aeb33cbba83786af3d9f4c7b0cb095e9e74e247203e9667159f5c152"
+  }
+]

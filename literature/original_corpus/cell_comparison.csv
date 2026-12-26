@@ -1,0 +1,519 @@
+﻿record_id,theme,published,evidence_status,comparison
+bib22,Case-focused,1,unassessed,unassessed
+bib22,Competence,0,unassessed,unassessed
+bib22,Confidentiality,0,unassessed,unassessed
+bib22,Ease of use,0,unassessed,unassessed
+bib22,Feedback,1,unassessed,unassessed
+bib22,Impunity,1,unassessed,unassessed
+bib22,Independence,0,unassessed,unassessed
+bib22,Integration,1,unassessed,unassessed
+bib22,Management support,1,unassessed,unassessed
+bib22,Shared ownership and accountability,1,unassessed,unassessed
+bib22,Speed and adaptivity,0,unassessed,unassessed
+bib22,Standardization,1,unassessed,unassessed
+bib22,System orientation,0,unassessed,unassessed
+bib22,Voluntariness,0,unassessed,unassessed
+bib127,Case-focused,1,unassessed,unassessed
+bib127,Competence,1,unassessed,unassessed
+bib127,Confidentiality,1,unassessed,unassessed
+bib127,Ease of use,1,unassessed,unassessed
+bib127,Feedback,1,unassessed,unassessed
+bib127,Impunity,1,unassessed,unassessed
+bib127,Independence,1,unassessed,unassessed
+bib127,Integration,1,unassessed,unassessed
+bib127,Management support,1,unassessed,unassessed
+bib127,Shared ownership and accountability,1,unassessed,unassessed
+bib127,Speed and adaptivity,1,unassessed,unassessed
+bib127,Standardization,1,unassessed,unassessed
+bib127,System orientation,1,unassessed,unassessed
+bib127,Voluntariness,1,unassessed,unassessed
+bib129,Case-focused,0,unassessed,unassessed
+bib129,Competence,1,unassessed,unassessed
+bib129,Confidentiality,1,unassessed,unassessed
+bib129,Ease of use,0,unassessed,unassessed
+bib129,Feedback,0,unassessed,unassessed
+bib129,Impunity,1,unassessed,unassessed
+bib129,Independence,0,unassessed,unassessed
+bib129,Integration,0,unassessed,unassessed
+bib129,Management support,1,unassessed,unassessed
+bib129,Shared ownership and accountability,0,unassessed,unassessed
+bib129,Speed and adaptivity,0,unassessed,unassessed
+bib129,Standardization,0,unassessed,unassessed
+bib129,System orientation,0,unassessed,unassessed
+bib129,Voluntariness,0,unassessed,unassessed
+bib163,Case-focused,0,unassessed,unassessed
+bib163,Competence,1,unassessed,unassessed
+bib163,Confidentiality,0,unassessed,unassessed
+bib163,Ease of use,1,unassessed,unassessed
+bib163,Feedback,1,unassessed,unassessed
+bib163,Impunity,1,unassessed,unassessed
+bib163,Independence,0,unassessed,unassessed
+bib163,Integration,0,unassessed,unassessed
+bib163,Management support,1,unassessed,unassessed
+bib163,Shared ownership and accountability,0,unassessed,unassessed
+bib163,Speed and adaptivity,0,unassessed,unassessed
+bib163,Standardization,0,unassessed,unassessed
+bib163,System orientation,0,unassessed,unassessed
+bib163,Voluntariness,1,unassessed,unassessed
+bib83,Case-focused,1,needs_more_evidence,published_not_yet_recovered
+bib83,Competence,1,supported,shared
+bib83,Confidentiality,1,supported,shared
+bib83,Ease of use,1,supported,shared
+bib83,Feedback,1,supported,shared
+bib83,Impunity,1,supported,shared
+bib83,Independence,1,supported,shared
+bib83,Integration,1,supported,shared
+bib83,Management support,1,supported,shared
+bib83,Shared ownership and accountability,1,supported,shared
+bib83,Speed and adaptivity,1,supported,shared
+bib83,Standardization,1,supported,shared
+bib83,System orientation,0,supported,additional_support
+bib83,Voluntariness,1,supported,shared
+bib95,Case-focused,0,needs_more_evidence,unassessed
+bib95,Competence,1,supported,shared
+bib95,Confidentiality,0,supported,additional_support
+bib95,Ease of use,0,supported,additional_support
+bib95,Feedback,1,supported,shared
+bib95,Impunity,1,supported,shared
+bib95,Independence,0,unassessed,unassessed
+bib95,Integration,0,supported,additional_support
+bib95,Management support,0,unassessed,unassessed
+bib95,Shared ownership and accountability,0,needs_more_evidence,unassessed
+bib95,Speed and adaptivity,0,needs_more_evidence,unassessed
+bib95,Standardization,1,supported,shared
+bib95,System orientation,0,unassessed,unassessed
+bib95,Voluntariness,1,supported,shared
+bib33,Case-focused,0,unassessed,unassessed
+bib33,Competence,0,unassessed,unassessed
+bib33,Confidentiality,0,unassessed,unassessed
+bib33,Ease of use,0,unassessed,unassessed
+bib33,Feedback,0,unassessed,unassessed
+bib33,Impunity,1,unassessed,unassessed
+bib33,Independence,0,unassessed,unassessed
+bib33,Integration,0,unassessed,unassessed
+bib33,Management support,0,unassessed,unassessed
+bib33,Shared ownership and accountability,1,unassessed,unassessed
+bib33,Speed and adaptivity,0,unassessed,unassessed
+bib33,Standardization,0,unassessed,unassessed
+bib33,System orientation,0,unassessed,unassessed
+bib33,Voluntariness,0,unassessed,unassessed
+bib169,Case-focused,1,unassessed,unassessed
+bib169,Competence,1,unassessed,unassessed
+bib169,Confidentiality,0,unassessed,unassessed
+bib169,Ease of use,0,unassessed,unassessed
+bib169,Feedback,1,unassessed,unassessed
+bib169,Impunity,1,unassessed,unassessed
+bib169,Independence,1,unassessed,unassessed
+bib169,Integration,0,unassessed,unassessed
+bib169,Management support,0,unassessed,unassessed
+bib169,Shared ownership and accountability,0,unassessed,unassessed
+bib169,Speed and adaptivity,0,unassessed,unassessed
+bib169,Standardization,1,unassessed,unassessed
+bib169,System orientation,0,unassessed,unassessed
+bib169,Voluntariness,1,unassessed,unassessed
+bib113,Case-focused,0,unassessed,unassessed
+bib113,Competence,1,unassessed,unassessed
+bib113,Confidentiality,0,unassessed,unassessed
+bib113,Ease of use,0,unassessed,unassessed
+bib113,Feedback,1,unassessed,unassessed
+bib113,Impunity,1,unassessed,unassessed
+bib113,Independence,1,unassessed,unassessed
+bib113,Integration,0,unassessed,unassessed
+bib113,Management support,0,unassessed,unassessed
+bib113,Shared ownership and accountability,0,unassessed,unassessed
+bib113,Speed and adaptivity,1,unassessed,unassessed
+bib113,Standardization,1,unassessed,unassessed
+bib113,System orientation,1,unassessed,unassessed
+bib113,Voluntariness,1,unassessed,unassessed
+bib93,Case-focused,1,unassessed,unassessed
+bib93,Competence,1,unassessed,unassessed
+bib93,Confidentiality,0,unassessed,unassessed
+bib93,Ease of use,1,unassessed,unassessed
+bib93,Feedback,0,unassessed,unassessed
+bib93,Impunity,1,unassessed,unassessed
+bib93,Independence,0,unassessed,unassessed
+bib93,Integration,1,unassessed,unassessed
+bib93,Management support,0,unassessed,unassessed
+bib93,Shared ownership and accountability,1,unassessed,unassessed
+bib93,Speed and adaptivity,0,unassessed,unassessed
+bib93,Standardization,1,unassessed,unassessed
+bib93,System orientation,0,unassessed,unassessed
+bib93,Voluntariness,0,unassessed,unassessed
+bib23,Case-focused,1,unassessed,unassessed
+bib23,Competence,1,unassessed,unassessed
+bib23,Confidentiality,1,unassessed,unassessed
+bib23,Ease of use,0,unassessed,unassessed
+bib23,Feedback,1,unassessed,unassessed
+bib23,Impunity,1,unassessed,unassessed
+bib23,Independence,0,unassessed,unassessed
+bib23,Integration,1,unassessed,unassessed
+bib23,Management support,1,unassessed,unassessed
+bib23,Shared ownership and accountability,0,unassessed,unassessed
+bib23,Speed and adaptivity,0,unassessed,unassessed
+bib23,Standardization,0,unassessed,unassessed
+bib23,System orientation,1,unassessed,unassessed
+bib23,Voluntariness,0,unassessed,unassessed
+bib165,Case-focused,0,supported,additional_support
+bib165,Competence,1,supported,shared
+bib165,Confidentiality,0,supported,additional_support
+bib165,Ease of use,0,supported,additional_support
+bib165,Feedback,1,supported,shared
+bib165,Impunity,1,supported,shared
+bib165,Independence,0,unassessed,unassessed
+bib165,Integration,1,supported,shared
+bib165,Management support,1,supported,shared
+bib165,Shared ownership and accountability,0,supported,additional_support
+bib165,Speed and adaptivity,0,unassessed,unassessed
+bib165,Standardization,0,supported,additional_support
+bib165,System orientation,1,supported,shared
+bib165,Voluntariness,0,unassessed,unassessed
+bib170,Case-focused,0,unassessed,unassessed
+bib170,Competence,0,unassessed,unassessed
+bib170,Confidentiality,1,unassessed,unassessed
+bib170,Ease of use,0,unassessed,unassessed
+bib170,Feedback,0,unassessed,unassessed
+bib170,Impunity,0,unassessed,unassessed
+bib170,Independence,0,unassessed,unassessed
+bib170,Integration,0,unassessed,unassessed
+bib170,Management support,0,unassessed,unassessed
+bib170,Shared ownership and accountability,0,unassessed,unassessed
+bib170,Speed and adaptivity,0,unassessed,unassessed
+bib170,Standardization,0,unassessed,unassessed
+bib170,System orientation,0,unassessed,unassessed
+bib170,Voluntariness,1,unassessed,unassessed
+bib171,Case-focused,0,unassessed,unassessed
+bib171,Competence,1,unassessed,unassessed
+bib171,Confidentiality,0,unassessed,unassessed
+bib171,Ease of use,0,unassessed,unassessed
+bib171,Feedback,0,unassessed,unassessed
+bib171,Impunity,0,unassessed,unassessed
+bib171,Independence,0,unassessed,unassessed
+bib171,Integration,0,unassessed,unassessed
+bib171,Management support,0,unassessed,unassessed
+bib171,Shared ownership and accountability,0,unassessed,unassessed
+bib171,Speed and adaptivity,0,unassessed,unassessed
+bib171,Standardization,0,unassessed,unassessed
+bib171,System orientation,0,unassessed,unassessed
+bib171,Voluntariness,0,unassessed,unassessed
+bib172,Case-focused,0,unassessed,unassessed
+bib172,Competence,0,unassessed,unassessed
+bib172,Confidentiality,0,unassessed,unassessed
+bib172,Ease of use,0,unassessed,unassessed
+bib172,Feedback,0,unassessed,unassessed
+bib172,Impunity,1,unassessed,unassessed
+bib172,Independence,0,unassessed,unassessed
+bib172,Integration,0,unassessed,unassessed
+bib172,Management support,0,unassessed,unassessed
+bib172,Shared ownership and accountability,0,unassessed,unassessed
+bib172,Speed and adaptivity,0,unassessed,unassessed
+bib172,Standardization,0,unassessed,unassessed
+bib172,System orientation,0,unassessed,unassessed
+bib172,Voluntariness,0,unassessed,unassessed
+bib107,Case-focused,0,unassessed,unassessed
+bib107,Competence,1,unassessed,unassessed
+bib107,Confidentiality,1,unassessed,unassessed
+bib107,Ease of use,1,unassessed,unassessed
+bib107,Feedback,0,unassessed,unassessed
+bib107,Impunity,1,unassessed,unassessed
+bib107,Independence,1,unassessed,unassessed
+bib107,Integration,1,unassessed,unassessed
+bib107,Management support,1,unassessed,unassessed
+bib107,Shared ownership and accountability,0,unassessed,unassessed
+bib107,Speed and adaptivity,1,unassessed,unassessed
+bib107,Standardization,1,unassessed,unassessed
+bib107,System orientation,1,unassessed,unassessed
+bib107,Voluntariness,1,unassessed,unassessed
+bib173,Case-focused,0,unassessed,unassessed
+bib173,Competence,0,needs_more_evidence,unassessed
+bib173,Confidentiality,1,supported,shared
+bib173,Ease of use,1,supported,shared
+bib173,Feedback,0,supported,additional_support
+bib173,Impunity,0,unassessed,unassessed
+bib173,Independence,0,unassessed,unassessed
+bib173,Integration,0,supported,additional_support
+bib173,Management support,0,unassessed,unassessed
+bib173,Shared ownership and accountability,0,unassessed,unassessed
+bib173,Speed and adaptivity,0,supported,additional_support
+bib173,Standardization,0,needs_more_evidence,unassessed
+bib173,System orientation,0,unassessed,unassessed
+bib173,Voluntariness,0,unassessed,unassessed
+bib130,Case-focused,0,unassessed,unassessed
+bib130,Competence,1,unassessed,unassessed
+bib130,Confidentiality,0,unassessed,unassessed
+bib130,Ease of use,0,unassessed,unassessed
+bib130,Feedback,1,unassessed,unassessed
+bib130,Impunity,1,unassessed,unassessed
+bib130,Independence,0,unassessed,unassessed
+bib130,Integration,0,unassessed,unassessed
+bib130,Management support,1,unassessed,unassessed
+bib130,Shared ownership and accountability,0,unassessed,unassessed
+bib130,Speed and adaptivity,0,unassessed,unassessed
+bib130,Standardization,0,unassessed,unassessed
+bib130,System orientation,0,unassessed,unassessed
+bib130,Voluntariness,0,unassessed,unassessed
+bib94,Case-focused,0,needs_more_evidence,unassessed
+bib94,Competence,1,supported,shared
+bib94,Confidentiality,1,supported,shared
+bib94,Ease of use,1,supported,shared
+bib94,Feedback,1,supported,shared
+bib94,Impunity,1,supported,shared
+bib94,Independence,0,unassessed,unassessed
+bib94,Integration,0,supported,additional_support
+bib94,Management support,1,supported,shared
+bib94,Shared ownership and accountability,0,needs_more_evidence,unassessed
+bib94,Speed and adaptivity,0,supported,additional_support
+bib94,Standardization,1,supported,shared
+bib94,System orientation,0,supported,additional_support
+bib94,Voluntariness,0,supported,additional_support
+bib146,Case-focused,0,unassessed,unassessed
+bib146,Competence,1,unassessed,unassessed
+bib146,Confidentiality,1,unassessed,unassessed
+bib146,Ease of use,1,unassessed,unassessed
+bib146,Feedback,1,unassessed,unassessed
+bib146,Impunity,1,unassessed,unassessed
+bib146,Independence,0,unassessed,unassessed
+bib146,Integration,0,unassessed,unassessed
+bib146,Management support,1,unassessed,unassessed
+bib146,Shared ownership and accountability,0,unassessed,unassessed
+bib146,Speed and adaptivity,0,unassessed,unassessed
+bib146,Standardization,1,unassessed,unassessed
+bib146,System orientation,0,unassessed,unassessed
+bib146,Voluntariness,0,unassessed,unassessed
+bib147,Case-focused,1,unassessed,unassessed
+bib147,Competence,1,unassessed,unassessed
+bib147,Confidentiality,0,unassessed,unassessed
+bib147,Ease of use,1,unassessed,unassessed
+bib147,Feedback,0,unassessed,unassessed
+bib147,Impunity,1,unassessed,unassessed
+bib147,Independence,0,unassessed,unassessed
+bib147,Integration,0,unassessed,unassessed
+bib147,Management support,1,unassessed,unassessed
+bib147,Shared ownership and accountability,0,unassessed,unassessed
+bib147,Speed and adaptivity,0,unassessed,unassessed
+bib147,Standardization,1,unassessed,unassessed
+bib147,System orientation,1,unassessed,unassessed
+bib147,Voluntariness,0,unassessed,unassessed
+bib92,Case-focused,1,unassessed,published_not_yet_recovered
+bib92,Competence,1,supported,shared
+bib92,Confidentiality,1,supported,shared
+bib92,Ease of use,1,supported,shared
+bib92,Feedback,1,supported,shared
+bib92,Impunity,1,supported,shared
+bib92,Independence,0,unassessed,unassessed
+bib92,Integration,0,supported,additional_support
+bib92,Management support,1,supported,shared
+bib92,Shared ownership and accountability,1,supported,shared
+bib92,Speed and adaptivity,1,supported,shared
+bib92,Standardization,1,supported,shared
+bib92,System orientation,0,supported,additional_support
+bib92,Voluntariness,0,unassessed,unassessed
+bib36,Case-focused,1,unassessed,unassessed
+bib36,Competence,1,unassessed,unassessed
+bib36,Confidentiality,0,unassessed,unassessed
+bib36,Ease of use,0,unassessed,unassessed
+bib36,Feedback,1,unassessed,unassessed
+bib36,Impunity,1,unassessed,unassessed
+bib36,Independence,0,unassessed,unassessed
+bib36,Integration,0,unassessed,unassessed
+bib36,Management support,1,unassessed,unassessed
+bib36,Shared ownership and accountability,0,unassessed,unassessed
+bib36,Speed and adaptivity,1,unassessed,unassessed
+bib36,Standardization,1,unassessed,unassessed
+bib36,System orientation,1,unassessed,unassessed
+bib36,Voluntariness,0,unassessed,unassessed
+bib84,Case-focused,1,supported,shared
+bib84,Competence,1,supported,shared
+bib84,Confidentiality,0,unassessed,unassessed
+bib84,Ease of use,0,unassessed,unassessed
+bib84,Feedback,0,supported,additional_support
+bib84,Impunity,1,supported,shared
+bib84,Independence,0,unassessed,unassessed
+bib84,Integration,0,supported,additional_support
+bib84,Management support,0,supported,additional_support
+bib84,Shared ownership and accountability,0,needs_more_evidence,unassessed
+bib84,Speed and adaptivity,1,supported,shared
+bib84,Standardization,1,supported,shared
+bib84,System orientation,0,supported,additional_support
+bib84,Voluntariness,0,unassessed,unassessed
+bib118,Case-focused,0,unassessed,unassessed
+bib118,Competence,1,unassessed,unassessed
+bib118,Confidentiality,0,unassessed,unassessed
+bib118,Ease of use,0,unassessed,unassessed
+bib118,Feedback,0,unassessed,unassessed
+bib118,Impunity,1,unassessed,unassessed
+bib118,Independence,0,unassessed,unassessed
+bib118,Integration,0,unassessed,unassessed
+bib118,Management support,0,unassessed,unassessed
+bib118,Shared ownership and accountability,0,unassessed,unassessed
+bib118,Speed and adaptivity,0,unassessed,unassessed
+bib118,Standardization,0,unassessed,unassessed
+bib118,System orientation,0,unassessed,unassessed
+bib118,Voluntariness,0,unassessed,unassessed
+bib81,Case-focused,1,unassessed,unassessed
+bib81,Competence,0,unassessed,unassessed
+bib81,Confidentiality,0,unassessed,unassessed
+bib81,Ease of use,0,unassessed,unassessed
+bib81,Feedback,1,unassessed,unassessed
+bib81,Impunity,0,unassessed,unassessed
+bib81,Independence,1,unassessed,unassessed
+bib81,Integration,1,unassessed,unassessed
+bib81,Management support,0,unassessed,unassessed
+bib81,Shared ownership and accountability,1,unassessed,unassessed
+bib81,Speed and adaptivity,0,unassessed,unassessed
+bib81,Standardization,1,unassessed,unassessed
+bib81,System orientation,0,unassessed,unassessed
+bib81,Voluntariness,0,unassessed,unassessed
+bib174,Case-focused,1,unassessed,unassessed
+bib174,Competence,1,unassessed,unassessed
+bib174,Confidentiality,0,unassessed,unassessed
+bib174,Ease of use,0,unassessed,unassessed
+bib174,Feedback,1,unassessed,unassessed
+bib174,Impunity,0,unassessed,unassessed
+bib174,Independence,0,unassessed,unassessed
+bib174,Integration,0,unassessed,unassessed
+bib174,Management support,0,unassessed,unassessed
+bib174,Shared ownership and accountability,0,unassessed,unassessed
+bib174,Speed and adaptivity,0,unassessed,unassessed
+bib174,Standardization,0,unassessed,unassessed
+bib174,System orientation,1,unassessed,unassessed
+bib174,Voluntariness,0,unassessed,unassessed
+bib164,Case-focused,1,unassessed,unassessed
+bib164,Competence,0,unassessed,unassessed
+bib164,Confidentiality,0,unassessed,unassessed
+bib164,Ease of use,1,unassessed,unassessed
+bib164,Feedback,1,unassessed,unassessed
+bib164,Impunity,0,unassessed,unassessed
+bib164,Independence,0,unassessed,unassessed
+bib164,Integration,0,unassessed,unassessed
+bib164,Management support,1,unassessed,unassessed
+bib164,Shared ownership and accountability,0,unassessed,unassessed
+bib164,Speed and adaptivity,0,unassessed,unassessed
+bib164,Standardization,0,unassessed,unassessed
+bib164,System orientation,0,unassessed,unassessed
+bib164,Voluntariness,0,unassessed,unassessed
+bib175,Case-focused,0,unassessed,unassessed
+bib175,Competence,1,supported,shared
+bib175,Confidentiality,0,supported,additional_support
+bib175,Ease of use,0,supported,additional_support
+bib175,Feedback,0,supported,additional_support
+bib175,Impunity,1,supported,shared
+bib175,Independence,0,unassessed,unassessed
+bib175,Integration,0,supported,additional_support
+bib175,Management support,1,supported,shared
+bib175,Shared ownership and accountability,0,supported,additional_support
+bib175,Speed and adaptivity,0,unassessed,unassessed
+bib175,Standardization,0,supported,additional_support
+bib175,System orientation,0,unassessed,unassessed
+bib175,Voluntariness,0,unassessed,unassessed
+bib102,Case-focused,1,unassessed,unassessed
+bib102,Competence,1,unassessed,unassessed
+bib102,Confidentiality,1,unassessed,unassessed
+bib102,Ease of use,1,unassessed,unassessed
+bib102,Feedback,0,unassessed,unassessed
+bib102,Impunity,1,unassessed,unassessed
+bib102,Independence,0,unassessed,unassessed
+bib102,Integration,0,unassessed,unassessed
+bib102,Management support,1,unassessed,unassessed
+bib102,Shared ownership and accountability,0,unassessed,unassessed
+bib102,Speed and adaptivity,1,unassessed,unassessed
+bib102,Standardization,1,unassessed,unassessed
+bib102,System orientation,0,unassessed,unassessed
+bib102,Voluntariness,0,unassessed,unassessed
+bib176,Case-focused,1,unassessed,unassessed
+bib176,Competence,0,unassessed,unassessed
+bib176,Confidentiality,1,unassessed,unassessed
+bib176,Ease of use,0,unassessed,unassessed
+bib176,Feedback,0,unassessed,unassessed
+bib176,Impunity,1,unassessed,unassessed
+bib176,Independence,0,unassessed,unassessed
+bib176,Integration,1,unassessed,unassessed
+bib176,Management support,0,unassessed,unassessed
+bib176,Shared ownership and accountability,0,unassessed,unassessed
+bib176,Speed and adaptivity,0,unassessed,unassessed
+bib176,Standardization,1,unassessed,unassessed
+bib176,System orientation,0,unassessed,unassessed
+bib176,Voluntariness,0,unassessed,unassessed
+bib177,Case-focused,1,unassessed,unassessed
+bib177,Competence,0,unassessed,unassessed
+bib177,Confidentiality,0,unassessed,unassessed
+bib177,Ease of use,0,unassessed,unassessed
+bib177,Feedback,0,unassessed,unassessed
+bib177,Impunity,0,unassessed,unassessed
+bib177,Independence,0,unassessed,unassessed
+bib177,Integration,0,unassessed,unassessed
+bib177,Management support,0,unassessed,unassessed
+bib177,Shared ownership and accountability,0,unassessed,unassessed
+bib177,Speed and adaptivity,0,unassessed,unassessed
+bib177,Standardization,0,unassessed,unassessed
+bib177,System orientation,0,unassessed,unassessed
+bib177,Voluntariness,0,unassessed,unassessed
+bib178,Case-focused,0,unassessed,unassessed
+bib178,Competence,1,supported,shared
+bib178,Confidentiality,0,supported,additional_support
+bib178,Ease of use,1,supported,shared
+bib178,Feedback,0,supported,additional_support
+bib178,Impunity,1,unassessed,published_not_yet_recovered
+bib178,Independence,0,unassessed,unassessed
+bib178,Integration,0,supported,additional_support
+bib178,Management support,0,needs_more_evidence,unassessed
+bib178,Shared ownership and accountability,0,supported,additional_support
+bib178,Speed and adaptivity,0,unassessed,unassessed
+bib178,Standardization,0,unassessed,unassessed
+bib178,System orientation,0,unassessed,unassessed
+bib178,Voluntariness,0,unassessed,unassessed
+bib108,Case-focused,1,unassessed,unassessed
+bib108,Competence,1,unassessed,unassessed
+bib108,Confidentiality,0,unassessed,unassessed
+bib108,Ease of use,1,unassessed,unassessed
+bib108,Feedback,1,unassessed,unassessed
+bib108,Impunity,0,unassessed,unassessed
+bib108,Independence,0,unassessed,unassessed
+bib108,Integration,1,unassessed,unassessed
+bib108,Management support,0,unassessed,unassessed
+bib108,Shared ownership and accountability,0,unassessed,unassessed
+bib108,Speed and adaptivity,0,unassessed,unassessed
+bib108,Standardization,0,unassessed,unassessed
+bib108,System orientation,0,unassessed,unassessed
+bib108,Voluntariness,0,unassessed,unassessed
+bib26,Case-focused,1,supported,shared
+bib26,Competence,0,unassessed,unassessed
+bib26,Confidentiality,0,supported,additional_support
+bib26,Ease of use,0,unassessed,unassessed
+bib26,Feedback,0,supported,additional_support
+bib26,Impunity,1,supported,shared
+bib26,Independence,0,unassessed,unassessed
+bib26,Integration,1,supported,shared
+bib26,Management support,0,unassessed,unassessed
+bib26,Shared ownership and accountability,1,supported,shared
+bib26,Speed and adaptivity,0,unassessed,unassessed
+bib26,Standardization,1,supported,shared
+bib26,System orientation,1,supported,shared
+bib26,Voluntariness,0,unassessed,unassessed
+bib82,Case-focused,1,supported,shared
+bib82,Competence,1,supported,shared
+bib82,Confidentiality,0,unassessed,unassessed
+bib82,Ease of use,0,unassessed,unassessed
+bib82,Feedback,0,unassessed,unassessed
+bib82,Impunity,0,unassessed,unassessed
+bib82,Independence,0,unassessed,unassessed
+bib82,Integration,1,supported,shared
+bib82,Management support,0,unassessed,unassessed
+bib82,Shared ownership and accountability,0,unassessed,unassessed
+bib82,Speed and adaptivity,0,unassessed,unassessed
+bib82,Standardization,0,unassessed,unassessed
+bib82,System orientation,0,supported,additional_support
+bib82,Voluntariness,0,unassessed,unassessed
+bib117,Case-focused,0,unassessed,unassessed
+bib117,Competence,1,unassessed,unassessed
+bib117,Confidentiality,1,unassessed,unassessed
+bib117,Ease of use,1,unassessed,unassessed
+bib117,Feedback,0,unassessed,unassessed
+bib117,Impunity,1,unassessed,unassessed
+bib117,Independence,0,unassessed,unassessed
+bib117,Integration,0,unassessed,unassessed
+bib117,Management support,1,unassessed,unassessed
+bib117,Shared ownership and accountability,1,unassessed,unassessed
+bib117,Speed and adaptivity,0,unassessed,unassessed
+bib117,Standardization,1,unassessed,unassessed
+bib117,System orientation,0,unassessed,unassessed
+bib117,Voluntariness,0,unassessed,unassessed

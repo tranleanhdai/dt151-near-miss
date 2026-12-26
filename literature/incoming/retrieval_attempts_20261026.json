@@ -1,0 +1,36 @@
+[
+  {
+    "record_id": "bib108",
+    "url": "https://qualitysafety.bmj.com/content/qhc/17/6/400.full.pdf",
+    "status": "download_failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "record_id": "bib118",
+    "url": "https://www.rima.org/web/medline_pdf/DeterminantsofUnderReporting.pdf",
+    "status": "downloaded_identity_pending",
+    "pages": 13,
+    "sha256": "5e2ec77d74837e985cdc0edde320fcc0c8945231f8d3a40d3f482e6050af77bd",
+    "first_page": "Determinants of Under-Reporting\nof Adverse Drug Reactions\nA Systematic Review\nElena Lopez-Gonzalez,1 Maria T. Herdeiro1,2 and Adolfo Figueiras1,3\n1\nDepartment of Preventive Medicine and Public Health, University of Santiago de Compostela,\nSantiago de Compostela, Spain\n2\nCentro de Investigac¸a˜o em Tecnologias da Sau´de (CITS), IPSN-CESPU, Gandra, Portugal\n3\nConsortium for Biomedical Research in Epidemiology and Public Health (CIBER en Epidemiologı´a y\nSalud Pu´blica – CIBERESP), Santiago de Compostela, Spain\nContents\nAbstract. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 19\n1. Literature Search Methodology . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 20\n1.1 Data Extraction. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 21\n1.2 Results. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 23\n1.2.1 Selection of Papers . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 23\n1.2.2 Methods Used in the Selected Studies . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 23\n1.2.3 Personal and Professional Factors . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 25\n1.2.4 Influence of Attitudes . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ."
+  },
+  {
+    "record_id": "bib169",
+    "url": "https://how.complexsystems.fail/citations/TaleOfTwoStories.pdf",
+    "status": "downloaded_identity_pending",
+    "pages": 87,
+    "sha256": "0a06bb2f429170f9b97cb22bbcea2e46df78e24558122f5b742942501bc53325",
+    "first_page": "See discussions, stats, and author profiles for this publication at: https://www.researchgate.net/publication/245102691\nA Tale of Two Stories: Contrasting Views of Patient Safety\nArticle · January 1998\nCITATIONS\n165\nREADS\n5,334\n3 authors, including:\nSome of the authors of this publication are also working on these related projects:\nInnovation of emergency medical service system to enhance resilience in disaster risk reduction View project\nCognitive work in critical digital services View project\nRichard Cook\nAdaptive Capacity Labs\n143 PUBLICATIONS   4,699 CITATIONS   \nSEE PROFILE\nDavid D Woods\nThe Ohio State University\n425 PUBLICATIONS   24,028 CITATIONS   \nSEE PROFILE\nAll content following this page was uploaded by David D Woods on 12 March 2015.\nThe user has requested enhancement of the downloaded file.\n"
+  },
+  {
+    "record_id": "bib171",
+    "url": "https://www.nature.com/articles/nrclinonc.2015.222.pdf",
+    "status": "download_failed",
+    "error": "Not PDF"
+  },
+  {
+    "record_id": "bib130",
+    "url": "https://nottingham-repository.worktribe.com/preview/5312824/Barriers%20to%20Incident%20Reporting_Accepted_Version_for_UoN_rep.pdf",
+    "status": "download_failed",
+    "error": "HTTP Error 403: Forbidden"
+  }
+]

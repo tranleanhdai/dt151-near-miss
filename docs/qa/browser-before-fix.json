@@ -1,0 +1,54 @@
+{
+  "status": "failed",
+  "started_at": "2026-10-11T15:51:02.152002+00:00",
+  "checks": [
+    "desktop_home"
+  ],
+  "issues": [
+    {
+      "kind": "console",
+      "message": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    },
+    {
+      "kind": "console",
+      "message": "Failed to load resource: the server responded with a status of 403 (Forbidden)"
+    },
+    {
+      "kind": "console",
+      "message": "Applying inline style violates the following Content Security Policy directive 'style-src 'self''. Either the 'unsafe-inline' keyword, a hash ('sha256-jYJ/qrz4ojqMFEXV4ROer3I8bInDaDsKjQuktj9ESIk='), or a nonce ('nonce-...') is required to enable inline execution. The action has been blocked."
+    }
+  ],
+  "screenshots": [
+    "docs/qa/home-desktop.png",
+    "docs/qa/form-desktop.png"
+  ],
+  "source_hashes": {
+    "config/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "config/asgi.py": "2494e1f911138b444f8398fbe6a175a433898a3e8f69d037e3c52e684b0daacf",
+    "config/qa_settings.py": "afe2a75f6b4f554791934cbc7a74ca68d9376833cb80454f392cf66b2b3aa11f",
+    "config/settings.py": "16f1fe1617b172df6e1d8a72b16deee6f6f05d267c6835f803a48a79c466baff",
+    "config/urls.py": "823e3c7c3b3d46726b05d458624a40a8c491bb0ed6e3a5bd655b617bee2fd439",
+    "config/wsgi.py": "c1ed832c2a0786feb5149ed553edb97a0dec3abf91f510bb5ebedf9214833c53",
+    "reports/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "reports/admin.py": "882aff74c8b4af67b40d02d0abee3cfbbae5ef8ea57984727e5881deb242fd4e",
+    "reports/forms.py": "7f23452a9251f3f38bfd435bcca5e8bbead0b21cc210c95a88bab71968046433",
+    "reports/middleware.py": "e35bc0694f5173bb579199dbe68557634ebeb7425a29e9c7bdbe2108b372a40a",
+    "reports/migrations/0001_initial.py": "453fd80c64e41af4fb35e20205678b85f889b745edb51498f00dde069d90975f",
+    "reports/migrations/0002_seed_taxonomy.py": "d81a93e9d7f563e43a82431fdb25fb3f2ba2118f55b1cac6fbca5c6d8416cafd",
+    "reports/migrations/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "reports/models.py": "1673a921b4437be70845ed4b175cdc514271820f0291c25228d702b4767435f2",
+    "reports/services.py": "7139e3485f1590eb817a5ac75c8185e4e192987eb2626d75ede4252981e2b792",
+    "reports/taxonomy.py": "a02d10d84a07950a4c3b9f56cbc2d351b9f5affcaa94d71c5f9e8593310a15be",
+    "reports/tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "reports/tests/test_workflow.py": "14759f4a10993ce7cdf9a7af8f55cb83a006f17b11383400e730a27b467d28b7",
+    "reports/urls.py": "fbcac412fb4ef2867637ca791e3c8e86b904d039f313515668439d655117b1b4",
+    "reports/views.py": "ee0bccb4920608cc50f87eb99a8be367465a7cfbc2e2660dbcb61196b71d8ca5",
+    "dashboard/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "dashboard/urls.py": "cb2d9737869b097ef9f4409526e036261a1a2a9ba30016f11ba54ceca81893b2",
+    "dashboard/views.py": "3c5c4d8752d66f6fdadb2e123573e7cfb5b415c02f8e7fa418b678acf91dc596"
+  },
+  "scope": "Edge desktop and emulated mobile viewport; not physical phones; isolated synthetic data",
+  "browser_version": "155.0.4283.45",
+  "failure_type": "AssertionError",
+  "finished_at": "2026-10-11T15:51:11.615863+00:00"
+}

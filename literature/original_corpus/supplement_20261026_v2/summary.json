@@ -1,0 +1,13 @@
+{
+  "documents": 6,
+  "evidence_links": 32,
+  "shared_links": 18,
+  "additional_links": 14,
+  "unassessed_cells": 52,
+  "published_links_on_same_sources": 32,
+  "full_text_coding_complete": false,
+  "independent_validation": false,
+  "raw_pdf_evidence_checks": "passed",
+  "accuracy": null,
+  "kappa": null
+}

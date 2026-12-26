@@ -1,0 +1,90 @@
+[
+  {
+    "record_id": "bib175",
+    "locator": "page_0007_block_009",
+    "paraphrase": "Training alone did not achieve optimal results in the examples discussed.",
+    "source_url": "https://e-journal.unair.ac.id/JAKI/article/download/26962/16334",
+    "paragraph_sha256": "6cad82b5f07275586474a17975f3a57186fdac2973ef90a911aaaffcdd3645e2",
+    "source_sha256": "7fcada1f7b11486b4fa198ec79e2cadbc311fb4359231c2c02def67a67421d8b"
+  },
+  {
+    "record_id": "bib95",
+    "locator": "page_0030_block_002..page_0030_block_007",
+    "paraphrase": "The proposed ideal system still lacks evidence of achieving its intended outcomes.",
+    "source_url": "https://www.air.org/sites/default/files/2021-06/review_of_sel_aviation_0.pdf",
+    "paragraph_sha256": "4df8dd7398048cf8ee0452d7cb0de90d29a2d11568c75a2d5c6834ffc2c64b9d",
+    "source_sha256": "9db4c87ab3c210d89d259b7a7ec6439785e9729df769903bf4ac9be18749ce19"
+  },
+  {
+    "record_id": "bib165",
+    "locator": "page_0001_block_014",
+    "paraphrase": "Reported event numbers reflect reporting culture, not service quality directly.",
+    "source_url": "https://www.ijrte.org/wp-content/uploads/papers/v8i1C2/A11380581C219.pdf",
+    "paragraph_sha256": "c43f0cb27f4dca2df7834de29e7f70517d7f18b0fdc49092bcd8a7eb5c33bae3",
+    "source_sha256": "e2071a95510e238febfaa6147df5c361795fc266cc623809f4812dab38881a3f"
+  },
+  {
+    "record_id": "bib82",
+    "locator": "html_p_0005",
+    "paraphrase": "Report counts are not a direct measure of harm or safety.",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1767279/",
+    "paragraph_sha256": "67ef246d2a0ce1c8725b1586c97ff7ddc51e0fb6e9073b70580deb03cd945dce",
+    "source_sha256": "e107d08fb215e364a7c2c1da58bf287469439c573c22b0733aa7e63735c49c08"
+  },
+  {
+    "record_id": "bib83",
+    "locator": "html_p_0052",
+    "paraphrase": "Anonymous reporting can prevent follow-up and weaken accountability.",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1117768/",
+    "paragraph_sha256": "fcb9f5f8fa5062764f9ab0e7884f9f2d82f68f52e44d4f4526b3bc7f0eeb227a",
+    "source_sha256": "c3af60df46007cb74199db68d32eb6b1bb7188bb6f516260b8ccb69e6a242a7d"
+  },
+  {
+    "record_id": "bib84",
+    "locator": "body_p_0055",
+    "paraphrase": "Investigation quality does not measure overall hospital safety.",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5339566/fullTextXML",
+    "paragraph_sha256": "7e681f612a618cc78d1e2f18f8bcea030f2d0051a2d65265cd207088aea5f0f2",
+    "source_sha256": "23676fa66f7198676c9a91e7fba78f6d377f7e64a9bacb77b8d4af1dd20e354e"
+  },
+  {
+    "record_id": "bib94",
+    "locator": "html_p_0049",
+    "paraphrase": "Mandatory reporting may motivate participation; voluntariness has tradeoffs.",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5357133/",
+    "paragraph_sha256": "32dee1fce4c8cf22f6c348fbbd6d7119b78142e7555a30976a91f7a788357b8a",
+    "source_sha256": "6b046d82cfc54f657503e6c37de47a02d41f31ba1f565b404511262034313dbe"
+  },
+  {
+    "record_id": "bib173",
+    "locator": "html_p_0057",
+    "paraphrase": "Published system descriptions may omit features, biasing estimated prevalence.",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6220687/",
+    "paragraph_sha256": "22ba1b54f2af1b5a44aa23bbd4f56b9f7ffa0e452bb7336684f71f78d5c22e09",
+    "source_sha256": "309b9846d6f8cd217f48ae8fbefc5fee4d6e7911c0e487734d814cfc8c023afa"
+  },
+  {
+    "record_id": "bib178",
+    "locator": "body_p_0071",
+    "paraphrase": "Educational interventions have limited evidence of sustained reporting improvement.",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10366238/fullTextXML",
+    "paragraph_sha256": "8ff96ca537ccb0a87ac3b209c42e66ed3fa0a0c8f62812879245cd75b65d02fa",
+    "source_sha256": "f5fd6ac27d2b1f636006dab0c71e064a4405aa0faa8baf9846244163ae97a445"
+  },
+  {
+    "record_id": "bib26",
+    "locator": "html_p_0104",
+    "paraphrase": "Evidence for lasting safety outcomes and double-loop learning remains limited.",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4678941/",
+    "paragraph_sha256": "700b7dff581e821b6fdaa270c0b9809c4bd46951cc573a4a6530983a3fad9ec9",
+    "source_sha256": "0902c0989b42c4eecf00b6308b7bd6f1780b48a7636d0d0ec205b0764d6bd831"
+  },
+  {
+    "record_id": "bib92",
+    "locator": "page_0004_block_002",
+    "paraphrase": "Different detection methods capture different incidents; reporting alone is insufficient.",
+    "source_url": "https://publish.kne-publishing.com/index.php/FEM/article/download/10441/9870/",
+    "paragraph_sha256": "3743b31b6b20fc27cb638ff937eb8bf0668df5ef1a1b1ec234c33e378d6e3b23",
+    "source_sha256": "b0dfc7c1aa4578bec90668b3a014afbbcaaf42c90eb91d83fab37668b207aaff"
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "total_cells": 182,
+  "paired_binary_cells": 0,
+  "excluded_cells": 182,
+  "agreement": null,
+  "kappa": null,
+  "disagreements": [],
+  "status": "awaiting_reviews",
+  "independence_verified": false,
+  "limitation": "Reviewer declarations do not prove independence; agreement is not accuracy."
+}

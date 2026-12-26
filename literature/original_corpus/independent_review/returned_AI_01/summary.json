@@ -1,0 +1,27 @@
+{
+  "submission_sha256": "35ee82e6a4650821485608b261cfa73fbf326c0aa7cdd345e2172b331aef0b7c",
+  "reviewers": [
+    "AI_01"
+  ],
+  "cells": 182,
+  "documents": 13,
+  "decisions": {
+    "uncertain": 149,
+    "supported": 33
+  },
+  "scopes": {
+    "targeted": 182
+  },
+  "prior_labels_seen": {
+    "no": 182
+  },
+  "locators_checked": 45,
+  "supported_cells_flagged": 10,
+  "positive_overlap_with_prior_ai": 26,
+  "submitted_positive_without_prior_positive": 7,
+  "prior_positive_now_uncertain": 69,
+  "agreement": null,
+  "kappa": null,
+  "independence_verified": false,
+  "status": "intake_checked_not_adjudicated"
+}

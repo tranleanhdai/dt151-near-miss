@@ -1,0 +1,66 @@
+{
+  "status": "passed",
+  "executed_at": "2026-10-11T15:58:02.204049+00:00",
+  "checks": [
+    {
+      "path": "/",
+      "status": 200
+    },
+    {
+      "path": "/",
+      "status": 200
+    },
+    {
+      "path": "/static/css/app.css",
+      "status": 200
+    },
+    {
+      "path": "/static/js/app.js",
+      "status": 200
+    },
+    {
+      "path": "/reports/b/",
+      "status": 200
+    },
+    {
+      "path": "/reports/b/",
+      "status": 200,
+      "method": "POST"
+    },
+    {
+      "path": "/lookup/",
+      "status": 200,
+      "method": "POST"
+    },
+    {
+      "path": "/admin/login/",
+      "status": 200
+    },
+    {
+      "path": "/admin/login/",
+      "status": 200,
+      "method": "POST"
+    },
+    {
+      "path": "/dashboard/reports/1/",
+      "status": 200
+    },
+    {
+      "path": "/dashboard/reports/1/",
+      "status": 200,
+      "method": "POST"
+    },
+    {
+      "path": "/lookup/",
+      "status": 200,
+      "method": "POST"
+    },
+    {
+      "path": "/dashboard/experiments/",
+      "status": 200
+    }
+  ],
+  "database": "isolated scratch DB",
+  "browser_visual_verification": false,
+  "notes": "Real loopback HTTP, cookies, CSRF, admin login, submit, analyst feedback, lookup; secrets omitted."
+}

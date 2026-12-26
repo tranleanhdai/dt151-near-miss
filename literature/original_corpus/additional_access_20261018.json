@@ -1,0 +1,22 @@
+{
+  "checked_date": "2026-10-18",
+  "method": "Public web search and direct opening; no authenticated access",
+  "records": [
+    {
+      "record_id": "bib81",
+      "url": "https://qualitysafety.bmj.com/content/qhc/early/2015/09/07/bmjqs-2015-004732.full.pdf",
+      "outcome": "HTTP 403; search result presence is not full-text retrieval"
+    },
+    {
+      "record_id": "bib147",
+      "url": "https://journals.sagepub.com/doi/pdf/10.1518/001872007X312487",
+      "outcome": "HTTP 403; no full-text file obtained"
+    },
+    {
+      "record_id": "bib117",
+      "url": "https://research.setu.ie/en/publications/barriers-to-reporting-medication-errors-and-near-misses-among-nur-5/",
+      "outcome": "Institutional metadata and abstract page; Access to Document links to DOI, no full-text attachment found"
+    }
+  ],
+  "new_fulltexts": 0
+}

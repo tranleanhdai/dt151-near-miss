@@ -1,0 +1,17 @@
+{
+  "date": "2026-10-18",
+  "scope": "All 105 original evidence links and both unrecovered published links; source-passage audit, not exhaustive fulltext coding",
+  "decisions": {
+    "retain_supported": 95,
+    "needs_more_evidence": 10,
+    "still_unresolved": 2
+  },
+  "baseline_hashes": {
+    "comparison_summary.json": "69b889968aeca0f0e7c18a4466973fc7ca0ebc7bbdc9037343c1468461988838",
+    "disagreements.csv": "e7428400251c84b2d2f6b4f399985eceeb3818479c091499bee6012ff07a5e42",
+    "evidence.csv": "ada164bbe2616925ace1cd768d53de36781b797e1641a090f391de971e71ceee",
+    "protocol.md": "34388a695755b6205599b7892a1d2e664eb4335d0eac1b640f79146403ba494d"
+  },
+  "independent_review": false,
+  "exhaustive_fulltext_review": false
+}

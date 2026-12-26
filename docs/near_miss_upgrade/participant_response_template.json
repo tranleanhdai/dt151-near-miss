@@ -1,0 +1,107 @@
+{
+  "status": "empty_template_not_observed_data",
+  "version": "pilot_1",
+  "participant_id": null,
+  "consented": null,
+  "group_A_or_B": null,
+  "experience_group": null,
+  "presented_order": [],
+  "responses": [
+    {
+      "case_id": "C01",
+      "label": null,
+      "rationale": null,
+      "followup_questions": [],
+      "elapsed_seconds": null,
+      "response_status": null
+    },
+    {
+      "case_id": "C02",
+      "label": null,
+      "rationale": null,
+      "followup_questions": [],
+      "elapsed_seconds": null,
+      "response_status": null
+    },
+    {
+      "case_id": "C03",
+      "label": null,
+      "rationale": null,
+      "followup_questions": [],
+      "elapsed_seconds": null,
+      "response_status": null
+    },
+    {
+      "case_id": "C04",
+      "label": null,
+      "rationale": null,
+      "followup_questions": [],
+      "elapsed_seconds": null,
+      "response_status": null
+    },
+    {
+      "case_id": "C05",
+      "label": null,
+      "rationale": null,
+      "followup_questions": [],
+      "elapsed_seconds": null,
+      "response_status": null
+    },
+    {
+      "case_id": "C06",
+      "label": null,
+      "rationale": null,
+      "followup_questions": [],
+      "elapsed_seconds": null,
+      "response_status": null
+    },
+    {
+      "case_id": "C07",
+      "label": null,
+      "rationale": null,
+      "followup_questions": [],
+      "elapsed_seconds": null,
+      "response_status": null
+    },
+    {
+      "case_id": "C08",
+      "label": null,
+      "rationale": null,
+      "followup_questions": [],
+      "elapsed_seconds": null,
+      "response_status": null
+    },
+    {
+      "case_id": "C09",
+      "label": null,
+      "rationale": null,
+      "followup_questions": [],
+      "elapsed_seconds": null,
+      "response_status": null
+    },
+    {
+      "case_id": "C10",
+      "label": null,
+      "rationale": null,
+      "followup_questions": [],
+      "elapsed_seconds": null,
+      "response_status": null
+    },
+    {
+      "case_id": "C11",
+      "label": null,
+      "rationale": null,
+      "followup_questions": [],
+      "elapsed_seconds": null,
+      "response_status": null
+    },
+    {
+      "case_id": "C12",
+      "label": null,
+      "rationale": null,
+      "followup_questions": [],
+      "elapsed_seconds": null,
+      "response_status": null
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "database": "Europe PMC",
+  "adaptation": true,
+  "query": "(TITLE_ABS:\"reporting system\" OR TITLE_ABS:\"reporting program\") AND (TITLE_ABS:incident OR TITLE_ABS:\"adverse event\" OR TITLE_ABS:error OR TITLE_ABS:\"near miss\" OR TITLE_ABS:\"sentinel event\" OR TITLE_ABS:\"safety accident\" OR TITLE_ABS:confidential OR TITLE_ABS:\"close call\" OR TITLE_ABS:\"near accident\" OR TITLE_ABS:\"accident precursor\" OR TITLE_ABS:precursor) AND PUB_TYPE:review AND LANG:eng",
+  "search_time_utc": "2026-10-12T03:55:37.704075+00:00",
+  "original_databases_executed": false,
+  "scope": "title/abstract; English review filter; no date limit; keywords field not replicated",
+  "api_hit_count": 421,
+  "retrieved": 421,
+  "unique": 421,
+  "duplicates": 0,
+  "screening_pending": 421,
+  "full_text_included": null,
+  "pages": [
+    {
+      "file": "page_001.json",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3A%22reporting+system%22+OR+TITLE_ABS%3A%22reporting+program%22%29+AND+%28TITLE_ABS%3Aincident+OR+TITLE_ABS%3A%22adverse+event%22+OR+TITLE_ABS%3Aerror+OR+TITLE_ABS%3A%22near+miss%22+OR+TITLE_ABS%3A%22sentinel+event%22+OR+TITLE_ABS%3A%22safety+accident%22+OR+TITLE_ABS%3Aconfidential+OR+TITLE_ABS%3A%22close+call%22+OR+TITLE_ABS%3A%22near+accident%22+OR+TITLE_ABS%3A%22accident+precursor%22+OR+TITLE_ABS%3Aprecursor%29+AND+PUB_TYPE%3Areview+AND+LANG%3Aeng&format=json&resultType=core&pageSize=1000&cursorMark=%2A",
+      "sha256": "10db77ab36f7522f7bbcf96059224fabf27520c4c86c21c00b46f54b80695f92",
+      "records": 421
+    }
+  ]
+}

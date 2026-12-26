@@ -1,0 +1,72 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "check": "auto_cli_exit_zero",
+      "passed": true
+    },
+    {
+      "check": "all_six_scenes_and_metrics",
+      "passed": true
+    },
+    {
+      "check": "windows_launcher_runs_from_different_directory",
+      "passed": true
+    },
+    {
+      "check": "expected_transition_unverified_to_supported",
+      "passed": true
+    },
+    {
+      "check": "link:BAT_DAU_O_DAY.md:LOI_TRINH_BAY.md",
+      "passed": true
+    },
+    {
+      "check": "link:BAT_DAU_O_DAY.md:DEMO_DA_CHAY.txt",
+      "passed": true
+    },
+    {
+      "check": "link:BAT_DAU_O_DAY.md:TOM_TAT.md",
+      "passed": true
+    },
+    {
+      "check": "link:BAT_DAU_O_DAY.md:HOI_DAP.md",
+      "passed": true
+    },
+    {
+      "check": "link:BAT_DAU_O_DAY.md:../../../experiments/near_miss_upgrade_results/upgrade_20261129_v1/report.md",
+      "passed": true
+    },
+    {
+      "check": "link:BAT_DAU_O_DAY.md:demo-test-results.xml",
+      "passed": true
+    }
+  ],
+  "files": [
+    {
+      "path": "scripts/demo_near_miss_upgrade.py",
+      "sha256": "3ab869ef719f41817adbfef7036949f5d2732b7c56771daed1d6cf88ce3dd10b"
+    },
+    {
+      "path": "DEMO_CUOI_KY.cmd",
+      "sha256": "56952789f332e143f35717c63461b684c266505a638afa6be4d5110ea5c2ebd0"
+    },
+    {
+      "path": "experiments/near_miss_upgrade/decision.py",
+      "sha256": "146183c269c5cc3fd9170c9e29c210deeefa362dd5b646413e32fd526627d778"
+    },
+    {
+      "path": "experiments/paper_alignment/scenarios.py",
+      "sha256": "8ae56196bb221664cc4efc0755e102fdd166b8daea90873a19f695e7c87b3986"
+    },
+    {
+      "path": "docs/near_miss_upgrade/demo/DEMO_DA_CHAY.txt",
+      "sha256": "36e6612d90692c257c4ee1dd7abf6ae8c2b0f436a63086b17f3a0767cb5fc19e"
+    },
+    {
+      "path": "docs/near_miss_upgrade/demo/demo-inputs-and-outputs.json",
+      "sha256": "fdea3035c10d1f54ce18f3cc0e0cd6c9f8f3aa5fc858b6c1581d739e14d615ef"
+    }
+  ],
+  "scope": "Executed CLI, Windows launcher and technical demo. No human study."
+}

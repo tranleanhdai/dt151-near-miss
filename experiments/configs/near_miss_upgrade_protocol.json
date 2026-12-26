@@ -1,0 +1,14 @@
+{
+  "version": "1.0.0",
+  "date_local": "2026-11-29",
+  "purpose": "Technical evaluation of evidence-aware decision support, not human accuracy",
+  "baseline": "Unmodified experiments.paper_alignment.scenarios.classify",
+  "variants": ["baseline", "guided", "without_evidence_gate", "without_all_evidence_checks"],
+  "unit": "27 author-created archetypes, each under 7 paired conditions; 189 dependent cases",
+  "conditions": ["supported", "missing_impact", "unverified_impact", "conflicting_impact", "unverified_potential", "unverified_focus", "blank_basis"],
+  "metrics": ["policy_agreement", "decision_coverage", "unsupported_decisions", "near_miss_without_support", "reference_decisions_deferred", "agreement_on_decided_cases"],
+  "interpretation": "Policy targets favor the proposed safety contract by construction. These are contract checks, not independent accuracy or proof of superiority.",
+  "statistical_inference": false,
+  "human_study_status": "not_started",
+  "acceptance": ["Preserve labels when required evidence is supported", "Never conclude near_miss with missing, conflicting or unsupported required evidence", "Return actionable follow-up questions", "Do not require potential-impact evidence after supported actual significant harm"]
+}

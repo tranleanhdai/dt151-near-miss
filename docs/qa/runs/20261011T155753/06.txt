@@ -1,0 +1,15 @@
+PASS: desktop_home
+PASS: submit_B_and_clipboard
+PASS: lookup_B
+PASS: admin_login_browser
+PASS: analyst_feedback_browser
+PASS: feedback_delivery_browser
+PASS: baseline_browser_no_token
+PASS: survey_submission_browser_unverified
+PASS: six_figures_loaded_browser
+PASS: home-mobile_no_horizontal_overflow
+PASS: form-mobile_no_horizontal_overflow
+PASS: lookup-mobile_no_horizontal_overflow
+PASS: survey-mobile_no_horizontal_overflow
+PASS: browser_DB_integrity
+Browser QA passed: 14 checks, 0 browser issues.

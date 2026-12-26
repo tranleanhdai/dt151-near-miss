@@ -1,0 +1,304 @@
+[
+  {
+    "record_id": "MED:39259332",
+    "url": "https://doi.org/10.1007/s00210-024-03431-x",
+    "checked_at_utc": "2026-10-12T04:14:28.703857+00:00",
+    "status": "downloaded_requires_content_check",
+    "http_status": 200,
+    "final_url": "https://link.springer.com/10.1007/s00210-024-03431-x",
+    "file": "access_cache/MED_39259332_ce341237.html",
+    "sha256": "32ed63159c77e21ee19ca1b9aa3213ccf0218eb59539560b132a8e68ef0e18ea",
+    "bytes": 3038,
+    "title": "Client Challenge"
+  },
+  {
+    "record_id": "MED:35588066",
+    "url": "https://doi.org/10.1097/PTS.0000000000001012",
+    "checked_at_utc": "2026-10-12T04:14:28.704821+00:00",
+    "status": "request_failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "record_id": "MED:28549789",
+    "url": "https://doi.org/10.1053/j.semperi.2017.03.003",
+    "checked_at_utc": "2026-10-12T04:14:28.704821+00:00",
+    "status": "downloaded_requires_content_check",
+    "http_status": 200,
+    "final_url": "https://linkinghub.elsevier.com/retrieve/pii/S0146000517300162",
+    "file": "access_cache/MED_28549789_cdefc545.html",
+    "sha256": "0be668fe261cafa265881b770a4c7d5cfad240963b78c4b6c255df2832c9c957",
+    "bytes": 2740,
+    "title": "Redirecting"
+  },
+  {
+    "record_id": "MED:26660441",
+    "url": "https://academic.oup.com/intqhc/article-pdf/28/1/2/17487720/mzv100.pdf",
+    "checked_at_utc": "2026-10-12T04:14:29.203332+00:00",
+    "status": "request_failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "record_id": "MED:26660441",
+    "url": "https://doi.org/10.1093/intqhc/mzv100",
+    "checked_at_utc": "2026-10-12T04:14:29.446262+00:00",
+    "status": "request_failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "record_id": "MED:33301154",
+    "url": "https://doi.org/10.1007/s43441-019-00101-6",
+    "checked_at_utc": "2026-10-12T04:14:29.295208+00:00",
+    "status": "downloaded_requires_content_check",
+    "http_status": 200,
+    "final_url": "https://link.springer.com/article/10.1007/s43441-019-00101-6",
+    "file": "access_cache/MED_33301154_3f7abbe4.html",
+    "sha256": "32ed63159c77e21ee19ca1b9aa3213ccf0218eb59539560b132a8e68ef0e18ea",
+    "bytes": 3038,
+    "title": "Client Challenge"
+  },
+  {
+    "record_id": "MED:21249986",
+    "url": "http://europepmc.org/books/NBK20547",
+    "checked_at_utc": "2026-10-12T04:14:29.864125+00:00",
+    "status": "request_failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "record_id": "MED:21249986",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK20547",
+    "checked_at_utc": "2026-10-12T04:14:30.184815+00:00",
+    "status": "downloaded_requires_content_check",
+    "http_status": 200,
+    "final_url": "https://www.ncbi.nlm.nih.gov/books/NBK20547",
+    "file": "access_cache/MED_21249986_04f7d7ce.html",
+    "sha256": "80aeb4dc4bd220d7a6ba69bd872317d02e5132d36fdb302a770b6d1313a69128",
+    "bytes": 21354,
+    "title": "Checking your browser - reCAPTCHA"
+  },
+  {
+    "record_id": "MED:28326148",
+    "url": "https://europepmc.org/articles/PMC5357133",
+    "checked_at_utc": "2026-10-12T04:14:29.902497+00:00",
+    "status": "request_failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "record_id": "MED:28326148",
+    "url": "https://europepmc.org/articles/PMC5357133?pdf=render",
+    "checked_at_utc": "2026-10-12T04:14:30.054530+00:00",
+    "status": "request_failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "record_id": "MED:21550545",
+    "url": "https://doi.org/10.1016/j.bpa.2011.01.005",
+    "checked_at_utc": "2026-10-12T04:14:30.250394+00:00",
+    "status": "downloaded_requires_content_check",
+    "http_status": 200,
+    "final_url": "https://linkinghub.elsevier.com/retrieve/pii/S1521689611000061",
+    "file": "access_cache/MED_21550545_c774c221.html",
+    "sha256": "b09bf1b1169fe21618826066ab2627433f429a99da9c535e2fd0e916148ec47b",
+    "bytes": 2653,
+    "title": "Redirecting"
+  },
+  {
+    "record_id": "MED:20551028",
+    "url": "http://bja.oxfordjournals.org/cgi/content/full/105/1/69",
+    "checked_at_utc": "2026-10-12T04:14:30.300748+00:00",
+    "status": "request_failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "record_id": "MED:20551028",
+    "url": "https://doi.org/10.1093/bja/aeq133",
+    "checked_at_utc": "2026-10-12T04:14:30.883634+00:00",
+    "status": "downloaded_requires_content_check",
+    "http_status": 200,
+    "final_url": "https://linkinghub.elsevier.com/retrieve/pii/S0007091217335687",
+    "file": "access_cache/MED_20551028_c6bf88fc.html",
+    "sha256": "56186a520723b9d0b4f6bd87a5eb1d3002d7d2edc9a4967c0dd5a90fa6c016d4",
+    "bytes": 2612,
+    "title": "Redirecting"
+  },
+  {
+    "record_id": "MED:19390246",
+    "url": "https://doi.org/10.1097/ACO.0b013e328323f7aa",
+    "checked_at_utc": "2026-10-12T04:14:30.580149+00:00",
+    "status": "request_failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "record_id": "MED:18443496",
+    "url": "https://doi.org/10.1097/ACO.0b013e3282f60d82",
+    "checked_at_utc": "2026-10-12T04:14:30.953810+00:00",
+    "status": "downloaded_requires_content_check",
+    "http_status": 200,
+    "final_url": "https://www.ovid.com/jnls/co-anesthesiology/abstract/10.1097/aco.0b013e3282f60d82~critical-incident-reporting-system-in-emergency-medicine?redirectionsource=fulltextview",
+    "file": "access_cache/MED_18443496_f66e2721.html",
+    "sha256": "0e5b95ecf95c02a01796b782a058571c2420def1d217a4d8c38ad96181cd0351",
+    "bytes": 144605,
+    "title": "Critical incident reporting system in emergency... : Current Opinion in Anaesthesiology"
+  },
+  {
+    "record_id": "MED:22895951",
+    "url": "https://europepmc.org/articles/PMC4171121",
+    "checked_at_utc": "2026-10-12T04:14:31.232116+00:00",
+    "status": "request_failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "record_id": "MED:22895951",
+    "url": "https://europepmc.org/articles/PMC4171121?pdf=render",
+    "checked_at_utc": "2026-10-12T04:14:31.408561+00:00",
+    "status": "request_failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "record_id": "MED:11349254",
+    "url": "https://doi.org/10.1053/jarr.2001.23991",
+    "checked_at_utc": "2026-10-12T04:14:31.617330+00:00",
+    "status": "downloaded_requires_content_check",
+    "http_status": 200,
+    "final_url": "https://linkinghub.elsevier.com/retrieve/pii/S1073444901700234",
+    "file": "access_cache/MED_11349254_a8b3cdf1.html",
+    "sha256": "c38912f2452b5d5587c9dd700c32159d9aedbceea6655be87ee17a425b224f5c",
+    "bytes": 2645,
+    "title": "Redirecting"
+  },
+  {
+    "record_id": "MED:11055511",
+    "url": "https://doi.org/10.1097/00062752-200011000-00010",
+    "checked_at_utc": "2026-10-12T04:14:31.898181+00:00",
+    "status": "downloaded_requires_content_check",
+    "http_status": 200,
+    "final_url": "https://www.ovid.com/jnls/co-hematology/abstract/00062752-200011000-00010~increasing-transfusion-safety-by-reducing-human-error?redirectionsource=fulltextview",
+    "file": "access_cache/MED_11055511_9ffa3ebe.html",
+    "sha256": "feac62a24be551920657ef949cb5bd99f1b62915b514bf6ae0fcbbb96b8c733e",
+    "bytes": 142711,
+    "title": "Increasing transfusion safety by reducing human... : Current Opinion in Hematology"
+  },
+  {
+    "record_id": "MED:17447667",
+    "url": "https://doi.org/10.1518/001872007X312487",
+    "checked_at_utc": "2026-10-12T04:14:32.766154+00:00",
+    "status": "request_failed",
+    "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>"
+  },
+  {
+    "record_id": "MED:14506364",
+    "url": "https://doi.org/10.1097/00129804-200309000-00007",
+    "checked_at_utc": "2026-10-12T04:14:33.045448+00:00",
+    "status": "downloaded_requires_content_check",
+    "http_status": 200,
+    "final_url": "https://www.ovid.com/jnls/journalofinfusionnursing/abstract/00129804-200309000-00007~medication-safety-in-home-infusion-care?redirectionsource=fulltextview",
+    "file": "access_cache/MED_14506364_e21ae1dd.html",
+    "sha256": "e600f242329ee29e9f60650317ad2ce44f8a6815ec14e0d429c10a9cdc76515e",
+    "bytes": 146010,
+    "title": "Medication Safety in Home Infusion Care : Journal of Infusion Nursing"
+  },
+  {
+    "record_id": "MED:27637011",
+    "url": "https://doi.org/10.1016/j.ijnurstu.2016.08.019",
+    "checked_at_utc": "2026-10-12T04:14:33.171545+00:00",
+    "status": "downloaded_requires_content_check",
+    "http_status": 200,
+    "final_url": "https://linkinghub.elsevier.com/retrieve/pii/S0020748916301456",
+    "file": "access_cache/MED_27637011_6a581ef1.html",
+    "sha256": "37283f5dbf0355198cd5f734bd70573576111f2178bae384ec7829244546b4cc",
+    "bytes": 2727,
+    "title": "Redirecting"
+  },
+  {
+    "record_id": "MED:21249811",
+    "url": "http://europepmc.org/books/NBK20479",
+    "checked_at_utc": "2026-10-12T04:14:34.198901+00:00",
+    "status": "request_failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "record_id": "MED:21249811",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK20479",
+    "checked_at_utc": "2026-10-12T04:14:34.526260+00:00",
+    "status": "downloaded_requires_content_check",
+    "http_status": 200,
+    "final_url": "https://www.ncbi.nlm.nih.gov/books/NBK20479",
+    "file": "access_cache/MED_21249811_696a299a.html",
+    "sha256": "3ae20777ff3e0bf60215e1b3a4d5049f2b51c9c67dfce85dd3680cb8187b53d4",
+    "bytes": 21354,
+    "title": "Checking your browser - reCAPTCHA"
+  },
+  {
+    "record_id": "MED:20502165",
+    "url": "https://doi.org/10.1097/CCM.0b013e3181dde2d9",
+    "checked_at_utc": "2026-10-12T04:14:34.552466+00:00",
+    "status": "downloaded_requires_content_check",
+    "http_status": 200,
+    "final_url": "https://www.ovid.com/jnls/ccmjournal/abstract/10.1097/ccm.0b013e3181dde2d9~developing-a-patient-safety-surveillance-system-to-identify?redirectionsource=fulltextview",
+    "file": "access_cache/MED_20502165_e16fa3bd.html",
+    "sha256": "1b03658bde456de80446dffc871c12400c34124b1e6a636ae7e20789b55f2be3",
+    "bytes": 150103,
+    "title": "Developing a patient safety surveillance system... : Critical Care Medicine"
+  },
+  {
+    "record_id": "MED:22032567",
+    "url": "https://doi.org/10.5858/arpa.2011-0170-RA",
+    "checked_at_utc": "2026-10-12T04:14:34.868387+00:00",
+    "status": "request_failed",
+    "http_status": 202,
+    "final_url": "https://aplm.kglmeridian.com/view/journals/arpa/135/11/article-p1415.xml",
+    "file": "access_cache/MED_22032567_2c90fde7.html",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0,
+    "error": "Document is empty"
+  },
+  {
+    "record_id": "MED:12940423",
+    "url": "https://doi.org/10.1016/s0001-2092(06)60772-2",
+    "checked_at_utc": "2026-10-12T04:14:35.786763+00:00",
+    "status": "request_failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "record_id": "MED:21342486",
+    "url": "https://doi.org/10.1111/j.1756-5391.2011.01119.x",
+    "checked_at_utc": "2026-10-12T04:14:36.129945+00:00",
+    "status": "request_failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "record_id": "MED:20356315",
+    "url": "https://doi.org/10.2165/11533710-000000000-00000",
+    "checked_at_utc": "2026-10-12T04:14:36.392289+00:00",
+    "status": "downloaded_requires_content_check",
+    "http_status": 200,
+    "final_url": "https://link.springer.com/article/10.2165/11533710-000000000-00000",
+    "file": "access_cache/MED_20356315_77280400.html",
+    "sha256": "32ed63159c77e21ee19ca1b9aa3213ccf0218eb59539560b132a8e68ef0e18ea",
+    "bytes": 3038,
+    "title": "Client Challenge"
+  },
+  {
+    "record_id": "MED:9327535",
+    "url": "https://doi.org/10.2165/00007256-199724030-00008",
+    "checked_at_utc": "2026-10-12T04:14:36.741322+00:00",
+    "status": "downloaded_requires_content_check",
+    "http_status": 200,
+    "final_url": "https://link.springer.com/article/10.2165/00007256-199724030-00008",
+    "file": "access_cache/MED_9327535_da94dd9d.html",
+    "sha256": "32ed63159c77e21ee19ca1b9aa3213ccf0218eb59539560b132a8e68ef0e18ea",
+    "bytes": 3038,
+    "title": "Client Challenge"
+  },
+  {
+    "record_id": "MED:11030247",
+    "url": "https://doi.org/10.1016/s1072-7515(00)00691-8",
+    "checked_at_utc": "2026-10-12T04:14:37.924315+00:00",
+    "status": "downloaded_requires_content_check",
+    "http_status": 200,
+    "final_url": "https://www.ovid.com/jnls/journalacs/abstract/10.1016/s1072-7515(00)00691-8~human-error-in-hospitals-and-industrial-accidents-current?redirectionsource=fulltextview",
+    "file": "access_cache/MED_11030247_574f9eab.html",
+    "sha256": "fdeb6619696cf6d7658fe39fddb4468fc989729fa7dad528f4ece94a52f7469c",
+    "bytes": 143710,
+    "title": "Human error in hospitals and industrial... : Journal of the American College of Surgeons"
+  }
+]

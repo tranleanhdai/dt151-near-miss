@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "fulltext_hashes": 19,
+  "evidence_links": 95,
+  "cautions": 11,
+  "raw_source_blocks_checked": 127,
+  "matrix_cells": 518,
+  "unknown_cells": 423,
+  "coding_audit_rows": 107,
+  "ambiguous_cells": 10,
+  "scientific_interpretations_validated": false,
+  "human_review": "pending"
+}

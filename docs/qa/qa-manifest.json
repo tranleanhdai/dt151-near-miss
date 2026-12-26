@@ -1,0 +1,30 @@
+{
+  "files": {
+    "docs/qa/analyst-desktop.png": "f36f8b4b6bb3138806173e94cac43c513e50d4e2c094344d75f339c1b5d65efe",
+    "docs/qa/browser-before-fix.json": "12e2294241075145bc8b03a96b4dd9a2d979a714808d5ebe70f4d145ace25afc",
+    "docs/qa/browser-csrf-diagnosis.json": "767f34bc5106145f3042b0f0afad1b49990ccf08a55c0ad8da171df86306fb21",
+    "docs/qa/browser-results.json": "de4c3ee7e112dd76c87da110708f62420ef01a957b5b4a197c4fc58596dd47c8",
+    "docs/qa/experiments-desktop.png": "d463aa4b35379f60c5ecc0609ac5f75bc4cc81ba2320f90f282d6e4b968a28fd",
+    "docs/qa/feedback-desktop.png": "488cce4adbcafb6d746d4b691e3e286288e9e663dedc9699ed89b7e28c672914",
+    "docs/qa/form-desktop.png": "5d8d7c3e122a74fddb983782c3073f7bbf8502a22062c1bc41b9545db40e9cd9",
+    "docs/qa/form-mobile.png": "528aa6fe385318b43bda763679652a70c877d8b142fd36396aee16298253c797",
+    "docs/qa/home-desktop.png": "2274868576c2669e5c7b2dae82c1278a7c7029647190e33d6b6aeded01a5ac8e",
+    "docs/qa/home-mobile.png": "acc355ad1218da35f9118552f37c57848c329fddb9221d8084f6e9f93671b05c",
+    "docs/qa/load_errors.png": "bcc31616eed921857fcaf449250cbda3e280564d11558387c297f7e68b51330a",
+    "docs/qa/load_latency.png": "54e8a33f29006cfdb46120c3e1879000a970b2824763861fbe68883e4a93b64a",
+    "docs/qa/load_summary.csv": "9176efa3ed5479ba19d5744a33b65147a2177af2dee82fe741b54e5bdaaa33fa",
+    "docs/qa/lookup-mobile.png": "607810c202da6ee30938107ff1c6cb817c9f9344bf16a5027ea696d61487acb8",
+    "docs/qa/paper-desktop.png": "958d28e23e30f575b60977d3fe206dadac2ffe3c4e4db1ae7d8afdea1c06ec35",
+    "docs/qa/quality-gate.json": "f18e862a0e825bfd1d7d3f6a92c6b6425970e096504845aad43b769e3e308969",
+    "docs/qa/survey-mobile.png": "4c03dc6103c22d7cc7dc2cfcea592b304cb1194847a60dfd4b80364f9be6f403",
+    "experiments/load_results/after_fix/raw.csv": "48c191b2148e4487979559132dd5515fec2f3fcac837e5271891412cc7db1184",
+    "experiments/load_results/after_fix/summary.json": "b36b5c820556dbcba5066d058dee3504154db21fbb37d7420ebcf041363b9af5",
+    "experiments/load_results/before_fix/raw.csv": "449f540545936551ec30cb73bd4f0d12dfd4c5427833077e5e7612c87f509190",
+    "experiments/load_results/before_fix/summary.json": "883596d53a452fd54a219f8c29f84b532f0b6376f9c369b2d8634976d2e3b3f3",
+    "experiments/load_results/diagnosis/raw.csv": "18ffb696e6794cae5cee5abd4913b699fb21c719c212e2556b9b3b0800794661",
+    "experiments/load_results/diagnosis/server-errors.jsonl": "bb767cf4f2c8787e1db7f25072337ffd04990a9d969c2d6446a39ad4ce0ce6c4",
+    "experiments/load_results/diagnosis/summary.json": "1f89cc147dc349cf4a4843691687815e9ff391185e7c28691fa5058fa6f5d292",
+    "experiments/load_results/qa_20261011t155753/raw.csv": "280d670dc26a34dd64fb48bae6e0ffe2fa78ea4f1d35b2ca05293cb9c6a68c0f",
+    "experiments/load_results/qa_20261011t155753/summary.json": "c5c807a4334363bdb856837b195dd71fc500302a123481ae63435d2e3a235d2e"
+  }
+}

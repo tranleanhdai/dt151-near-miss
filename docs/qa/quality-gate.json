@@ -1,0 +1,73 @@
+{
+  "status": "passed",
+  "generated_at": "2026-10-12T10:57:07.621371+07:00",
+  "pytest_tests": 57,
+  "browser_checks": 15,
+  "browser_issues": 0,
+  "load_before_errors": 87,
+  "load_diagnostic_errors": 92,
+  "load_after_errors": 0,
+  "load_attempts_per_run": 540,
+  "load_label": "qa_20261011t155753",
+  "ab_attempts": 1800,
+  "ab_system_errors": 0,
+  "reproduction": "passed",
+  "load_cases": [
+    {
+      "variant": "A",
+      "concurrency": 1,
+      "attempts": 90,
+      "errors": 0,
+      "p50_task_ms": 57.78279999958613,
+      "p95_task_ms": 63.15105000003314,
+      "max_task_ms": 67.73179999981949
+    },
+    {
+      "variant": "A",
+      "concurrency": 5,
+      "attempts": 90,
+      "errors": 0,
+      "p50_task_ms": 90.37499999976717,
+      "p95_task_ms": 249.0531950005788,
+      "max_task_ms": 423.724599999332
+    },
+    {
+      "variant": "A",
+      "concurrency": 10,
+      "attempts": 90,
+      "errors": 0,
+      "p50_task_ms": 126.71599999976024,
+      "p95_task_ms": 523.1295450000288,
+      "max_task_ms": 727.8153000006569
+    },
+    {
+      "variant": "B",
+      "concurrency": 1,
+      "attempts": 90,
+      "errors": 0,
+      "p50_task_ms": 62.228000000686734,
+      "p95_task_ms": 94.1629049999392,
+      "max_task_ms": 98.23729999880015
+    },
+    {
+      "variant": "B",
+      "concurrency": 5,
+      "attempts": 90,
+      "errors": 0,
+      "p50_task_ms": 124.56454999937705,
+      "p95_task_ms": 340.68897500055743,
+      "max_task_ms": 937.5586999994994
+    },
+    {
+      "variant": "B",
+      "concurrency": 10,
+      "attempts": 90,
+      "errors": 0,
+      "p50_task_ms": 227.03415000069072,
+      "p95_task_ms": 878.377024999554,
+      "max_task_ms": 1024.6122000007745
+    }
+  ],
+  "trust_score": null,
+  "trust_status": "Not Available"
+}

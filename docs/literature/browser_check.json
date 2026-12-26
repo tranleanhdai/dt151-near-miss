@@ -1,0 +1,1 @@
+{"status": "passed", "rows": 462, "checks": ["all_rows", "record_filter", "empty_filter_result", "reset_filter", "no_page_errors"], "browser": "installed Edge, headless"}

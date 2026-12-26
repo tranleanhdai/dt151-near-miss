@@ -1,0 +1,132 @@
+[
+  {
+    "command": [
+      "manage.py",
+      "check"
+    ],
+    "started_at": "2026-10-11T15:57:53.912590+00:00",
+    "finished_at": "2026-10-11T15:57:54.546586+00:00",
+    "exit_code": 0,
+    "log": "docs/qa/runs/20261011T155753/01.txt"
+  },
+  {
+    "command": [
+      "manage.py",
+      "makemigrations",
+      "--check",
+      "--dry-run"
+    ],
+    "started_at": "2026-10-11T15:57:54.546586+00:00",
+    "finished_at": "2026-10-11T15:57:55.114314+00:00",
+    "exit_code": 0,
+    "log": "docs/qa/runs/20261011T155753/02.txt"
+  },
+  {
+    "command": [
+      "-m",
+      "pytest",
+      "-q",
+      "--junitxml=docs/test-results.xml"
+    ],
+    "started_at": "2026-10-11T15:57:55.114314+00:00",
+    "finished_at": "2026-10-11T15:57:58.664644+00:00",
+    "exit_code": 0,
+    "log": "docs/qa/runs/20261011T155753/03.txt"
+  },
+  {
+    "command": [
+      "scripts/check_production_settings.py"
+    ],
+    "started_at": "2026-10-11T15:57:58.664644+00:00",
+    "finished_at": "2026-10-11T15:57:59.466372+00:00",
+    "exit_code": 0,
+    "log": "docs/qa/runs/20261011T155753/04.txt"
+  },
+  {
+    "command": [
+      "scripts/verify_runtime.py"
+    ],
+    "started_at": "2026-10-11T15:57:59.467368+00:00",
+    "finished_at": "2026-10-11T15:58:02.293819+00:00",
+    "exit_code": 0,
+    "log": "docs/qa/runs/20261011T155753/05.txt"
+  },
+  {
+    "command": [
+      "scripts/verify_browser.py"
+    ],
+    "started_at": "2026-10-11T15:58:02.294873+00:00",
+    "finished_at": "2026-10-11T15:58:09.313617+00:00",
+    "exit_code": 0,
+    "log": "docs/qa/runs/20261011T155753/06.txt"
+  },
+  {
+    "command": [
+      "scripts/run_load_test.py",
+      "--label",
+      "qa_20261011t155753"
+    ],
+    "started_at": "2026-10-11T15:58:09.314664+00:00",
+    "finished_at": "2026-10-11T15:58:31.630882+00:00",
+    "exit_code": 0,
+    "log": "docs/qa/runs/20261011T155753/07.txt"
+  },
+  {
+    "command": [
+      "scripts/run_all_experiments.py"
+    ],
+    "started_at": "2026-10-11T15:58:31.631803+00:00",
+    "finished_at": "2026-10-11T16:00:53.833552+00:00",
+    "exit_code": 0,
+    "log": "docs/qa/runs/20261011T155753/08.txt"
+  },
+  {
+    "command": [
+      "scripts/run_all_experiments.py",
+      "--output",
+      "experiments/reproduction"
+    ],
+    "started_at": "2026-10-11T16:00:53.834545+00:00",
+    "finished_at": "2026-10-11T16:03:13.944828+00:00",
+    "exit_code": 0,
+    "log": "docs/qa/runs/20261011T155753/09.txt"
+  },
+  {
+    "command": [
+      "scripts/verify_reproduction.py"
+    ],
+    "started_at": "2026-10-11T16:03:13.945828+00:00",
+    "finished_at": "2026-10-11T16:03:14.486832+00:00",
+    "exit_code": 0,
+    "log": "docs/qa/runs/20261011T155753/10.txt"
+  },
+  {
+    "command": [
+      "scripts/verify_environment.py"
+    ],
+    "started_at": "2026-10-11T16:03:14.487829+00:00",
+    "finished_at": "2026-10-11T16:03:14.698843+00:00",
+    "exit_code": 0,
+    "log": "docs/qa/runs/20261011T155753/11.txt"
+  },
+  {
+    "command": [
+      "scripts/summarize_qa.py",
+      "--load-label",
+      "qa_20261011t155753"
+    ],
+    "started_at": "2026-10-11T16:03:14.699829+00:00",
+    "finished_at": "2026-10-11T16:03:16.135220+00:00",
+    "exit_code": 0,
+    "log": "docs/qa/runs/20261011T155753/12.txt"
+  },
+  {
+    "command": [
+      "scripts/build_report.py"
+    ],
+    "started_at": "2026-10-11T16:03:16.135220+00:00",
+    "finished_at": "2026-10-11T16:03:16.646141+00:00",
+    "exit_code": 0,
+    "log": "docs/qa/runs/20261011T155753/13.txt"
+  }
+]

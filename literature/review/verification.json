@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "screened": 421,
+  "excluded": 384,
+  "fulltext_candidates": 37,
+  "provisionally_included": 12,
+  "unresolved": 25,
+  "verified_evidence_rows": 41,
+  "validation_scope": "Artifact consistency and provenance, not scientific correctness or human agreement"
+}

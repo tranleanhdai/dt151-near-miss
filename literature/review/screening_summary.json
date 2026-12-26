@@ -1,0 +1,32 @@
+{
+  "source_sha256": "10db77ab36f7522f7bbcf96059224fabf27520c4c86c21c00b46f54b80695f92",
+  "records": 421,
+  "decisions": {
+    "exclude": 384,
+    "retrieve_full_text": 37
+  },
+  "reason_counts": {
+    "CLINICAL_OR_INCIDENT_DATA": 286,
+    "POTENTIALLY_ELIGIBLE": 37,
+    "SIGNAL_ANALYSIS": 13,
+    "OTHER_FOCUS": 29,
+    "PRIMARY_OR_REPORT_DATA": 27,
+    "INCIDENT_DATA": 1,
+    "SINGLE_SYSTEM": 28
+  },
+  "evidence_levels": {
+    "title_only": 287,
+    "title_and_abstract": 134
+  },
+  "reviewer": "single AI reviewer",
+  "human_validation": "pending",
+  "title_duplicate_candidates": [
+    {
+      "indices": [
+        93,
+        109
+      ],
+      "status": "same title; possible publication versions; not automatically merged"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "cells": 182,
+  "supported": 24,
+  "uncertain": 158,
+  "decision_changes": 9,
+  "changed_content_rows": 10,
+  "carried_forward_positive_rows": 23,
+  "locators_checked": 45,
+  "source_hashes_checked": 13,
+  "submission_sha256": "4283457e004df72b595e26ffce173c8abaf6ab4141a77a9b16f6a566ae4f3792",
+  "revision_after_feedback": true,
+  "independent_new_reviewer": false,
+  "prior_labels_seen_declared": [
+    "no"
+  ],
+  "disclosure_note": "The reviewer received feedback identifying earlier supported cells. The no declaration cannot mean no exposure to any prior judgments; published matrix exposure is not established.",
+  "kappa": null,
+  "main_corpus_modified": false
+}

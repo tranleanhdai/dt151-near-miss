@@ -1,0 +1,13 @@
+{
+  "sections": 31,
+  "explicit_page_breaks": 30,
+  "embedded_figures": 12,
+  "word_count_markdown": 14011,
+  "actual_rendered_page_count": null,
+  "reason": "DOCX pagination requires Word or PDF rendering; target 20–30 pages, not verified page count.",
+  "tests": 64,
+  "failures": 0,
+  "runtime": "passed",
+  "reproduction": "passed",
+  "generated_at": "2026-10-24 11:25 +07"
+}

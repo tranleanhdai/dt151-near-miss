@@ -1,0 +1,13 @@
+{
+  "version": "1.0",
+  "seeds": [42, 123, 2026],
+  "variants": ["A", "B"],
+  "concurrency": [1, 5, 10],
+  "attempts_per_case": 30,
+  "payloads": "All valid synthetic events, seeded shuffle; no retries",
+  "transport": "Real loopback HTTP, Django threaded runserver, SQLite, DEBUG=False",
+  "timing": "Complete task: GET form + POST with CSRF; B also POST lookup",
+  "rate_policy": "Capacity mode: thresholds raised only in isolated QA settings. Rate-limit DB work retained. Production thresholds tested separately.",
+  "success_criteria": {"unexpected_errors": 0, "accepted_matches_database": true, "B_lookup_success": "all accepted"},
+  "limits": "Short local test, not production throughput, not human task timing; three seeds do not imply independent users."
+}

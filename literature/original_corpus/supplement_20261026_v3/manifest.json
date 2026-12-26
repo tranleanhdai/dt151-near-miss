@@ -1,0 +1,13 @@
+{
+  "literature/original_corpus/supplement_20261026_v3/decisions.csv": "ccb9b6b8ce33319c2bb10c0561bd0aa03c072c6dbca187848d676898644d36fa",
+  "literature/original_corpus/supplement_20261026_v3/comparison.csv": "e96eef93a1cd74757c759ba4303a0df4babd25c7834735bb0c20689751c69c1c",
+  "literature/original_corpus/supplement_20261026_v3/changes_from_v2.csv": "0c9b5f99ef4cf3b9edfa90c84d106a59356afe2e774f211f01d35470aaab4dd1",
+  "literature/original_corpus/supplement_20261026_v3/reading_scope.json": "8078524c2f88fa305f6d7fd6a51cb54818082a1523fe1a1e74860c02f8d86543",
+  "literature/original_corpus/supplement_20261026_v3/summary.json": "afe6c00aa1e41549c0b63faa5ad53793bd5fb185e1565086088e3d278f99219a",
+  "docs/incoming_review_results.md": "c095a3071b3d7d2b3780a0c2b4740576bcbbd30d6258361b3b0a32509f1c063e",
+  "docs/literature/supplement_20261026_review_matrix.png": "0240f8a7ced26661831890b79a44a4fd38d3f5f8d08c4122e6135f51fc0de1ef",
+  "docs/literature/supplement_20261026_comparison.png": "f5941e730be7adcd038bedb6de911afcd5a23bab4656ee7af84777de6b1c2c44",
+  "scripts/complete_incoming_review.py": "4af21147f3dcb4411349d3da5aac00642b034a9fe19e5ae81ef7aeeb7d49f93a",
+  "literature/original_corpus/independent_review/codebook.md": "62d8d254b6a36aeaa3fa0221c6d526d11e16f634f4d72c37deb531f2ac7734b6",
+  "literature/published_theme_matrix.csv": "af4571601b7a1a09d43e18940ced21da253c62a51cb0f033aa189cdd63fec29e"
+}

@@ -1,0 +1,85 @@
+﻿record_id,theme,published,evidence_status
+bib113,Case-focused,0,unassessed
+bib113,Competence,1,unassessed
+bib113,Confidentiality,0,supported
+bib113,Ease of use,0,supported
+bib113,Feedback,1,supported
+bib113,Impunity,1,supported
+bib113,Independence,1,unassessed
+bib113,Integration,0,unassessed
+bib113,Management support,0,unassessed
+bib113,Shared ownership and accountability,0,unassessed
+bib113,Speed and adaptivity,1,unassessed
+bib113,Standardization,1,supported
+bib113,System orientation,1,unassessed
+bib113,Voluntariness,1,supported
+bib118,Case-focused,0,unassessed
+bib118,Competence,1,supported
+bib118,Confidentiality,0,supported
+bib118,Ease of use,0,supported
+bib118,Feedback,0,unassessed
+bib118,Impunity,1,unassessed
+bib118,Independence,0,unassessed
+bib118,Integration,0,unassessed
+bib118,Management support,0,unassessed
+bib118,Shared ownership and accountability,0,unassessed
+bib118,Speed and adaptivity,0,unassessed
+bib118,Standardization,0,unassessed
+bib118,System orientation,0,unassessed
+bib118,Voluntariness,0,unassessed
+bib130,Case-focused,0,unassessed
+bib130,Competence,1,supported
+bib130,Confidentiality,0,supported
+bib130,Ease of use,0,supported
+bib130,Feedback,1,supported
+bib130,Impunity,1,supported
+bib130,Independence,0,unassessed
+bib130,Integration,0,unassessed
+bib130,Management support,1,supported
+bib130,Shared ownership and accountability,0,unassessed
+bib130,Speed and adaptivity,0,supported
+bib130,Standardization,0,unassessed
+bib130,System orientation,0,supported
+bib130,Voluntariness,0,unassessed
+bib147,Case-focused,1,unassessed
+bib147,Competence,1,unassessed
+bib147,Confidentiality,0,supported
+bib147,Ease of use,1,supported
+bib147,Feedback,0,supported
+bib147,Impunity,1,unassessed
+bib147,Independence,0,unassessed
+bib147,Integration,0,unassessed
+bib147,Management support,1,unassessed
+bib147,Shared ownership and accountability,0,unassessed
+bib147,Speed and adaptivity,0,unassessed
+bib147,Standardization,1,supported
+bib147,System orientation,1,unassessed
+bib147,Voluntariness,0,unassessed
+bib169,Case-focused,1,supported
+bib169,Competence,1,supported
+bib169,Confidentiality,0,supported
+bib169,Ease of use,0,unassessed
+bib169,Feedback,1,supported
+bib169,Impunity,1,unassessed
+bib169,Independence,1,supported
+bib169,Integration,0,unassessed
+bib169,Management support,0,unassessed
+bib169,Shared ownership and accountability,0,supported
+bib169,Speed and adaptivity,0,supported
+bib169,Standardization,1,unassessed
+bib169,System orientation,0,unassessed
+bib169,Voluntariness,1,supported
+bib174,Case-focused,1,unassessed
+bib174,Competence,1,supported
+bib174,Confidentiality,0,unassessed
+bib174,Ease of use,0,unassessed
+bib174,Feedback,1,supported
+bib174,Impunity,0,unassessed
+bib174,Independence,0,unassessed
+bib174,Integration,0,unassessed
+bib174,Management support,0,unassessed
+bib174,Shared ownership and accountability,0,unassessed
+bib174,Speed and adaptivity,0,unassessed
+bib174,Standardization,0,supported
+bib174,System orientation,1,unassessed
+bib174,Voluntariness,0,unassessed

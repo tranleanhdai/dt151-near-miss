@@ -1,0 +1,30 @@
+.venv/
+.env
+*.sqlite3
+*.sqlite3-*
+__pycache__/
+.pytest_cache/
+staticfiles/
+*.log
+!experiments/**/raw_results/*.log
+experiments/scratch/
+matplotlib-*/
+
+# File tạm, bản nháp và sao lưu cục bộ
+pytest-of-*/
+experiments/**/scratch/
+*.bak
+
+# Toàn văn bài báo: có bản quyền, không phát hành lại (xem docs/references.md)
+/tyaf019.pdf
+literature/incoming/*.pdf
+literature/**/cache/
+literature/**/fulltexts/
+literature/**/*.rar
+literature/**/*.pdf
+
+# Kịch bản thuyết trình cá nhân
+docs/kich_ban_*.docx
+literature/**/access_cache/
+literature/searches/*/page_*.json
+docs/presentation_assets/build_kich_ban*.js

@@ -1,0 +1,683 @@
+{
+  "kind": "synthetic technical measurement",
+  "runs": [
+    {
+      "seed": 42,
+      "variant": "B",
+      "attempts": 300,
+      "accepted": 240,
+      "validation_rejected": 60,
+      "system_errors": 0,
+      "system_error_rate": 0.0,
+      "technical_acceptance_rate": 0.8,
+      "input_completeness_mean": 0.96,
+      "input_completeness": {
+        "n": 300,
+        "mean": 0.96,
+        "median": 1.0,
+        "sd": 0.08013366759530133,
+        "min": 0.8,
+        "max": 1.0,
+        "p90": 1.0,
+        "p95": 1.0
+      },
+      "accepted_completeness": {
+        "n": 240,
+        "mean": 1.0,
+        "median": 1.0,
+        "sd": 0.0,
+        "min": 1.0,
+        "max": 1.0,
+        "p90": 1.0,
+        "p95": 1.0
+      },
+      "submit_latency_ms": {
+        "n": 300,
+        "mean": 29.824661999973614,
+        "median": 28.505800000857562,
+        "sd": 3.577520077227713,
+        "min": 26.32840000114811,
+        "max": 54.51630000061414,
+        "p90": 33.66352999928495,
+        "p95": 34.64289999956236
+      },
+      "feedback_seconds": {
+        "n": 240,
+        "mean": 0.0377775625,
+        "median": 0.037012,
+        "sd": 0.002806871500355577,
+        "min": 0.034719,
+        "max": 0.059004,
+        "p90": 0.039878000000000004,
+        "p95": 0.042570899999999995
+      },
+      "response_coverage": 1.0,
+      "feedback_censored": 0,
+      "runtime_seconds": 27.40255640000032,
+      "cpu_seconds": 25.9375,
+      "python_peak_allocated_bytes": 5751781,
+      "throughput_attempts_per_second": 10.94788367993274,
+      "trust_score": null,
+      "trust_status": "Not Available",
+      "human_task_completion": null,
+      "classification_consistency": 1.0,
+      "started_at": "2026-10-11T16:00:56.319290+00:00",
+      "finished_at": "2026-10-11T16:01:23.725834+00:00",
+      "config": {
+        "protocol_version": "1.0.0",
+        "seeds": [
+          42,
+          123,
+          2026
+        ],
+        "variants": [
+          "A",
+          "B"
+        ],
+        "events_per_seed": 300,
+        "weights": {
+          "title": 1,
+          "description": 1,
+          "category": 1,
+          "occurred_at": 1,
+          "severity": 1
+        },
+        "paired_input_policy": "Identical deterministic payload corruption for both variants. No simulated guidance advantage.",
+        "feedback_policy": "Every accepted report receives the same immediate scripted analyst review; B public delivery is checked, A delivery is not applicable.",
+        "success_criteria": {
+          "system_errors": 0,
+          "accepted_clean_payloads": "100%",
+          "reject_invalid_payloads": "100%",
+          "lookup_B": "100%",
+          "internal_feedback_exposed": 0
+        },
+        "inferential_unit": "seed; three paired technical repetitions, not independent human participants",
+        "trust_score": "Not Available",
+        "hypotheses": {
+          "H1": "Requires human guided-form study",
+          "H2": "Requires matched human analyst schedule and feedback quality assessment",
+          "H3": "Requires verified real participants",
+          "H4": "Requires observed human tasks"
+        },
+        "dataset_sha256": "bec106b84cb679c74dcc9cc2c4168362a09fd14a6db29185f2b8a99524af927f",
+        "protocol_sha256": "1e90b670b54a63109ec1c789ecf74d0481bad37f039342d9fe863db2b756575e",
+        "variant_order": [
+          "B",
+          "A"
+        ],
+        "environment": {
+          "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+          "django": "5.2.18",
+          "platform": "Windows-10-10.0.26100-SP0",
+          "processor": "Intel64 Family 6 Model 141 Stepping 1, GenuineIntel",
+          "transport": "Django in-process test client, real templates/ORM/CSRF, no network or browser"
+        }
+      }
+    },
+    {
+      "seed": 42,
+      "variant": "A",
+      "attempts": 300,
+      "accepted": 240,
+      "validation_rejected": 60,
+      "system_errors": 0,
+      "system_error_rate": 0.0,
+      "technical_acceptance_rate": 0.8,
+      "input_completeness_mean": 0.96,
+      "input_completeness": {
+        "n": 300,
+        "mean": 0.96,
+        "median": 1.0,
+        "sd": 0.08013366759530133,
+        "min": 0.8,
+        "max": 1.0,
+        "p90": 1.0,
+        "p95": 1.0
+      },
+      "accepted_completeness": {
+        "n": 240,
+        "mean": 1.0,
+        "median": 1.0,
+        "sd": 0.0,
+        "min": 1.0,
+        "max": 1.0,
+        "p90": 1.0,
+        "p95": 1.0
+      },
+      "submit_latency_ms": {
+        "n": 300,
+        "mean": 26.817449666705215,
+        "median": 25.77570000084961,
+        "sd": 2.474665444295891,
+        "min": 23.935400000482332,
+        "max": 35.87139999945066,
+        "p90": 30.876370001351464,
+        "p95": 31.863889999749517
+      },
+      "feedback_seconds": {
+        "mean": null,
+        "median": null,
+        "sd": null,
+        "min": null,
+        "max": null,
+        "p90": null,
+        "p95": null,
+        "n": 0
+      },
+      "response_coverage": null,
+      "feedback_censored": null,
+      "runtime_seconds": 19.522644099999525,
+      "cpu_seconds": 18.734375,
+      "python_peak_allocated_bytes": 2593915,
+      "throughput_attempts_per_second": 15.366770938574213,
+      "trust_score": null,
+      "trust_status": "Not Available",
+      "human_task_completion": null,
+      "classification_consistency": 1.0,
+      "started_at": "2026-10-11T16:01:23.750866+00:00",
+      "finished_at": "2026-10-11T16:01:43.277182+00:00",
+      "config": {
+        "protocol_version": "1.0.0",
+        "seeds": [
+          42,
+          123,
+          2026
+        ],
+        "variants": [
+          "A",
+          "B"
+        ],
+        "events_per_seed": 300,
+        "weights": {
+          "title": 1,
+          "description": 1,
+          "category": 1,
+          "occurred_at": 1,
+          "severity": 1
+        },
+        "paired_input_policy": "Identical deterministic payload corruption for both variants. No simulated guidance advantage.",
+        "feedback_policy": "Every accepted report receives the same immediate scripted analyst review; B public delivery is checked, A delivery is not applicable.",
+        "success_criteria": {
+          "system_errors": 0,
+          "accepted_clean_payloads": "100%",
+          "reject_invalid_payloads": "100%",
+          "lookup_B": "100%",
+          "internal_feedback_exposed": 0
+        },
+        "inferential_unit": "seed; three paired technical repetitions, not independent human participants",
+        "trust_score": "Not Available",
+        "hypotheses": {
+          "H1": "Requires human guided-form study",
+          "H2": "Requires matched human analyst schedule and feedback quality assessment",
+          "H3": "Requires verified real participants",
+          "H4": "Requires observed human tasks"
+        },
+        "dataset_sha256": "bec106b84cb679c74dcc9cc2c4168362a09fd14a6db29185f2b8a99524af927f",
+        "protocol_sha256": "1e90b670b54a63109ec1c789ecf74d0481bad37f039342d9fe863db2b756575e",
+        "variant_order": [
+          "B",
+          "A"
+        ],
+        "environment": {
+          "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+          "django": "5.2.18",
+          "platform": "Windows-10-10.0.26100-SP0",
+          "processor": "Intel64 Family 6 Model 141 Stepping 1, GenuineIntel",
+          "transport": "Django in-process test client, real templates/ORM/CSRF, no network or browser"
+        }
+      }
+    },
+    {
+      "seed": 123,
+      "variant": "B",
+      "attempts": 300,
+      "accepted": 240,
+      "validation_rejected": 60,
+      "system_errors": 0,
+      "system_error_rate": 0.0,
+      "technical_acceptance_rate": 0.8,
+      "input_completeness_mean": 0.96,
+      "input_completeness": {
+        "n": 300,
+        "mean": 0.96,
+        "median": 1.0,
+        "sd": 0.08013366759530133,
+        "min": 0.8,
+        "max": 1.0,
+        "p90": 1.0,
+        "p95": 1.0
+      },
+      "accepted_completeness": {
+        "n": 240,
+        "mean": 1.0,
+        "median": 1.0,
+        "sd": 0.0,
+        "min": 1.0,
+        "max": 1.0,
+        "p90": 1.0,
+        "p95": 1.0
+      },
+      "submit_latency_ms": {
+        "n": 300,
+        "mean": 27.897733333344757,
+        "median": 26.705400000537338,
+        "sd": 4.430379571447875,
+        "min": 24.328800000148476,
+        "max": 86.82129999942845,
+        "p90": 31.30047000140621,
+        "p95": 32.51737500013405
+      },
+      "feedback_seconds": {
+        "n": 240,
+        "mean": 0.035620650000000004,
+        "median": 0.034876500000000005,
+        "sd": 0.004811290682964735,
+        "min": 0.03188,
+        "max": 0.094725,
+        "p90": 0.0370607,
+        "p95": 0.0386122
+      },
+      "response_coverage": 1.0,
+      "feedback_censored": 0,
+      "runtime_seconds": 25.563357500001075,
+      "cpu_seconds": 24.546875,
+      "python_peak_allocated_bytes": 3934888,
+      "throughput_attempts_per_second": 11.735547648621171,
+      "trust_score": null,
+      "trust_status": "Not Available",
+      "human_task_completion": null,
+      "classification_consistency": 1.0,
+      "started_at": "2026-10-11T16:01:43.305997+00:00",
+      "finished_at": "2026-10-11T16:02:08.872756+00:00",
+      "config": {
+        "protocol_version": "1.0.0",
+        "seeds": [
+          42,
+          123,
+          2026
+        ],
+        "variants": [
+          "A",
+          "B"
+        ],
+        "events_per_seed": 300,
+        "weights": {
+          "title": 1,
+          "description": 1,
+          "category": 1,
+          "occurred_at": 1,
+          "severity": 1
+        },
+        "paired_input_policy": "Identical deterministic payload corruption for both variants. No simulated guidance advantage.",
+        "feedback_policy": "Every accepted report receives the same immediate scripted analyst review; B public delivery is checked, A delivery is not applicable.",
+        "success_criteria": {
+          "system_errors": 0,
+          "accepted_clean_payloads": "100%",
+          "reject_invalid_payloads": "100%",
+          "lookup_B": "100%",
+          "internal_feedback_exposed": 0
+        },
+        "inferential_unit": "seed; three paired technical repetitions, not independent human participants",
+        "trust_score": "Not Available",
+        "hypotheses": {
+          "H1": "Requires human guided-form study",
+          "H2": "Requires matched human analyst schedule and feedback quality assessment",
+          "H3": "Requires verified real participants",
+          "H4": "Requires observed human tasks"
+        },
+        "dataset_sha256": "652f6f156ae7610bd57c6293077611f843532dea5d36abfeaa3c974c367dd889",
+        "protocol_sha256": "1e90b670b54a63109ec1c789ecf74d0481bad37f039342d9fe863db2b756575e",
+        "variant_order": [
+          "B",
+          "A"
+        ],
+        "environment": {
+          "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+          "django": "5.2.18",
+          "platform": "Windows-10-10.0.26100-SP0",
+          "processor": "Intel64 Family 6 Model 141 Stepping 1, GenuineIntel",
+          "transport": "Django in-process test client, real templates/ORM/CSRF, no network or browser"
+        }
+      }
+    },
+    {
+      "seed": 123,
+      "variant": "A",
+      "attempts": 300,
+      "accepted": 240,
+      "validation_rejected": 60,
+      "system_errors": 0,
+      "system_error_rate": 0.0,
+      "technical_acceptance_rate": 0.8,
+      "input_completeness_mean": 0.96,
+      "input_completeness": {
+        "n": 300,
+        "mean": 0.96,
+        "median": 1.0,
+        "sd": 0.08013366759530133,
+        "min": 0.8,
+        "max": 1.0,
+        "p90": 1.0,
+        "p95": 1.0
+      },
+      "accepted_completeness": {
+        "n": 240,
+        "mean": 1.0,
+        "median": 1.0,
+        "sd": 0.0,
+        "min": 1.0,
+        "max": 1.0,
+        "p90": 1.0,
+        "p95": 1.0
+      },
+      "submit_latency_ms": {
+        "n": 300,
+        "mean": 26.550669333288777,
+        "median": 25.684600000204227,
+        "sd": 2.3564545633372593,
+        "min": 23.251799999343348,
+        "max": 34.78460000042105,
+        "p90": 30.478199999561184,
+        "p95": 31.477519999407377
+      },
+      "feedback_seconds": {
+        "mean": null,
+        "median": null,
+        "sd": null,
+        "min": null,
+        "max": null,
+        "p90": null,
+        "p95": null,
+        "n": 0
+      },
+      "response_coverage": null,
+      "feedback_censored": null,
+      "runtime_seconds": 18.8769153000012,
+      "cpu_seconds": 17.828125,
+      "python_peak_allocated_bytes": 3045555,
+      "throughput_attempts_per_second": 15.892427085265403,
+      "trust_score": null,
+      "trust_status": "Not Available",
+      "human_task_completion": null,
+      "classification_consistency": 1.0,
+      "started_at": "2026-10-11T16:02:08.894739+00:00",
+      "finished_at": "2026-10-11T16:02:27.775185+00:00",
+      "config": {
+        "protocol_version": "1.0.0",
+        "seeds": [
+          42,
+          123,
+          2026
+        ],
+        "variants": [
+          "A",
+          "B"
+        ],
+        "events_per_seed": 300,
+        "weights": {
+          "title": 1,
+          "description": 1,
+          "category": 1,
+          "occurred_at": 1,
+          "severity": 1
+        },
+        "paired_input_policy": "Identical deterministic payload corruption for both variants. No simulated guidance advantage.",
+        "feedback_policy": "Every accepted report receives the same immediate scripted analyst review; B public delivery is checked, A delivery is not applicable.",
+        "success_criteria": {
+          "system_errors": 0,
+          "accepted_clean_payloads": "100%",
+          "reject_invalid_payloads": "100%",
+          "lookup_B": "100%",
+          "internal_feedback_exposed": 0
+        },
+        "inferential_unit": "seed; three paired technical repetitions, not independent human participants",
+        "trust_score": "Not Available",
+        "hypotheses": {
+          "H1": "Requires human guided-form study",
+          "H2": "Requires matched human analyst schedule and feedback quality assessment",
+          "H3": "Requires verified real participants",
+          "H4": "Requires observed human tasks"
+        },
+        "dataset_sha256": "652f6f156ae7610bd57c6293077611f843532dea5d36abfeaa3c974c367dd889",
+        "protocol_sha256": "1e90b670b54a63109ec1c789ecf74d0481bad37f039342d9fe863db2b756575e",
+        "variant_order": [
+          "B",
+          "A"
+        ],
+        "environment": {
+          "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+          "django": "5.2.18",
+          "platform": "Windows-10-10.0.26100-SP0",
+          "processor": "Intel64 Family 6 Model 141 Stepping 1, GenuineIntel",
+          "transport": "Django in-process test client, real templates/ORM/CSRF, no network or browser"
+        }
+      }
+    },
+    {
+      "seed": 2026,
+      "variant": "B",
+      "attempts": 300,
+      "accepted": 240,
+      "validation_rejected": 60,
+      "system_errors": 0,
+      "system_error_rate": 0.0,
+      "technical_acceptance_rate": 0.8,
+      "input_completeness_mean": 0.96,
+      "input_completeness": {
+        "n": 300,
+        "mean": 0.96,
+        "median": 1.0,
+        "sd": 0.08013366759530133,
+        "min": 0.8,
+        "max": 1.0,
+        "p90": 1.0,
+        "p95": 1.0
+      },
+      "accepted_completeness": {
+        "n": 240,
+        "mean": 1.0,
+        "median": 1.0,
+        "sd": 0.0,
+        "min": 1.0,
+        "max": 1.0,
+        "p90": 1.0,
+        "p95": 1.0
+      },
+      "submit_latency_ms": {
+        "n": 300,
+        "mean": 27.663735666713666,
+        "median": 26.359149999734655,
+        "sd": 4.049868724370691,
+        "min": 23.574700000608573,
+        "max": 59.02729999979783,
+        "p90": 31.36451000063971,
+        "p95": 32.802640000682004
+      },
+      "feedback_seconds": {
+        "n": 240,
+        "mean": 0.03508607083333334,
+        "median": 0.0342345,
+        "sd": 0.0029362401411515645,
+        "min": 0.031026,
+        "max": 0.06742,
+        "p90": 0.0370107,
+        "p95": 0.03899945
+      },
+      "response_coverage": 1.0,
+      "feedback_censored": 0,
+      "runtime_seconds": 25.784921599999507,
+      "cpu_seconds": 24.671875,
+      "python_peak_allocated_bytes": 3741745,
+      "throughput_attempts_per_second": 11.634706696180364,
+      "trust_score": null,
+      "trust_status": "Not Available",
+      "human_task_completion": null,
+      "classification_consistency": 1.0,
+      "started_at": "2026-10-11T16:02:27.802185+00:00",
+      "finished_at": "2026-10-11T16:02:53.591942+00:00",
+      "config": {
+        "protocol_version": "1.0.0",
+        "seeds": [
+          42,
+          123,
+          2026
+        ],
+        "variants": [
+          "A",
+          "B"
+        ],
+        "events_per_seed": 300,
+        "weights": {
+          "title": 1,
+          "description": 1,
+          "category": 1,
+          "occurred_at": 1,
+          "severity": 1
+        },
+        "paired_input_policy": "Identical deterministic payload corruption for both variants. No simulated guidance advantage.",
+        "feedback_policy": "Every accepted report receives the same immediate scripted analyst review; B public delivery is checked, A delivery is not applicable.",
+        "success_criteria": {
+          "system_errors": 0,
+          "accepted_clean_payloads": "100%",
+          "reject_invalid_payloads": "100%",
+          "lookup_B": "100%",
+          "internal_feedback_exposed": 0
+        },
+        "inferential_unit": "seed; three paired technical repetitions, not independent human participants",
+        "trust_score": "Not Available",
+        "hypotheses": {
+          "H1": "Requires human guided-form study",
+          "H2": "Requires matched human analyst schedule and feedback quality assessment",
+          "H3": "Requires verified real participants",
+          "H4": "Requires observed human tasks"
+        },
+        "dataset_sha256": "b8147143353fdd7f9e1fdf2b10b9d3fba1fe6bd2adaba123cf29e680c4787011",
+        "protocol_sha256": "1e90b670b54a63109ec1c789ecf74d0481bad37f039342d9fe863db2b756575e",
+        "variant_order": [
+          "B",
+          "A"
+        ],
+        "environment": {
+          "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+          "django": "5.2.18",
+          "platform": "Windows-10-10.0.26100-SP0",
+          "processor": "Intel64 Family 6 Model 141 Stepping 1, GenuineIntel",
+          "transport": "Django in-process test client, real templates/ORM/CSRF, no network or browser"
+        }
+      }
+    },
+    {
+      "seed": 2026,
+      "variant": "A",
+      "attempts": 300,
+      "accepted": 240,
+      "validation_rejected": 60,
+      "system_errors": 0,
+      "system_error_rate": 0.0,
+      "technical_acceptance_rate": 0.8,
+      "input_completeness_mean": 0.96,
+      "input_completeness": {
+        "n": 300,
+        "mean": 0.96,
+        "median": 1.0,
+        "sd": 0.08013366759530133,
+        "min": 0.8,
+        "max": 1.0,
+        "p90": 1.0,
+        "p95": 1.0
+      },
+      "accepted_completeness": {
+        "n": 240,
+        "mean": 1.0,
+        "median": 1.0,
+        "sd": 0.0,
+        "min": 1.0,
+        "max": 1.0,
+        "p90": 1.0,
+        "p95": 1.0
+      },
+      "submit_latency_ms": {
+        "n": 300,
+        "mean": 26.648529000049166,
+        "median": 25.868000000627944,
+        "sd": 2.7350593474560134,
+        "min": 22.47239999996964,
+        "max": 47.67130000072939,
+        "p90": 30.641829999149195,
+        "p95": 31.41177999950742
+      },
+      "feedback_seconds": {
+        "mean": null,
+        "median": null,
+        "sd": null,
+        "min": null,
+        "max": null,
+        "p90": null,
+        "p95": null,
+        "n": 0
+      },
+      "response_coverage": null,
+      "feedback_censored": null,
+      "runtime_seconds": 18.894464199998765,
+      "cpu_seconds": 18.078125,
+      "python_peak_allocated_bytes": 3072783,
+      "throughput_attempts_per_second": 15.877666433114287,
+      "trust_score": null,
+      "trust_status": "Not Available",
+      "human_task_completion": null,
+      "classification_consistency": 1.0,
+      "started_at": "2026-10-11T16:02:53.614939+00:00",
+      "finished_at": "2026-10-11T16:03:12.513315+00:00",
+      "config": {
+        "protocol_version": "1.0.0",
+        "seeds": [
+          42,
+          123,
+          2026
+        ],
+        "variants": [
+          "A",
+          "B"
+        ],
+        "events_per_seed": 300,
+        "weights": {
+          "title": 1,
+          "description": 1,
+          "category": 1,
+          "occurred_at": 1,
+          "severity": 1
+        },
+        "paired_input_policy": "Identical deterministic payload corruption for both variants. No simulated guidance advantage.",
+        "feedback_policy": "Every accepted report receives the same immediate scripted analyst review; B public delivery is checked, A delivery is not applicable.",
+        "success_criteria": {
+          "system_errors": 0,
+          "accepted_clean_payloads": "100%",
+          "reject_invalid_payloads": "100%",
+          "lookup_B": "100%",
+          "internal_feedback_exposed": 0
+        },
+        "inferential_unit": "seed; three paired technical repetitions, not independent human participants",
+        "trust_score": "Not Available",
+        "hypotheses": {
+          "H1": "Requires human guided-form study",
+          "H2": "Requires matched human analyst schedule and feedback quality assessment",
+          "H3": "Requires verified real participants",
+          "H4": "Requires observed human tasks"
+        },
+        "dataset_sha256": "b8147143353fdd7f9e1fdf2b10b9d3fba1fe6bd2adaba123cf29e680c4787011",
+        "protocol_sha256": "1e90b670b54a63109ec1c789ecf74d0481bad37f039342d9fe863db2b756575e",
+        "variant_order": [
+          "B",
+          "A"
+        ],
+        "environment": {
+          "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+          "django": "5.2.18",
+          "platform": "Windows-10-10.0.26100-SP0",
+          "processor": "Intel64 Family 6 Model 141 Stepping 1, GenuineIntel",
+          "transport": "Django in-process test client, real templates/ORM/CSRF, no network or browser"
+        }
+      }
+    }
+  ]
+}

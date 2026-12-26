@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1140" viewBox="0 0 720 1140">
+  <defs>
+    <marker id="arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M1 1 L11 6 L1 11 Z" fill="#147d89"/>
+    </marker>
+    <style>
+      .label { font: 700 38px Arial, sans-serif; fill: #15384d; }
+      .number { font: 700 25px Arial, sans-serif; fill: white; }
+      .link { stroke: #147d89; stroke-width: 5; fill: none; marker-end: url(#arrow); }
+      .box { fill: #edf5f7; stroke: #9ebec9; stroke-width: 2; }
+    </style>
+  </defs>
+  <path class="link" d="M360 150 V204"/>
+  <path class="link" d="M360 330 V384"/>
+  <path class="link" d="M360 510 V564"/>
+  <path class="link" d="M360 690 V744"/>
+  <path class="link" d="M360 870 V924"/>
+  <rect class="box" x="70" y="40" width="580" height="110" rx="26"/>
+  <circle cx="135" cy="95" r="29" fill="#147d89"/>
+  <text class="number" x="135" y="104" text-anchor="middle">1</text>
+  <text class="label" x="395" y="108" text-anchor="middle">Tiếp nhận</text>
+  <rect class="box" x="70" y="220" width="580" height="110" rx="26"/>
+  <circle cx="135" cy="275" r="29" fill="#147d89"/>
+  <text class="number" x="135" y="284" text-anchor="middle">2</text>
+  <text class="label" x="395" y="288" text-anchor="middle">Xem xét</text>
+  <rect class="box" x="70" y="400" width="580" height="110" rx="26"/>
+  <circle cx="135" cy="455" r="29" fill="#147d89"/>
+  <text class="number" x="135" y="464" text-anchor="middle">3</text>
+  <text class="label" x="395" y="468" text-anchor="middle">Phân loại</text>
+  <rect x="70" y="580" width="580" height="110" rx="26" fill="#f6dfb8" stroke="#d7b782" stroke-width="2"/>
+  <circle cx="135" cy="635" r="29" fill="#147d89"/>
+  <text class="number" x="135" y="644" text-anchor="middle">4</text>
+  <text class="label" x="395" y="648" text-anchor="middle">Cần hành động</text>
+  <rect class="box" x="70" y="760" width="580" height="110" rx="26"/>
+  <circle cx="135" cy="815" r="29" fill="#147d89"/>
+  <text class="number" x="135" y="824" text-anchor="middle">5</text>
+  <text class="label" x="395" y="828" text-anchor="middle">Đã xử lý</text>
+  <rect x="70" y="940" width="580" height="110" rx="26" fill="#15384d"/>
+  <circle cx="135" cy="995" r="29" fill="#147d89"/>
+  <text class="number" x="135" y="1004" text-anchor="middle">6</text>
+  <text x="395" y="1008" text-anchor="middle" style="font:700 38px Arial,sans-serif;fill:white">Đóng</text>
+</svg>

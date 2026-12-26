@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+{% block title %}DT151 · Đối chiếu bài báo{% endblock %}
+{% block content %}
+<div class="page-heading"><p class="eyebrow">TÁI HIỆN NGHIÊN CỨU</p><h1>Đối chiếu bài báo và bằng chứng.</h1><a href="{% url 'dashboard' %}">← Điều hành</a></div>
+{% if unavailable %}<div class="notice" role="alert">Dữ liệu nghiên cứu chưa sẵn sàng hoặc không đồng bộ. Hãy chạy lại bước tổng hợp dữ liệu trước khi xem kết quả.</div>
+{% else %}
+<p>Phiên bản mã hóa {{ summary.coding_version }}. Dữ liệu dưới đây lấy từ tài liệu thuộc tập gốc của bài báo Ebert và cộng sự (2025).</p>
+<div class="grid three">
+<section class="card"><h2>Tài liệu</h2><strong class="stat">{{ summary.fulltexts_retrieved }}/{{ summary.published_documents }}</strong><p>Đã có toàn văn; {{ summary.documents_with_targeted_evidence }} tài liệu được trích bằng chứng có mục tiêu.</p></section>
+<section class="card"><h2>Liên kết có bằng chứng</h2><strong class="stat">{{ summary.evidence_links }}</strong><p>{{ summary.shared_links }} trùng ma trận bài báo; {{ summary.additional_links }} liên kết bổ sung.</p></section>
+<section class="card"><h2>Phần chưa kết luận</h2><strong class="stat">{{ summary.unknown_cells }}</strong><p>{{ summary.ambiguous_cells }} ô cần thêm bằng chứng; {{ summary.unassessed_cells }} ô chưa đánh giá.</p></section>
+</div>
+<div class="notice section">Đây là trích xuất có mục tiêu, do một AI thực hiện khi đã biết nhóm chủ đề gốc; chưa có người kiểm định độc lập. Ô chưa có bằng chứng không được tính là “không có chủ đề”. Các số này không phải độ chính xác hay phần trăm hoàn thành dự án. Trên tập tài liệu đã mã hóa, còn {{ summary.published_links_not_yet_recovered }} liên kết của bài báo chưa tái thu được.</div>
+<section class="card section"><h2>Tra cứu bằng chứng</h2>
+<form method="get"><label for="q">Tìm mã tài liệu, nội dung hoặc vị trí</label><input id="q" name="q" value="{{ q }}"><label for="theme">Chủ đề</label><select id="theme" name="theme"><option value="">Tất cả chủ đề</option>{% for item in themes %}<option value="{{ item }}" {% if item == theme %}selected{% endif %}>{{ item }}</option>{% endfor %}</select><button type="submit">Lọc bằng chứng</button> <a href="{% url 'research' %}">Đặt lại</a></form>
+<p role="status">{{ page.paginator.count }} kết quả · Trang {{ page.number }}/{{ page.paginator.num_pages }}</p>
+{% for row in page %}<article><h3>{{ row.record_id }} · {{ row.theme }}</h3><p>{{ row.paraphrase }}</p><p class="quiet">Vị trí: {{ row.locator }} · Kiểm định bởi người: {{ row.human_validation }}</p><a href="{{ row.source_url }}" rel="noopener noreferrer">Mở nguồn tài liệu</a></article>{% empty %}<p>Không có bằng chứng khớp bộ lọc.</p>{% endfor %}
+<nav aria-label="Phân trang bằng chứng">{% if page.has_previous %}<a href="?{{ filter_query }}&amp;page={{ page.previous_page_number }}">← Trang trước</a>{% endif %} {% if page.has_next %}<a href="?{{ filter_query }}&amp;page={{ page.next_page_number }}">Trang sau →</a>{% endif %}</nav></section>
+<section class="card section"><h2>Nhãn cần thêm bằng chứng</h2><p>Các quyết định rà soát dưới đây vẫn cần kiểm định độc lập.</p>{% for row in reconsidered %}<details><summary>{{ row.record_id }} · {{ row.theme }} · {{ row.decision }}</summary><p>{{ row.rationale_vi }}</p><p>Vị trí: {{ row.locator }}</p></details>{% endfor %}</section>
+<section class="card section"><h2>Tình trạng 37 tài liệu gốc</h2>{% for row in sources %}<details><summary>{{ row.record_id }} · {{ row.title }}</summary><p>{{ row.year }} · Truy cập: {{ row.access_status }} · Mã hóa: {{ row.coding_status }}</p></details>{% endfor %}</section>
+{% endif %}{% endblock %}

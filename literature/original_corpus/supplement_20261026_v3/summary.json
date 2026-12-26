@@ -1,0 +1,21 @@
+{
+  "documents": 6,
+  "cells": 84,
+  "reviewed_cells": 84,
+  "unassessed_cells": 0,
+  "status_counts": {
+    "supported": 67,
+    "uncertain": 8,
+    "not_found_in_scope": 9
+  },
+  "shared_links": 31,
+  "additional_links": 36,
+  "published_links": 32,
+  "scope_complete_for_available_files": true,
+  "all_supplements_available": false,
+  "independent_validation": false,
+  "accuracy": null,
+  "kappa": null,
+  "raw_pdf_blocks_verified": 1697,
+  "retained_prior_supported": 32
+}

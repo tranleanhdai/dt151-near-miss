@@ -1,0 +1,325 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "hash:experiments/near_miss_upgrade/workflow.py",
+      "passed": true
+    },
+    {
+      "name": "hash:experiments/near_miss_upgrade/decision.py",
+      "passed": true
+    },
+    {
+      "name": "hash:scripts/evaluate_evidence_workflow.py",
+      "passed": true
+    },
+    {
+      "name": "hash:scripts/prepare_evidence_workflow.py",
+      "passed": true
+    },
+    {
+      "name": "hash:scripts/evidence_workflow.py",
+      "passed": true
+    },
+    {
+      "name": "hash:experiments/evidence_workflow_results/v2_20261207_final/cases.json",
+      "passed": true
+    },
+    {
+      "name": "hash:experiments/evidence_workflow_results/v2_20261207_final/predictions.json",
+      "passed": true
+    },
+    {
+      "name": "hash:experiments/evidence_workflow_results/v2_20261207_final/report.md",
+      "passed": true
+    },
+    {
+      "name": "hash:experiments/evidence_workflow_results/v2_20261207_final/summary.json",
+      "passed": true
+    },
+    {
+      "name": "dataset_reproducible",
+      "passed": true
+    },
+    {
+      "name": "replay:near_miss/supported",
+      "passed": true
+    },
+    {
+      "name": "contract:near_miss/supported",
+      "passed": true
+    },
+    {
+      "name": "replay:near_miss/missing_harm",
+      "passed": true
+    },
+    {
+      "name": "contract:near_miss/missing_harm",
+      "passed": true
+    },
+    {
+      "name": "replay:near_miss/unknown_harm",
+      "passed": true
+    },
+    {
+      "name": "contract:near_miss/unknown_harm",
+      "passed": true
+    },
+    {
+      "name": "replay:near_miss/unreviewed_harm",
+      "passed": true
+    },
+    {
+      "name": "contract:near_miss/unreviewed_harm",
+      "passed": true
+    },
+    {
+      "name": "replay:near_miss/opposing_reviewed",
+      "passed": true
+    },
+    {
+      "name": "contract:near_miss/opposing_reviewed",
+      "passed": true
+    },
+    {
+      "name": "replay:near_miss/opposing_unreviewed",
+      "passed": true
+    },
+    {
+      "name": "contract:near_miss/opposing_unreviewed",
+      "passed": true
+    },
+    {
+      "name": "replay:near_miss/other_scope",
+      "passed": true
+    },
+    {
+      "name": "contract:near_miss/other_scope",
+      "passed": true
+    },
+    {
+      "name": "replay:near_miss/other_window",
+      "passed": true
+    },
+    {
+      "name": "contract:near_miss/other_window",
+      "passed": true
+    },
+    {
+      "name": "replay:near_miss/other_report",
+      "passed": true
+    },
+    {
+      "name": "contract:near_miss/other_report",
+      "passed": true
+    },
+    {
+      "name": "replay:near_miss/duplicate_source",
+      "passed": true
+    },
+    {
+      "name": "contract:near_miss/duplicate_source",
+      "passed": true
+    },
+    {
+      "name": "replay:near_miss/withdraw_support",
+      "passed": true
+    },
+    {
+      "name": "contract:near_miss/withdraw_support",
+      "passed": true
+    },
+    {
+      "name": "replay:marginal_incident/supported",
+      "passed": true
+    },
+    {
+      "name": "contract:marginal_incident/supported",
+      "passed": true
+    },
+    {
+      "name": "replay:marginal_incident/missing_harm",
+      "passed": true
+    },
+    {
+      "name": "contract:marginal_incident/missing_harm",
+      "passed": true
+    },
+    {
+      "name": "replay:marginal_incident/unknown_harm",
+      "passed": true
+    },
+    {
+      "name": "contract:marginal_incident/unknown_harm",
+      "passed": true
+    },
+    {
+      "name": "replay:marginal_incident/unreviewed_harm",
+      "passed": true
+    },
+    {
+      "name": "contract:marginal_incident/unreviewed_harm",
+      "passed": true
+    },
+    {
+      "name": "replay:marginal_incident/opposing_reviewed",
+      "passed": true
+    },
+    {
+      "name": "contract:marginal_incident/opposing_reviewed",
+      "passed": true
+    },
+    {
+      "name": "replay:marginal_incident/opposing_unreviewed",
+      "passed": true
+    },
+    {
+      "name": "contract:marginal_incident/opposing_unreviewed",
+      "passed": true
+    },
+    {
+      "name": "replay:marginal_incident/other_scope",
+      "passed": true
+    },
+    {
+      "name": "contract:marginal_incident/other_scope",
+      "passed": true
+    },
+    {
+      "name": "replay:marginal_incident/other_window",
+      "passed": true
+    },
+    {
+      "name": "contract:marginal_incident/other_window",
+      "passed": true
+    },
+    {
+      "name": "replay:marginal_incident/other_report",
+      "passed": true
+    },
+    {
+      "name": "contract:marginal_incident/other_report",
+      "passed": true
+    },
+    {
+      "name": "replay:marginal_incident/duplicate_source",
+      "passed": true
+    },
+    {
+      "name": "contract:marginal_incident/duplicate_source",
+      "passed": true
+    },
+    {
+      "name": "replay:marginal_incident/withdraw_support",
+      "passed": true
+    },
+    {
+      "name": "contract:marginal_incident/withdraw_support",
+      "passed": true
+    },
+    {
+      "name": "replay:critical_incident/supported",
+      "passed": true
+    },
+    {
+      "name": "contract:critical_incident/supported",
+      "passed": true
+    },
+    {
+      "name": "replay:critical_incident/missing_harm",
+      "passed": true
+    },
+    {
+      "name": "contract:critical_incident/missing_harm",
+      "passed": true
+    },
+    {
+      "name": "replay:critical_incident/unknown_harm",
+      "passed": true
+    },
+    {
+      "name": "contract:critical_incident/unknown_harm",
+      "passed": true
+    },
+    {
+      "name": "replay:critical_incident/unreviewed_harm",
+      "passed": true
+    },
+    {
+      "name": "contract:critical_incident/unreviewed_harm",
+      "passed": true
+    },
+    {
+      "name": "replay:critical_incident/opposing_reviewed",
+      "passed": true
+    },
+    {
+      "name": "contract:critical_incident/opposing_reviewed",
+      "passed": true
+    },
+    {
+      "name": "replay:critical_incident/opposing_unreviewed",
+      "passed": true
+    },
+    {
+      "name": "contract:critical_incident/opposing_unreviewed",
+      "passed": true
+    },
+    {
+      "name": "replay:critical_incident/other_scope",
+      "passed": true
+    },
+    {
+      "name": "contract:critical_incident/other_scope",
+      "passed": true
+    },
+    {
+      "name": "replay:critical_incident/other_window",
+      "passed": true
+    },
+    {
+      "name": "contract:critical_incident/other_window",
+      "passed": true
+    },
+    {
+      "name": "replay:critical_incident/other_report",
+      "passed": true
+    },
+    {
+      "name": "contract:critical_incident/other_report",
+      "passed": true
+    },
+    {
+      "name": "replay:critical_incident/duplicate_source",
+      "passed": true
+    },
+    {
+      "name": "contract:critical_incident/duplicate_source",
+      "passed": true
+    },
+    {
+      "name": "replay:critical_incident/withdraw_support",
+      "passed": true
+    },
+    {
+      "name": "contract:critical_incident/withdraw_support",
+      "passed": true
+    },
+    {
+      "name": "prediction_count",
+      "passed": true
+    },
+    {
+      "name": "auto_demo",
+      "passed": true
+    },
+    {
+      "name": "enter_demo",
+      "passed": true
+    },
+    {
+      "name": "windows_launcher_from_parent",
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+﻿record_id,theme,previous_status,current_status,locator,rationale
+bib147,Standardization,supported,supported,page_0003_block_007,Define reportable events and use error taxonomies to make reporting consistent.
+bib147,Confidentiality,supported,supported,page_0005_block_006,"Anonymous or confidential reporting protects reporters, but anonymity limits follow-up."
+bib147,Feedback,supported,supported,page_0011_block_005,Return report status and corrective-action information to demonstrate usefulness.
+bib147,Ease of use,supported,supported,page_0017_block_009,"Usability, low time burden and fit with workflow contribute to reporting success."
+bib147,Competence,unassessed,supported,page_0009_block_015..page_0009_block_018,Table 1 recommends initial and continuing reporting training tailored to professional groups.
+bib147,Impunity,unassessed,supported,page_0008_block_011,A just culture avoids punishment for unintentional errors and supports learning.
+bib147,Independence,unassessed,supported,page_0009_block_027..page_0009_block_028,External or independent analysis is proposed to protect reporters.
+bib147,Integration,unassessed,supported,page_0015_block_005,Reporting should be integrated into clinical workflow and the wider safety cycle.
+bib147,Management support,unassessed,supported,page_0016_block_004,Management provides time and financial resources for controls derived from reporting.
+bib147,Speed and adaptivity,unassessed,supported,page_0011_block_005..page_0011_block_006,Timely feedback is explicitly linked to trust and continued reporting; not a measured causal effect here.
+bib147,System orientation,unassessed,supported,page_0009_block_020..page_0009_block_021,Table 1 contrasts system-based causes with blaming individuals.
+bib147,Voluntariness,unassessed,supported,page_0005_block_004,Contrasts voluntary learning with mandatory accountability and their trade-offs.
+bib147,Case-focused,unassessed,uncertain,page_0004_block_004..page_0004_block_005,"Narrative detail and its analysis are discussed, but a distinct case-focused learning approach is less explicit than the aggregate/system model."
+bib147,Shared ownership and accountability,unassessed,uncertain,page_0006_block_002,Clinician participation in design is clear; shared ownership/accountability is not established merely by consultation or division of safety roles.
+bib174,Competence,supported,supported,page_0002_block_007,Specialty and human-performance experts should jointly interpret reports.
+bib174,Standardization,supported,supported,page_0002_block_014,National and local analyses should use a standardized framework.
+bib174,Feedback,supported,supported,page_0002_block_008,Return learning to management and frontline staff to sustain participation.
+bib174,Case-focused,unassessed,supported,page_0002_block_013,Detailed reconstruction of an incident chain guides interventions to prevent recurrence.
+bib174,Ease of use,unassessed,supported,page_0004_block_015,Long forms and insufficient reporting time are organizational barriers.
+bib174,Impunity,unassessed,supported,page_0002_block_017,Replace routine assignment of blame with a mutual search for improvement.
+bib174,Independence,unassessed,supported,page_0002_block_004..page_0002_block_005,Data-input systems should be independent and non-punitive.
+bib174,Integration,unassessed,supported,page_0002_block_014,National reporting must work alongside local risk management for analysis and learning.
+bib174,Management support,unassessed,supported,page_0005_block_003..page_0005_block_004,Leadership action and executive walkrounds support use of reported information.
+bib174,Shared ownership and accountability,unassessed,supported,page_0005_block_005..page_0005_block_006,Three partner bodies jointly develop the reporting system and contribute distinct governance and professional responsibilities.
+bib174,Speed and adaptivity,unassessed,supported,page_0005_block_003,Timeliness of data and sustained feedback are identified as factors for improvement.
+bib174,System orientation,unassessed,supported,page_0003_block_002..page_0003_block_003,Analyze organizational conditions and latent failures rather than only frontline acts.
+bib174,Confidentiality,unassessed,not_found_in_scope,,No substantive anonymity/confidentiality design discussion found in main text/Table 1; a reference title mentioning anonymity is not sufficient.
+bib174,Voluntariness,unassessed,not_found_in_scope,,"Participation and under-reporting are discussed, but no explicit voluntary/mandatory design comparison was located in the main text; reference titles excluded."
+bib113,Confidentiality,supported,supported,page_0008_block_006,Confidentiality should coexist with dialogue needed for additional incident information.
+bib113,Impunity,supported,supported,page_0008_block_006,Non-punitive reporting is identified as a condition promoting reporting.
+bib113,Voluntariness,supported,supported,page_0008_block_006,Voluntary reporting serves learning despite possible under-reporting.
+bib113,Standardization,supported,supported,page_0008_block_008,Use common terminology and classification for consistent causal analysis.
+bib113,Feedback,supported,supported,page_0008_block_009,Feedback should communicate vulnerabilities and corrective action to reporters and staff.
+bib113,Ease of use,supported,supported,page_0008_block_012,"Reporting forms should be clear, easy and quick to complete."
+bib113,Case-focused,unassessed,supported,page_0008_block_010,The safety cycle explicitly includes root-cause analysis of specific incidents and resulting preventive measures.
+bib113,Competence,unassessed,supported,page_0010_block_005,"Trained experts should support analysis, feedback, implementation and follow-up."
+bib113,Independence,unassessed,supported,page_0005_block_092,Table 2 defines independence from authorities able to punish a reporter or hospital.
+bib113,Integration,unassessed,supported,page_0008_block_006,An integrated reporting approach across phases of a hospital stay captures contributing events.
+bib113,Management support,unassessed,supported,page_0010_block_002,Successful implementation requires local leadership and a safe reporting climate.
+bib113,Speed and adaptivity,unassessed,supported,page_0008_block_009,Effective feedback includes timely corrective action.
+bib113,System orientation,unassessed,supported,page_0007_block_003,Recommendations should change care systems and processes rather than target individual performance.
+bib113,Shared ownership and accountability,unassessed,uncertain,page_0007_block_001,"Multidisciplinary implementation and discussion are present, but joint ownership/accountability is not explicit; missing online supplements may contain more detail."
+bib118,Competence,supported,supported,page_0010_block_009,Education addressing knowledge and attitude gaps can increase adverse-reaction reporting.
+bib118,Ease of use,supported,supported,page_0010_block_003,Accessible forms and reduced bureaucratic burden can address barriers to reporting.
+bib118,Confidentiality,supported,supported,page_0010_block_003,Reluctance to disclose confidential patient information can deter reporting despite confidentiality guarantees.
+bib118,Feedback,unassessed,supported,page_0007_block_013..page_0007_block_022,"Table II includes feedback among factors associated with reporting; this records theme presence, not an effect size or direction."
+bib118,Impunity,unassessed,supported,page_0009_block_005,Fear of litigation/investigation is discussed but found less prominent than knowledge-related factors; not evidence that immunity is effective.
+bib118,Voluntariness,unassessed,supported,page_0001_block_006,The reviewed system is explicitly voluntary and its under-reporting limitation is central to the study.
+bib118,Case-focused,unassessed,not_found_in_scope,,The supplied review analyzes reporting determinants rather than a case/narrative learning method; a thalidomide illustration alone does not establish that design theme.
+bib118,Independence,unassessed,not_found_in_scope,,No independent collecting/analysing body proposed in supplied main text and tables.
+bib118,Integration,unassessed,not_found_in_scope,,"Database incorporation and online forms are mentioned, but no linkage with other workflows or safety programs meeting the codebook was found."
+bib118,Management support,unassessed,not_found_in_scope,,Organizational leadership/resources for incident reporting not substantively discussed; research funding acknowledgment is not management support.
+bib118,Shared ownership and accountability,unassessed,uncertain,page_0008_block_001,"Some pharmacists see reporting as physicians responsibility, but shared ownership or a joint responsibility model is not established."
+bib118,Speed and adaptivity,unassessed,uncertain,page_0010_block_010,Earlier public-health alerts are a hoped-for consequence of higher reporting; prompt processing/feedback by the reporting system is not directly specified.
+bib118,Standardization,unassessed,not_found_in_scope,,"Inman categories standardize this review analysis, not incident reporting or investigation; no qualifying reporting-standard design evidence found."
+bib118,System orientation,unassessed,not_found_in_scope,,Focus is professional knowledge/attitudes; no explicit system-versus-individual causal investigation design found.
+bib130,Impunity,supported,supported,page_0015_block_002..page_0015_block_004,Supervisors blaming and punishing nurses discourages reporting; supportive responses are needed.
+bib130,Confidentiality,supported,supported,page_0015_block_007..page_0015_block_012,Lack of confidentiality and anonymity is identified as a reporting barrier.
+bib130,Ease of use,supported,supported,page_0017_block_020..page_0017_block_026,"Difficult reporting processes, time constraints and workload deter reports."
+bib130,Competence,supported,supported,page_0018_block_004..page_0018_block_013,Training should address reporting skills and uncertainty about what constitutes a reportable error.
+bib130,Feedback,supported,supported,page_0017_block_013..page_0017_block_019,Absent feedback and follow-up make reporting appear futile.
+bib130,Management support,supported,supported,page_0018_block_014..page_0018_block_018,Nursing administration and organizational leaders should provide training and a supportive reporting environment.
+bib130,System orientation,supported,supported,page_0018_block_014..page_0018_block_018,Investigate system errors rather than blaming individual reporters.
+bib130,Speed and adaptivity,supported,supported,page_0018_block_019..page_0018_block_023,The discussion endorses timely corrective action as a condition of effective safety feedback.
+bib130,Case-focused,unassessed,supported,page_0003_block_022..page_0004_block_003,Analyzing and communicating an incident in its circumstances enables learning and recurrence prevention.
+bib130,Integration,unassessed,supported,page_0038_block_007..page_0038_block_009,Credible findings identify poor integration of computerized/conventional and multi-department reporting.
+bib130,Shared ownership and accountability,unassessed,supported,page_0005_block_006..page_0005_block_013,Restorative practice is linked to shared accountability and engagement in solutions.
+bib130,Standardization,unassessed,supported,page_0004_block_011..page_0004_block_019,Defines and classifies reportable incidents and explicitly sets reporting scope.
+bib130,Voluntariness,unassessed,supported,page_0019_block_009..page_0019_block_026,Contrasts voluntary protected learning systems with mandated adverse-event reports.
+bib130,Independence,unassessed,uncertain,page_0038_block_018..page_0038_block_020,"Managerial gatekeeping is described, but an independent reporting/analysis authority is not explicitly proposed; do not infer independence from criticism of managers."
+bib169,Independence,supported,supported,page_0064_block_004,Collection and analysis should be conducted by a respected body independent of stakeholder oversight pressures.
+bib169,Competence,supported,supported,page_0067_block_005,Experts must understand task details and context; classification alone cannot replace expertise.
+bib169,Case-focused,supported,supported,page_0067_block_005..page_0067_block_006,Preserve narratives and interpret individual incidents in context rather than merely counting categories.
+bib169,Confidentiality,supported,supported,page_0067_block_006,ASRS retains narratives while removing information needed to de-identify reports.
+bib169,Voluntariness,supported,supported,page_0065_block_004,Mandatory rules do not eliminate discretion and under-reporting; participation remains effectively voluntary.
+bib169,Feedback,supported,supported,page_0068_block_001,A de-identified aircraft incident was communicated to the parties needing to act.
+bib169,Speed and adaptivity,supported,supported,page_0068_block_001,The example describes communicating a serious hazard and initial handling within 24 hours.
+bib169,Shared ownership and accountability,supported,supported,page_0068_block_004,"Stakeholders throughout the domain share responsibility for applying knowledge to research, regulation and operational decisions."
+bib169,Impunity,unassessed,supported,page_0071_block_004,Legal immunity for ASRS reports is described as essential to the survival of the reporting system.
+bib169,Standardization,unassessed,supported,page_0072_block_004,Common coded fields index narratives; classification complements rather than replaces expert reading.
+bib169,Integration,unassessed,supported,page_0068_block_003..page_0068_block_004,"Reporting knowledge must be combined with analytical studies, research and stakeholder action; reporting alone is insufficient."
+bib169,Ease of use,unassessed,not_found_in_scope,,"Narrative richness, analytical expertise and system cost are discussed; no explicit reduction of reporter effort/access barriers found within Appendix B."
+bib169,Management support,unassessed,uncertain,page_0064_block_005..page_0065_block_002,"Funding/expertise and agency sponsorship are discussed, but organizational management support is not cleanly separated from external governance."
+bib169,System orientation,unassessed,uncertain,page_0068_block_001,"The aircraft example identifies design conditions, but a general system-versus-individual orientation is not sufficiently explicit under the strict codebook."

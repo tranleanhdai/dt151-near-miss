@@ -1,0 +1,53 @@
+{
+  "unit": "paired seed-level technical runs; n=3; no human inference",
+  "metrics": {
+    "input_completeness_mean": {
+      "n_seed_pairs": 3,
+      "difference_B_minus_A": 0.0,
+      "differences": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "paired_t_95_ci_descriptive": [
+        0.0,
+        0.0
+      ],
+      "cohen_dz": null,
+      "exact_sign_flip_p": 1.0,
+      "interpretation": "Exploratory technical repetitions only. Zero variance CI is degenerate, not certainty about users."
+    },
+    "system_error_rate": {
+      "n_seed_pairs": 3,
+      "difference_B_minus_A": 0.0,
+      "differences": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "paired_t_95_ci_descriptive": [
+        0.0,
+        0.0
+      ],
+      "cohen_dz": null,
+      "exact_sign_flip_p": 1.0,
+      "interpretation": "Exploratory technical repetitions only. Zero variance CI is degenerate, not certainty about users."
+    },
+    "runtime_seconds": {
+      "n_seed_pairs": 3,
+      "difference_B_minus_A": 7.084307233333675,
+      "differences": [
+        7.504876499999227,
+        6.916322100001707,
+        6.83172310000009
+      ],
+      "paired_t_95_ci_descriptive": [
+        6.1734442586778355,
+        7.995170207989514
+      ],
+      "cohen_dz": 19.32057318127264,
+      "exact_sign_flip_p": 0.25,
+      "interpretation": "Exploratory technical repetitions only. Zero variance CI is degenerate, not certainty about users."
+    }
+  }
+}

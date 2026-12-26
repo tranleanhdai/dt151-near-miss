@@ -1,0 +1,103 @@
+{
+  "status": "empty_template_not_observed_data",
+  "version": "pilot_1",
+  "reviewer_id": null,
+  "allowed_labels": [
+    "near_miss",
+    "marginal_incident",
+    "critical_incident",
+    "vulnerability",
+    "predisposing_condition",
+    "threat_actor",
+    "threat_source",
+    "adverse_impact",
+    "insufficient_information"
+  ],
+  "instructions": "Copy separately for R1/R2. Do not read the other reviewer or algorithm outputs before independent coding.",
+  "cases": [
+    {
+      "case_id": "C01",
+      "label": null,
+      "rationale": null,
+      "missing_questions": [],
+      "confidence_1_to_5": null
+    },
+    {
+      "case_id": "C02",
+      "label": null,
+      "rationale": null,
+      "missing_questions": [],
+      "confidence_1_to_5": null
+    },
+    {
+      "case_id": "C03",
+      "label": null,
+      "rationale": null,
+      "missing_questions": [],
+      "confidence_1_to_5": null
+    },
+    {
+      "case_id": "C04",
+      "label": null,
+      "rationale": null,
+      "missing_questions": [],
+      "confidence_1_to_5": null
+    },
+    {
+      "case_id": "C05",
+      "label": null,
+      "rationale": null,
+      "missing_questions": [],
+      "confidence_1_to_5": null
+    },
+    {
+      "case_id": "C06",
+      "label": null,
+      "rationale": null,
+      "missing_questions": [],
+      "confidence_1_to_5": null
+    },
+    {
+      "case_id": "C07",
+      "label": null,
+      "rationale": null,
+      "missing_questions": [],
+      "confidence_1_to_5": null
+    },
+    {
+      "case_id": "C08",
+      "label": null,
+      "rationale": null,
+      "missing_questions": [],
+      "confidence_1_to_5": null
+    },
+    {
+      "case_id": "C09",
+      "label": null,
+      "rationale": null,
+      "missing_questions": [],
+      "confidence_1_to_5": null
+    },
+    {
+      "case_id": "C10",
+      "label": null,
+      "rationale": null,
+      "missing_questions": [],
+      "confidence_1_to_5": null
+    },
+    {
+      "case_id": "C11",
+      "label": null,
+      "rationale": null,
+      "missing_questions": [],
+      "confidence_1_to_5": null
+    },
+    {
+      "case_id": "C12",
+      "label": null,
+      "rationale": null,
+      "missing_questions": [],
+      "confidence_1_to_5": null
+    }
+  ]
+}

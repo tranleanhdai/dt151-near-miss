@@ -1,0 +1,335 @@
+[
+  {
+    "record_id": "MED:40774046",
+    "pmcid": "PMC12355492",
+    "decision": "include_provisional",
+    "assessment": "Targeted inspection of relevant body sections; general/multi-system reporting synthesis identified.",
+    "scope_note": "",
+    "exhaustive_reading": false,
+    "independent_human_validation": "pending"
+  },
+  {
+    "record_id": "MED:41383269",
+    "pmcid": "PMC12690297",
+    "decision": "include_provisional",
+    "assessment": "Targeted inspection of relevant body sections; general/multi-system reporting synthesis identified.",
+    "scope_note": "",
+    "exhaustive_reading": false,
+    "independent_human_validation": "pending"
+  },
+  {
+    "record_id": "MED:39365987",
+    "pmcid": "PMC11489802",
+    "decision": "include_provisional",
+    "assessment": "Targeted inspection of relevant body sections; general/multi-system reporting synthesis identified.",
+    "scope_note": "",
+    "exhaustive_reading": false,
+    "independent_human_validation": "pending"
+  },
+  {
+    "record_id": "MED:39259332",
+    "pmcid": "",
+    "decision": "awaiting_access_or_assessment",
+    "assessment": "Not assessed as ineligible; no verified full-text assessment yet.",
+    "scope_note": "",
+    "exhaustive_reading": false,
+    "independent_human_validation": "pending"
+  },
+  {
+    "record_id": "MED:40278533",
+    "pmcid": "PMC12030464",
+    "decision": "include_provisional",
+    "assessment": "Targeted inspection of relevant body sections; general/multi-system reporting synthesis identified.",
+    "scope_note": "",
+    "exhaustive_reading": false,
+    "independent_human_validation": "pending"
+  },
+  {
+    "record_id": "MED:35588066",
+    "pmcid": "",
+    "decision": "awaiting_access_or_assessment",
+    "assessment": "Not assessed as ineligible; no verified full-text assessment yet.",
+    "scope_note": "",
+    "exhaustive_reading": false,
+    "independent_human_validation": "pending"
+  },
+  {
+    "record_id": "MED:34564088",
+    "pmcid": "PMC8468915",
+    "decision": "include_provisional",
+    "assessment": "Targeted inspection of relevant body sections; general/multi-system reporting synthesis identified.",
+    "scope_note": "",
+    "exhaustive_reading": false,
+    "independent_human_validation": "pending"
+  },
+  {
+    "record_id": "MED:39470185",
+    "pmcid": "PMC11520514",
+    "decision": "include_provisional",
+    "assessment": "Targeted inspection of relevant body sections; general/multi-system reporting synthesis identified.",
+    "scope_note": "",
+    "exhaustive_reading": false,
+    "independent_human_validation": "pending"
+  },
+  {
+    "record_id": "MED:36649020",
+    "pmcid": "PMC9844306",
+    "decision": "include_provisional",
+    "assessment": "Targeted inspection of relevant body sections; general/multi-system reporting synthesis identified.",
+    "scope_note": "",
+    "exhaustive_reading": false,
+    "independent_human_validation": "pending"
+  },
+  {
+    "record_id": "MED:28549789",
+    "pmcid": "",
+    "decision": "awaiting_access_or_assessment",
+    "assessment": "Not assessed as ineligible; no verified full-text assessment yet.",
+    "scope_note": "",
+    "exhaustive_reading": false,
+    "independent_human_validation": "pending"
+  },
+  {
+    "record_id": "MED:32271529",
+    "pmcid": "PMC8612884",
+    "decision": "include_provisional",
+    "assessment": "Targeted inspection of relevant body sections; general/multi-system reporting synthesis identified.",
+    "scope_note": "",
+    "exhaustive_reading": false,
+    "independent_human_validation": "pending"
+  },
+  {
+    "record_id": "MED:34100398",
+    "pmcid": "PMC8265409",
+    "decision": "include_provisional",
+    "assessment": "Targeted inspection of relevant body sections; general/multi-system reporting synthesis identified.",
+    "scope_note": "",
+    "exhaustive_reading": false,
+    "independent_human_validation": "pending"
+  },
+  {
+    "record_id": "MED:26660441",
+    "pmcid": "",
+    "decision": "awaiting_access_or_assessment",
+    "assessment": "Not assessed as ineligible; no verified full-text assessment yet.",
+    "scope_note": "",
+    "exhaustive_reading": false,
+    "independent_human_validation": "pending"
+  },
+  {
+    "record_id": "MED:33301154",
+    "pmcid": "",
+    "decision": "awaiting_access_or_assessment",
+    "assessment": "Not assessed as ineligible; no verified full-text assessment yet.",
+    "scope_note": "",
+    "exhaustive_reading": false,
+    "independent_human_validation": "pending"
+  },
+  {
+    "record_id": "MED:26339835",
+    "pmcid": "PMC4828618",
+    "decision": "include_provisional",
+    "assessment": "Targeted inspection of relevant body sections; general/multi-system reporting synthesis identified.",
+    "scope_note": "Mixed review and development/consensus; only general review/recommendations used.",
+    "exhaustive_reading": false,
+    "independent_human_validation": "pending"
+  },
+  {
+    "record_id": "MED:21249986",
+    "pmcid": "",
+    "decision": "awaiting_access_or_assessment",
+    "assessment": "Not assessed as ineligible; no verified full-text assessment yet.",
+    "scope_note": "",
+    "exhaustive_reading": false,
+    "independent_human_validation": "pending"
+  },
+  {
+    "record_id": "MED:25875375",
+    "pmcid": "PMC4384231",
+    "decision": "include_provisional",
+    "assessment": "Targeted inspection of relevant body sections; general/multi-system reporting synthesis identified.",
+    "scope_note": "",
+    "exhaustive_reading": false,
+    "independent_human_validation": "pending"
+  },
+  {
+    "record_id": "MED:28326148",
+    "pmcid": "PMC5357133",
+    "decision": "awaiting_access_or_assessment",
+    "assessment": "Not assessed as ineligible; no verified full-text assessment yet.",
+    "scope_note": "",
+    "exhaustive_reading": false,
+    "independent_human_validation": "pending"
+  },
+  {
+    "record_id": "MED:21550545",
+    "pmcid": "",
+    "decision": "awaiting_access_or_assessment",
+    "assessment": "Not assessed as ineligible; no verified full-text assessment yet.",
+    "scope_note": "",
+    "exhaustive_reading": false,
+    "independent_human_validation": "pending"
+  },
+  {
+    "record_id": "MED:20551028",
+    "pmcid": "",
+    "decision": "awaiting_access_or_assessment",
+    "assessment": "Not assessed as ineligible; no verified full-text assessment yet.",
+    "scope_note": "",
+    "exhaustive_reading": false,
+    "independent_human_validation": "pending"
+  },
+  {
+    "record_id": "MED:19390246",
+    "pmcid": "",
+    "decision": "awaiting_access_or_assessment",
+    "assessment": "Not assessed as ineligible; no verified full-text assessment yet.",
+    "scope_note": "",
+    "exhaustive_reading": false,
+    "independent_human_validation": "pending"
+  },
+  {
+    "record_id": "MED:18443496",
+    "pmcid": "",
+    "decision": "awaiting_access_or_assessment",
+    "assessment": "Not assessed as ineligible; no verified full-text assessment yet.",
+    "scope_note": "",
+    "exhaustive_reading": false,
+    "independent_human_validation": "pending"
+  },
+  {
+    "record_id": "MED:22895951",
+    "pmcid": "PMC4171121",
+    "decision": "awaiting_access_or_assessment",
+    "assessment": "Not assessed as ineligible; no verified full-text assessment yet.",
+    "scope_note": "",
+    "exhaustive_reading": false,
+    "independent_human_validation": "pending"
+  },
+  {
+    "record_id": "MED:11349254",
+    "pmcid": "",
+    "decision": "awaiting_access_or_assessment",
+    "assessment": "Not assessed as ineligible; no verified full-text assessment yet.",
+    "scope_note": "",
+    "exhaustive_reading": false,
+    "independent_human_validation": "pending"
+  },
+  {
+    "record_id": "MED:11055511",
+    "pmcid": "",
+    "decision": "awaiting_access_or_assessment",
+    "assessment": "Not assessed as ineligible; no verified full-text assessment yet.",
+    "scope_note": "",
+    "exhaustive_reading": false,
+    "independent_human_validation": "pending"
+  },
+  {
+    "record_id": "MED:17447667",
+    "pmcid": "",
+    "decision": "awaiting_access_or_assessment",
+    "assessment": "Not assessed as ineligible; no verified full-text assessment yet.",
+    "scope_note": "",
+    "exhaustive_reading": false,
+    "independent_human_validation": "pending"
+  },
+  {
+    "record_id": "MED:14506364",
+    "pmcid": "",
+    "decision": "awaiting_access_or_assessment",
+    "assessment": "Not assessed as ineligible; no verified full-text assessment yet.",
+    "scope_note": "",
+    "exhaustive_reading": false,
+    "independent_human_validation": "pending"
+  },
+  {
+    "record_id": "MED:27637011",
+    "pmcid": "",
+    "decision": "awaiting_access_or_assessment",
+    "assessment": "Not assessed as ineligible; no verified full-text assessment yet.",
+    "scope_note": "",
+    "exhaustive_reading": false,
+    "independent_human_validation": "pending"
+  },
+  {
+    "record_id": "MED:21249811",
+    "pmcid": "",
+    "decision": "awaiting_access_or_assessment",
+    "assessment": "Not assessed as ineligible; no verified full-text assessment yet.",
+    "scope_note": "",
+    "exhaustive_reading": false,
+    "independent_human_validation": "pending"
+  },
+  {
+    "record_id": "MED:20502165",
+    "pmcid": "",
+    "decision": "awaiting_access_or_assessment",
+    "assessment": "Not assessed as ineligible; no verified full-text assessment yet.",
+    "scope_note": "",
+    "exhaustive_reading": false,
+    "independent_human_validation": "pending"
+  },
+  {
+    "record_id": "MED:22032567",
+    "pmcid": "",
+    "decision": "awaiting_access_or_assessment",
+    "assessment": "Not assessed as ineligible; no verified full-text assessment yet.",
+    "scope_note": "",
+    "exhaustive_reading": false,
+    "independent_human_validation": "pending"
+  },
+  {
+    "record_id": "MED:12940423",
+    "pmcid": "",
+    "decision": "awaiting_access_or_assessment",
+    "assessment": "Not assessed as ineligible; no verified full-text assessment yet.",
+    "scope_note": "",
+    "exhaustive_reading": false,
+    "independent_human_validation": "pending"
+  },
+  {
+    "record_id": "MED:24734052",
+    "pmcid": "PMC3985240",
+    "decision": "include_provisional",
+    "assessment": "Targeted inspection of relevant body sections; general/multi-system reporting synthesis identified.",
+    "scope_note": "",
+    "exhaustive_reading": false,
+    "independent_human_validation": "pending"
+  },
+  {
+    "record_id": "MED:21342486",
+    "pmcid": "",
+    "decision": "awaiting_access_or_assessment",
+    "assessment": "Not assessed as ineligible; no verified full-text assessment yet.",
+    "scope_note": "",
+    "exhaustive_reading": false,
+    "independent_human_validation": "pending"
+  },
+  {
+    "record_id": "MED:20356315",
+    "pmcid": "",
+    "decision": "awaiting_access_or_assessment",
+    "assessment": "Not assessed as ineligible; no verified full-text assessment yet.",
+    "scope_note": "",
+    "exhaustive_reading": false,
+    "independent_human_validation": "pending"
+  },
+  {
+    "record_id": "MED:9327535",
+    "pmcid": "",
+    "decision": "awaiting_access_or_assessment",
+    "assessment": "Not assessed as ineligible; no verified full-text assessment yet.",
+    "scope_note": "",
+    "exhaustive_reading": false,
+    "independent_human_validation": "pending"
+  },
+  {
+    "record_id": "MED:11030247",
+    "pmcid": "",
+    "decision": "awaiting_access_or_assessment",
+    "assessment": "Not assessed as ineligible; no verified full-text assessment yet.",
+    "scope_note": "",
+    "exhaustive_reading": false,
+    "independent_human_validation": "pending"
+  }
+]

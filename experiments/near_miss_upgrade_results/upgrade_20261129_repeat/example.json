@@ -1,0 +1,28 @@
+{
+  "archetype_id": "near_01",
+  "title": "Chặn công bố kho tài liệu",
+  "narrative": "Kho tài liệu giả lập chứa dữ liệu quan trọng chuẩn bị mở quyền ngoài dự kiến. Kiểm tra trước công bố phát hiện và sửa quyền; log mô phỏng xác nhận chưa có truy cập.",
+  "source": "author_created_synthetic",
+  "facts": {
+    "observation_focus": "event",
+    "significant_impact_occurred": false,
+    "significant_impact_possible": true
+  },
+  "evidence": {
+    "observation_focus": {
+      "status": "supported",
+      "basis": "Giả định được nêu trong kịch bản tổng hợp; không phải log thật."
+    },
+    "significant_impact_occurred": {
+      "status": "unverified",
+      "basis": "Giả định được nêu trong kịch bản tổng hợp; không phải log thật."
+    },
+    "significant_impact_possible": {
+      "status": "supported",
+      "basis": "Giả định được nêu trong kịch bản tổng hợp; không phải log thật."
+    }
+  },
+  "id": "near_01__unverified_impact",
+  "condition": "unverified_impact",
+  "policy_target": "insufficient_information"
+}

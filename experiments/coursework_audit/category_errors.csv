@@ -1,0 +1,11 @@
+variant,category,attempts,accepted,rejected,system_errors
+A,misconfiguration,180,143,37,0
+A,other,180,149,31,0
+A,phishing,240,187,53,0
+A,suspicious_link,150,124,26,0
+A,unauthorized_access,150,117,33,0
+B,misconfiguration,180,143,37,0
+B,other,180,149,31,0
+B,phishing,240,187,53,0
+B,suspicious_link,150,124,26,0
+B,unauthorized_access,150,117,33,0

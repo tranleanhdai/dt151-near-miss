@@ -1,0 +1,11 @@
+﻿record_id,theme,before,after,changed_fields,rationale
+bib165,System orientation,supported,uncertain,decision;rationale,"Trang 7 đề cập nhóm chất lượng sử dụng root cause analysis và hồ sơ sự cố trong an toàn bệnh nhân, nhưng đoạn được dẫn không làm rõ phân tích nguyên nhân cấp hệ thống hay thay đổi ở cấp hệ thống; chưa đủ để xác nhận."
+bib173,System orientation,supported,uncertain,decision;rationale,Đoạn được dẫn chưa chứng minh việc phân tích nguyên nhân/cải tiến ở cấp hệ thống; cần bằng chứng từ phần thảo luận hoặc kết quả thay vì chỉ nêu công cụ/định nghĩa.
+bib175,Confidentiality,supported,uncertain,decision;rationale,Trang 5 có cụm confidentiality of reports trong nội dung bị ngắt dòng; chưa xác định rõ vai trò bảo vệ danh tính/nội dung và ngữ cảnh lập luận.
+bib175,Feedback,supported,uncertain,decision;rationale,Trang 6 nêu lack of feedback trong danh sách rào cản; cần xác minh ngữ cảnh và chủ thể nhận phản hồi trước khi gắn nhãn chắc chắn.
+bib23,Confidentiality,supported,uncertain,decision;rationale,Trang 111 chứa tiêu đề CONFIDENTIALITY AND PEER...; tiêu đề riêng lẻ không chứng minh nội dung hỗ trợ tiêu chí.
+bib23,Impunity,supported,uncertain,decision;rationale,Vị trí dẫn là một cụm tách khỏi ngữ cảnh; chưa xác minh bảo vệ người báo cáo khỏi trừng phạt hoặc đổ lỗi.
+bib23,System orientation,supported,uncertain,decision;rationale,Vị trí dẫn là cụm từ đơn lẻ; chưa xác minh lập luận phân tích và sửa đổi ở cấp hệ thống.
+bib23,Voluntariness,supported,uncertain,decision;rationale,Vị trí dẫn không đủ ngữ cảnh để chứng minh đánh đổi tự nguyện/bắt buộc trong báo cáo sự cố.
+bib26,System orientation,supported,uncertain,decision;rationale,Locator trước trỏ tới chiến lược tìm kiếm/phương pháp; từ khóa tìm kiếm không phải bằng chứng về nội dung chủ đề.
+bib95,Impunity,supported,supported,locator;rationale,"Phần CHIRP Mission Statement mô tả rõ chương trình báo cáo sự cố là voluntary, confidential, and non-punitive; non-punitive trực tiếp hỗ trợ tiêu chí giảm trừng phạt đối với người báo cáo. Đây là mô tả chương trình được tài liệu dẫn, không suy rộng sang mọi hệ thống."

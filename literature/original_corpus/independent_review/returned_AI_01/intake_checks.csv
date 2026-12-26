@@ -1,0 +1,183 @@
+﻿record_id,theme,submitted_decision,normalized_locator,locator_exists,source_hash_matches,concern,semantic_validation
+bib165,Case-focused,uncertain,,False,True,,not_certified
+bib165,Competence,uncertain,page_0004_block_017,True,True,,not_certified
+bib165,Confidentiality,supported,page_0004_block_017,True,True,,not_certified
+bib165,Ease of use,uncertain,,False,True,,not_certified
+bib165,Feedback,supported,page_0003_block_015,True,True,,not_certified
+bib165,Impunity,supported,page_0001_block_008,True,True,,not_certified
+bib165,Independence,uncertain,,False,True,,not_certified
+bib165,Integration,uncertain,,False,True,,not_certified
+bib165,Management support,uncertain,,False,True,,not_certified
+bib165,Shared ownership and accountability,uncertain,,False,True,,not_certified
+bib165,Speed and adaptivity,uncertain,,False,True,,not_certified
+bib165,Standardization,uncertain,,False,True,,not_certified
+bib165,System orientation,supported,page_0007_block_008,True,True,Nhắc công cụ root cause analysis chưa tự chứng minh phân tích nguyên nhân cấp hệ thống; cần thêm ngữ cảnh.,needs_context_review
+bib165,Voluntariness,uncertain,,False,True,,not_certified
+bib173,Case-focused,uncertain,,False,True,,not_certified
+bib173,Competence,uncertain,,False,True,,not_certified
+bib173,Confidentiality,supported,html_p_0003,True,True,,not_certified
+bib173,Ease of use,uncertain,,False,True,,not_certified
+bib173,Feedback,uncertain,,False,True,,not_certified
+bib173,Impunity,uncertain,,False,True,,not_certified
+bib173,Independence,uncertain,,False,True,,not_certified
+bib173,Integration,uncertain,,False,True,,not_certified
+bib173,Management support,uncertain,,False,True,,not_certified
+bib173,Shared ownership and accountability,uncertain,,False,True,,not_certified
+bib173,Speed and adaptivity,uncertain,,False,True,,not_certified
+bib173,Standardization,uncertain,,False,True,,not_certified
+bib173,System orientation,supported,html_p_0010,True,True,Đoạn định nghĩa chất lượng dữ liệu nhắc root cause analysis; cần bằng chứng rõ về nguyên nhân/cải tiến cấp hệ thống.,needs_context_review
+bib173,Voluntariness,uncertain,,False,True,,not_certified
+bib175,Case-focused,uncertain,,False,True,,not_certified
+bib175,Competence,uncertain,,False,True,,not_certified
+bib175,Confidentiality,supported,page_0005_block_028,True,True,"Dẫn chứng là một dòng/cụm bị tách; cần đọc câu, hàng bảng và đoạn lân cận trước khi kết luận.",needs_context_review
+bib175,Ease of use,uncertain,,False,True,,not_certified
+bib175,Feedback,supported,page_0006_block_009,True,True,"Dẫn chứng là một dòng/cụm bị tách; cần đọc câu, hàng bảng và đoạn lân cận trước khi kết luận.",needs_context_review
+bib175,Impunity,uncertain,,False,True,,not_certified
+bib175,Independence,uncertain,,False,True,,not_certified
+bib175,Integration,uncertain,,False,True,,not_certified
+bib175,Management support,uncertain,page_0004_block_023,True,True,,not_certified
+bib175,Shared ownership and accountability,uncertain,,False,True,,not_certified
+bib175,Speed and adaptivity,uncertain,,False,True,,not_certified
+bib175,Standardization,uncertain,,False,True,,not_certified
+bib175,System orientation,uncertain,,False,True,,not_certified
+bib175,Voluntariness,uncertain,,False,True,,not_certified
+bib178,Case-focused,uncertain,,False,True,,not_certified
+bib178,Competence,uncertain,,False,True,,not_certified
+bib178,Confidentiality,uncertain,,False,True,,not_certified
+bib178,Ease of use,uncertain,,False,True,,not_certified
+bib178,Feedback,supported,body_p_0056,True,True,,not_certified
+bib178,Impunity,uncertain,,False,True,,not_certified
+bib178,Independence,uncertain,,False,True,,not_certified
+bib178,Integration,uncertain,body_p_0073,True,True,,not_certified
+bib178,Management support,uncertain,,False,True,,not_certified
+bib178,Shared ownership and accountability,uncertain,,False,True,,not_certified
+bib178,Speed and adaptivity,uncertain,,False,True,,not_certified
+bib178,Standardization,uncertain,,False,True,,not_certified
+bib178,System orientation,uncertain,,False,True,,not_certified
+bib178,Voluntariness,uncertain,,False,True,,not_certified
+bib23,Case-focused,uncertain,,False,True,,not_certified
+bib23,Competence,uncertain,,False,True,,not_certified
+bib23,Confidentiality,supported,page_0111_block_028,True,True,"Dẫn chứng là một dòng/cụm bị tách; cần đọc câu, hàng bảng và đoạn lân cận trước khi kết luận.",needs_context_review
+bib23,Ease of use,uncertain,,False,True,,not_certified
+bib23,Feedback,uncertain,,False,True,,not_certified
+bib23,Impunity,supported,page_0200_block_037,True,True,"Dẫn chứng là một dòng/cụm bị tách; cần đọc câu, hàng bảng và đoạn lân cận trước khi kết luận.",needs_context_review
+bib23,Independence,uncertain,,False,True,,not_certified
+bib23,Integration,uncertain,,False,True,,not_certified
+bib23,Management support,uncertain,,False,True,,not_certified
+bib23,Shared ownership and accountability,uncertain,,False,True,,not_certified
+bib23,Speed and adaptivity,uncertain,,False,True,,not_certified
+bib23,Standardization,uncertain,,False,True,,not_certified
+bib23,System orientation,supported,page_0924_block_043,True,True,"Dẫn chứng là một dòng/cụm bị tách; cần đọc câu, hàng bảng và đoạn lân cận trước khi kết luận.",needs_context_review
+bib23,Voluntariness,supported,page_0129_block_029,True,True,"Dẫn chứng là một dòng/cụm bị tách; cần đọc câu, hàng bảng và đoạn lân cận trước khi kết luận.",needs_context_review
+bib26,Case-focused,uncertain,,False,True,,not_certified
+bib26,Competence,uncertain,html_p_0070,True,True,,not_certified
+bib26,Confidentiality,supported,html_p_0093,True,True,,not_certified
+bib26,Ease of use,uncertain,,False,True,,not_certified
+bib26,Feedback,supported,html_p_0100,True,True,,not_certified
+bib26,Impunity,supported,html_p_0093,True,True,,not_certified
+bib26,Independence,uncertain,,False,True,,not_certified
+bib26,Integration,uncertain,,False,True,,not_certified
+bib26,Management support,uncertain,,False,True,,not_certified
+bib26,Shared ownership and accountability,uncertain,,False,True,,not_certified
+bib26,Speed and adaptivity,uncertain,,False,True,,not_certified
+bib26,Standardization,uncertain,,False,True,,not_certified
+bib26,System orientation,supported,html_p_0031,True,True,Đoạn này liệt kê từ khóa tìm kiếm trong Methods; chưa phải lập luận hoặc kết quả hỗ trợ chủ đề.,needs_context_review
+bib26,Voluntariness,uncertain,,False,True,,not_certified
+bib81,Case-focused,uncertain,,False,True,,not_certified
+bib81,Competence,uncertain,,False,True,,not_certified
+bib81,Confidentiality,uncertain,,False,True,,not_certified
+bib81,Ease of use,uncertain,,False,True,,not_certified
+bib81,Feedback,uncertain,,False,True,,not_certified
+bib81,Impunity,uncertain,,False,True,,not_certified
+bib81,Independence,uncertain,page_0003_block_008,True,True,,not_certified
+bib81,Integration,uncertain,,False,True,,not_certified
+bib81,Management support,uncertain,,False,True,,not_certified
+bib81,Shared ownership and accountability,uncertain,,False,True,,not_certified
+bib81,Speed and adaptivity,uncertain,,False,True,,not_certified
+bib81,Standardization,uncertain,,False,True,,not_certified
+bib81,System orientation,supported,page_0003_block_005,True,True,,not_certified
+bib81,Voluntariness,uncertain,,False,True,,not_certified
+bib82,Case-focused,uncertain,,False,True,,not_certified
+bib82,Competence,uncertain,,False,True,,not_certified
+bib82,Confidentiality,uncertain,,False,True,,not_certified
+bib82,Ease of use,uncertain,,False,True,,not_certified
+bib82,Feedback,uncertain,,False,True,,not_certified
+bib82,Impunity,uncertain,,False,True,,not_certified
+bib82,Independence,uncertain,,False,True,,not_certified
+bib82,Integration,uncertain,,False,True,,not_certified
+bib82,Management support,uncertain,,False,True,,not_certified
+bib82,Shared ownership and accountability,uncertain,,False,True,,not_certified
+bib82,Speed and adaptivity,uncertain,,False,True,,not_certified
+bib82,Standardization,uncertain,,False,True,,not_certified
+bib82,System orientation,uncertain,,False,True,,not_certified
+bib82,Voluntariness,uncertain,,False,True,,not_certified
+bib83,Case-focused,uncertain,html_p_0054,True,True,,not_certified
+bib83,Competence,uncertain,,False,True,,not_certified
+bib83,Confidentiality,supported,html_p_0007,True,True,,not_certified
+bib83,Ease of use,uncertain,,False,True,,not_certified
+bib83,Feedback,supported,html_p_0043,True,True,,not_certified
+bib83,Impunity,supported,html_p_0058,True,True,,not_certified
+bib83,Independence,uncertain,,False,True,,not_certified
+bib83,Integration,uncertain,,False,True,,not_certified
+bib83,Management support,uncertain,html_p_0043,True,True,,not_certified
+bib83,Shared ownership and accountability,uncertain,,False,True,,not_certified
+bib83,Speed and adaptivity,uncertain,html_p_0039,True,True,,not_certified
+bib83,Standardization,uncertain,,False,True,,not_certified
+bib83,System orientation,supported,html_p_0057,True,True,,not_certified
+bib83,Voluntariness,supported,html_p_0007,True,True,,not_certified
+bib84,Case-focused,uncertain,,False,True,,not_certified
+bib84,Competence,uncertain,,False,True,,not_certified
+bib84,Confidentiality,uncertain,,False,True,,not_certified
+bib84,Ease of use,uncertain,,False,True,,not_certified
+bib84,Feedback,uncertain,,False,True,,not_certified
+bib84,Impunity,uncertain,,False,True,,not_certified
+bib84,Independence,uncertain,,False,True,,not_certified
+bib84,Integration,uncertain,,False,True,,not_certified
+bib84,Management support,uncertain,,False,True,,not_certified
+bib84,Shared ownership and accountability,uncertain,,False,True,,not_certified
+bib84,Speed and adaptivity,uncertain,,False,True,,not_certified
+bib84,Standardization,uncertain,,False,True,,not_certified
+bib84,System orientation,supported,body_p_0009,True,True,,not_certified
+bib84,Voluntariness,uncertain,,False,True,,not_certified
+bib92,Case-focused,uncertain,,False,True,,not_certified
+bib92,Competence,uncertain,,False,True,,not_certified
+bib92,Confidentiality,uncertain,,False,True,,not_certified
+bib92,Ease of use,uncertain,,False,True,,not_certified
+bib92,Feedback,uncertain,,False,True,,not_certified
+bib92,Impunity,supported,page_0002_block_007,True,True,,not_certified
+bib92,Independence,uncertain,,False,True,,not_certified
+bib92,Integration,uncertain,,False,True,,not_certified
+bib92,Management support,uncertain,,False,True,,not_certified
+bib92,Shared ownership and accountability,uncertain,,False,True,,not_certified
+bib92,Speed and adaptivity,uncertain,,False,True,,not_certified
+bib92,Standardization,supported,page_0004_block_002,True,True,,not_certified
+bib92,System orientation,uncertain,,False,True,,not_certified
+bib92,Voluntariness,supported,page_0001_block_015,True,True,,not_certified
+bib94,Case-focused,uncertain,html_p_0073,True,True,,not_certified
+bib94,Competence,uncertain,html_p_0060,True,True,,not_certified
+bib94,Confidentiality,uncertain,,False,True,,not_certified
+bib94,Ease of use,supported,html_p_0075,True,True,,not_certified
+bib94,Feedback,supported,html_p_0004,True,True,,not_certified
+bib94,Impunity,supported,html_p_0004,True,True,,not_certified
+bib94,Independence,uncertain,,False,True,,not_certified
+bib94,Integration,uncertain,html_p_0048,True,True,,not_certified
+bib94,Management support,uncertain,,False,True,,not_certified
+bib94,Shared ownership and accountability,uncertain,,False,True,,not_certified
+bib94,Speed and adaptivity,uncertain,,False,True,,not_certified
+bib94,Standardization,supported,html_p_0050,True,True,,not_certified
+bib94,System orientation,uncertain,,False,True,,not_certified
+bib94,Voluntariness,supported,html_p_0049,True,True,,not_certified
+bib95,Case-focused,uncertain,,False,True,,not_certified
+bib95,Competence,uncertain,,False,True,,not_certified
+bib95,Confidentiality,uncertain,,False,True,,not_certified
+bib95,Ease of use,uncertain,,False,True,,not_certified
+bib95,Feedback,uncertain,,False,True,,not_certified
+bib95,Impunity,supported,page_0011_block_011,True,True,"Dẫn chứng là một dòng/cụm bị tách; cần đọc câu, hàng bảng và đoạn lân cận trước khi kết luận.",needs_context_review
+bib95,Independence,uncertain,,False,True,,not_certified
+bib95,Integration,uncertain,page_0032_block_014,True,True,,not_certified
+bib95,Management support,uncertain,,False,True,,not_certified
+bib95,Shared ownership and accountability,uncertain,,False,True,,not_certified
+bib95,Speed and adaptivity,uncertain,,False,True,,not_certified
+bib95,Standardization,uncertain,,False,True,,not_certified
+bib95,System orientation,uncertain,,False,True,,not_certified
+bib95,Voluntariness,uncertain,,False,True,,not_certified

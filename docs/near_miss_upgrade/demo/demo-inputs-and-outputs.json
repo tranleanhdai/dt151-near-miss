@@ -1,0 +1,250 @@
+[
+  {
+    "number": 1,
+    "title": "Lời khai chưa được xác minh",
+    "description": "Người gửi nghĩ đã hủy bảng lương trước khi gửi ra ngoài. Giá trị nhập là chưa có tác động, nhưng chưa có xác minh.",
+    "input": {
+      "facts": {
+        "observation_focus": "event",
+        "significant_impact_occurred": false,
+        "significant_impact_possible": true
+      },
+      "evidence": {
+        "observation_focus": {
+          "status": "supported",
+          "basis": "Diễn tập: một lần gửi bảng lương giả lập tới người không được phép."
+        },
+        "significant_impact_occurred": {
+          "status": "unverified",
+          "basis": "Người gửi nói đã hủy nhưng chưa kiểm tra log cổng gửi."
+        },
+        "significant_impact_possible": {
+          "status": "supported",
+          "basis": "Theo tiêu chí diễn tập, tiết lộ bảng lương nhạy cảm là tác động đáng kể."
+        }
+      }
+    },
+    "takeaway": "Khác biệt nằm ở căn cứ của giá trị False, không ở việc đổi định nghĩa near-miss.",
+    "baseline": "near_miss",
+    "guided": {
+      "label": "insufficient_information",
+      "reason": "Chưa xác nhận được tình trạng tác động thực tế.",
+      "needed_fields": [
+        "significant_impact_occurred"
+      ],
+      "questions": [
+        "Tác động bất lợi đáng kể đã xảy ra chưa? Nêu phạm vi và thời gian kiểm tra; không có log không có nghĩa là không có tác động."
+      ],
+      "trace": [
+        "observation_focus: usable",
+        "significant_impact_occurred: unsupported"
+      ],
+      "warnings": [
+        "Căn cứ do người nhập khai báo; chương trình không xác minh log hoặc đọc hiểu tường thuật."
+      ]
+    }
+  },
+  {
+    "number": 2,
+    "title": "Hai nguồn chưa thống nhất",
+    "description": "Người phân tích đánh dấu nguồn mâu thuẫn; các giá trị True/False vẫn như bước 1.",
+    "input": {
+      "facts": {
+        "observation_focus": "event",
+        "significant_impact_occurred": false,
+        "significant_impact_possible": true
+      },
+      "evidence": {
+        "observation_focus": {
+          "status": "supported",
+          "basis": "Diễn tập: một lần gửi bảng lương giả lập tới người không được phép."
+        },
+        "significant_impact_occurred": {
+          "status": "conflicting",
+          "basis": "Diễn tập: ứng dụng báo hủy; cổng ra có dòng truyền chưa đối chiếu được với tài liệu."
+        },
+        "significant_impact_possible": {
+          "status": "supported",
+          "basis": "Theo tiêu chí diễn tập, tiết lộ bảng lương nhạy cảm là tác động đáng kể."
+        }
+      }
+    },
+    "takeaway": "Chương trình đọc dấu mâu thuẫn do người nhập; không tự đọc log để phát hiện mâu thuẫn.",
+    "baseline": "near_miss",
+    "guided": {
+      "label": "insufficient_information",
+      "reason": "Chưa xác nhận được tình trạng tác động thực tế.",
+      "needed_fields": [
+        "significant_impact_occurred"
+      ],
+      "questions": [
+        "Tác động bất lợi đáng kể đã xảy ra chưa? Nêu phạm vi và thời gian kiểm tra; không có log không có nghĩa là không có tác động."
+      ],
+      "trace": [
+        "observation_focus: usable",
+        "significant_impact_occurred: conflicting"
+      ],
+      "warnings": [
+        "Căn cứ do người nhập khai báo; chương trình không xác minh log hoặc đọc hiểu tường thuật."
+      ]
+    }
+  },
+  {
+    "number": 3,
+    "title": "Bổ sung căn cứ: đã chặn trước khi gửi",
+    "description": "Sau kiểm tra trong tình huống giả định, xác nhận chưa có tiết lộ. Khả năng gây hậu quả đáng kể vẫn có.",
+    "input": {
+      "facts": {
+        "observation_focus": "event",
+        "significant_impact_occurred": false,
+        "significant_impact_possible": true
+      },
+      "evidence": {
+        "observation_focus": {
+          "status": "supported",
+          "basis": "Diễn tập: một lần gửi bảng lương giả lập tới người không được phép."
+        },
+        "significant_impact_occurred": {
+          "status": "supported",
+          "basis": "Giả định diễn tập: kiểm tra toàn bộ hàng đợi và cổng gửi xác nhận hủy trước khi truyền; không có bản sao ra ngoài."
+        },
+        "significant_impact_possible": {
+          "status": "supported",
+          "basis": "Theo tiêu chí diễn tập, tiết lộ bảng lương nhạy cảm là tác động đáng kể."
+        }
+      }
+    },
+    "takeaway": "Bản mới vẫn đưa ra kết luận khi đủ căn cứ; không phải luôn trả chưa đủ thông tin.",
+    "baseline": "near_miss",
+    "guided": {
+      "label": "near_miss",
+      "reason": "Có khả năng tác động đáng kể và có căn cứ cho thấy tác động đó chưa xảy ra.",
+      "needed_fields": [],
+      "questions": [],
+      "trace": [
+        "observation_focus: usable",
+        "significant_impact_occurred: usable",
+        "significant_impact_possible: usable"
+      ],
+      "warnings": [
+        "Căn cứ do người nhập khai báo; chương trình không xác minh log hoặc đọc hiểu tường thuật."
+      ]
+    }
+  },
+  {
+    "number": 4,
+    "title": "Nhánh khác: thiệt hại đã xảy ra",
+    "description": "Đây là nhánh thay thế bước 3, không phải kết quả của cùng lần kiểm tra. Đã xác nhận tiết lộ đáng kể; tiềm năng còn để trống.",
+    "input": {
+      "facts": {
+        "observation_focus": "event",
+        "significant_impact_occurred": true,
+        "significant_impact_possible": null
+      },
+      "evidence": {
+        "observation_focus": {
+          "status": "supported",
+          "basis": "Diễn tập: một lần gửi bảng lương giả lập tới người không được phép."
+        },
+        "significant_impact_occurred": {
+          "status": "supported",
+          "basis": "Nhánh giả định khác: cổng ra và máy nhận xác nhận tài liệu nhạy cảm đã bị chuyển ra ngoài."
+        },
+        "significant_impact_possible": {
+          "status": "unverified",
+          "basis": "Chưa đánh giá thêm khả năng tiềm tàng."
+        }
+      }
+    },
+    "takeaway": "Không gọi là near-miss sau khi tác động đáng kể đã xảy ra. Không chờ dữ kiện tiềm năng để nhận diện sự cố này.",
+    "baseline": "critical_incident",
+    "guided": {
+      "label": "critical_incident",
+      "reason": "Tác động đáng kể đã được khai báo có căn cứ; không cần chờ đánh giá tiềm năng.",
+      "needed_fields": [],
+      "questions": [],
+      "trace": [
+        "observation_focus: usable",
+        "significant_impact_occurred: usable"
+      ],
+      "warnings": [
+        "Căn cứ do người nhập khai báo; chương trình không xác minh log hoặc đọc hiểu tường thuật.",
+        "Ưu tiên quy trình xử lý sự cố của tổ chức; không chờ hoàn tất phân loại."
+      ]
+    }
+  },
+  {
+    "number": 5,
+    "title": "Một sự kiện bị chặn chưa chắc là near-miss",
+    "description": "Yêu cầu bị chặn trên máy thử không có tài sản quan trọng hay đường gây hậu quả đáng kể.",
+    "input": {
+      "facts": {
+        "observation_focus": "event",
+        "significant_impact_occurred": false,
+        "significant_impact_possible": false
+      },
+      "evidence": {
+        "observation_focus": {
+          "status": "supported",
+          "basis": "Diễn tập khác: yêu cầu không hợp lệ trên máy thử tách mạng."
+        },
+        "significant_impact_occurred": {
+          "status": "supported",
+          "basis": "Kiểm tra đầy đủ trong diễn tập: chưa có tác động đáng kể."
+        },
+        "significant_impact_possible": {
+          "status": "supported",
+          "basis": "Máy chỉ chứa dữ liệu mẫu công khai, không kết nối hệ thống khác hoặc dùng lại thông tin đăng nhập; không có đường gây tác động đáng kể theo phạm vi xét."
+        }
+      }
+    },
+    "takeaway": "Phải xét cả bối cảnh và khả năng gây tác động; không đồng nhất mọi lần bị chặn với near-miss.",
+    "baseline": "marginal_incident",
+    "guided": {
+      "label": "marginal_incident",
+      "reason": "Có căn cứ cho thấy không có tác động đáng kể thực tế hoặc tiềm tàng trong phạm vi đã xét.",
+      "needed_fields": [],
+      "questions": [],
+      "trace": [
+        "observation_focus: usable",
+        "significant_impact_occurred: usable",
+        "significant_impact_possible: usable"
+      ],
+      "warnings": [
+        "Căn cứ do người nhập khai báo; chương trình không xác minh log hoặc đọc hiểu tường thuật."
+      ]
+    }
+  },
+  {
+    "number": 6,
+    "title": "Điểm yếu chưa phải một sự kiện",
+    "description": "Review mã phát hiện thiếu kiểm tra quyền. Báo cáo đang mô tả điểm yếu; chưa xét một lần khai thác cụ thể.",
+    "input": {
+      "facts": {
+        "observation_focus": "weakness",
+        "significant_impact_occurred": null,
+        "significant_impact_possible": null
+      },
+      "evidence": {
+        "observation_focus": {
+          "status": "supported",
+          "basis": "Review mã diễn tập phát hiện thiếu kiểm tra quyền. Trọng tâm là lỗi kiểm soát, không phải một lần khai thác."
+        }
+      }
+    },
+    "takeaway": "Giữ phân biệt đối tượng trong taxonomy; không ép mọi báo cáo thành near-miss.",
+    "baseline": "vulnerability",
+    "guided": {
+      "label": "vulnerability",
+      "reason": "Phân loại theo đối tượng chính; các thực thể khác có thể cùng tồn tại.",
+      "needed_fields": [],
+      "questions": [],
+      "trace": [
+        "observation_focus: usable"
+      ],
+      "warnings": [
+        "Căn cứ do người nhập khai báo; chương trình không xác minh log hoặc đọc hiểu tường thuật."
+      ]
+    }
+  }
+]

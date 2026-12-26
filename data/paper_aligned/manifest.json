@@ -1,0 +1,122 @@
+{
+  "generator_version": "1.0.0",
+  "paper_doi": "10.1093/cybsec/tyaf019",
+  "paper_locator": "Table 1; Table 2; Methodology",
+  "created_at": "2026-10-24T04:24:20.227164+00:00",
+  "source_type": "author_created_synthetic",
+  "original_paper_dataset": false,
+  "license": "CC0-1.0 for authored scenarios; referenced taxonomy from CC-BY-4.0 paper",
+  "archetypes": 27,
+  "replicas_per_archetype": 10,
+  "sampling_note": "Balanced coverage chosen by DT151; not paper frequencies or independent participants",
+  "files": [
+    {
+      "path": "data/paper_aligned/scenarios_seed42.json",
+      "sha256": "38c3d8ad94d854664561b3fe06de26669172a4fb754b51518a77847bb88744e8",
+      "seed": 42,
+      "rows": 270,
+      "duplicate_ids": 0,
+      "primary_entity_counts": {
+        "threat_source": 30,
+        "marginal_incident": 30,
+        "critical_incident": 30,
+        "insufficient_information": 30,
+        "vulnerability": 30,
+        "predisposing_condition": 30,
+        "adverse_impact": 30,
+        "threat_actor": 30,
+        "near_miss": 30
+      }
+    },
+    {
+      "path": "data/paper_aligned/scenarios_seed42.csv",
+      "sha256": "e6420b403c66065a3e484f73caeda5351d2e52042110dc9161c6b95112022714",
+      "seed": 42,
+      "rows": 270,
+      "duplicate_ids": 0,
+      "primary_entity_counts": {
+        "threat_source": 30,
+        "marginal_incident": 30,
+        "critical_incident": 30,
+        "insufficient_information": 30,
+        "vulnerability": 30,
+        "predisposing_condition": 30,
+        "adverse_impact": 30,
+        "threat_actor": 30,
+        "near_miss": 30
+      }
+    },
+    {
+      "path": "data/paper_aligned/scenarios_seed123.json",
+      "sha256": "1fddea1ef9b0a2934e518d47ed1896c859d92f25a96b06b3af01ec14e55faa99",
+      "seed": 123,
+      "rows": 270,
+      "duplicate_ids": 0,
+      "primary_entity_counts": {
+        "insufficient_information": 30,
+        "predisposing_condition": 30,
+        "critical_incident": 30,
+        "near_miss": 30,
+        "threat_actor": 30,
+        "marginal_incident": 30,
+        "vulnerability": 30,
+        "adverse_impact": 30,
+        "threat_source": 30
+      }
+    },
+    {
+      "path": "data/paper_aligned/scenarios_seed123.csv",
+      "sha256": "aa14f6c3def19cb9044c17cbfc95737770efb4bafe8610debcdfc17510199b64",
+      "seed": 123,
+      "rows": 270,
+      "duplicate_ids": 0,
+      "primary_entity_counts": {
+        "insufficient_information": 30,
+        "predisposing_condition": 30,
+        "critical_incident": 30,
+        "near_miss": 30,
+        "threat_actor": 30,
+        "marginal_incident": 30,
+        "vulnerability": 30,
+        "adverse_impact": 30,
+        "threat_source": 30
+      }
+    },
+    {
+      "path": "data/paper_aligned/scenarios_seed2026.json",
+      "sha256": "9a158d394c9102a04e0d424f3c1a7afbebb8c2ceafea7e8e69e0c1287f96ea59",
+      "seed": 2026,
+      "rows": 270,
+      "duplicate_ids": 0,
+      "primary_entity_counts": {
+        "predisposing_condition": 30,
+        "insufficient_information": 30,
+        "near_miss": 30,
+        "critical_incident": 30,
+        "vulnerability": 30,
+        "threat_source": 30,
+        "adverse_impact": 30,
+        "threat_actor": 30,
+        "marginal_incident": 30
+      }
+    },
+    {
+      "path": "data/paper_aligned/scenarios_seed2026.csv",
+      "sha256": "1ec3d04e7d74655828dcfa2970ce7613bdd8d38a43fb9dbb0ada091968df94e5",
+      "seed": 2026,
+      "rows": 270,
+      "duplicate_ids": 0,
+      "primary_entity_counts": {
+        "predisposing_condition": 30,
+        "insufficient_information": 30,
+        "near_miss": 30,
+        "critical_incident": 30,
+        "vulnerability": 30,
+        "threat_source": 30,
+        "adverse_impact": 30,
+        "threat_actor": 30,
+        "marginal_incident": 30
+      }
+    }
+  ]
+}

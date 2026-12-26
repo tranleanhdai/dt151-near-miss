@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}Demo phân loại · DT151{% endblock %}
+{% block content %}
+<link rel="stylesheet" href="{% static 'css/demo.css' %}">
+<div class="lab">
+<h1>Thử phân loại near-miss</h1>
+<p>Một nhân viên gửi nhầm thư chứa bảng lương. Thư đã được hủy kịp chưa?</p>
+<p><a href="#v1">01 · So sánh V1</a>　 <a href="#v2">02 · Thêm căn cứ V2</a>　 <a href="#history">Lịch sử</a></p>
+<p>Hai bài thử độc lập trên cùng tình huống giả lập. Dữ liệu chỉ lưu trong phiên demo.</p>
+{% if error %}<p role="alert">{{ error }}</p>{% endif %}
+<section id="v1"><h2>01　So sánh bản cũ và V1</h2>
+<div class="labgrid"><form method="post">{% csrf_token %}
+{% for name,row in rows %}<label>{{ name }}</label>
+<div class="pair"><select aria-label="{{ name }}" name="value{{ forloop.counter0 }}"><option value="no">Không</option><option value="yes" {% if row.0 == 'yes' %}selected{% endif %}>Có</option><option value="unknown" {% if row.0 == 'unknown' %}selected{% endif %}>Chưa rõ</option></select>
+<select aria-label="Trạng thái {{ name }}" name="status{{ forloop.counter0 }}">{% for k,s in statuses %}<option value="{{ k }}" {% if k == row.1 %}selected{% endif %}>{{ s }}</option>{% endfor %}</select></div>
+<input aria-label="Căn cứ {{ name }}" name="basis{{ forloop.counter0 }}" value="{{ row.2 }}" maxlength="500" placeholder="Nội dung căn cứ">
+{% endfor %}<button name="action" value="compare">So sánh kết quả</button></form>
+<aside>BẢN CŨ<h3>{{ old }}</h3>V1 · KIỂM TRA CĂN CỨ<h3>{{ v1 }}</h3>{{ guided.reason }}
+{% for q in guided.questions %}<p>{{ q }}</p>{% endfor %}</aside></div>
+<p>Thử đổi dòng đầu sang “Có căn cứ”, nhập “Cổng gửi xác nhận thư đã hủy trước khi truyền” rồi so sánh lại.</p></section>
+<section id="v2"><h2>02　V2 · Đối chiếu nhiều nguồn</h2>
+<p>Hồ sơ Máy A, ca sáng. Mỗi lần bấm sẽ thêm một căn cứ mới. V2 chỉ đối chiếu các giá trị bạn chọn.</p>
+<div class="labgrid"><form method="post">{% csrf_token %}
+<label>Dữ kiện cần bổ sung</label><div class="pair"><select name="field" aria-label="Dữ kiện"><option value="actual">Đã có tác động</option><option value="potential">Có khả năng gây hại</option></select>
+<select name="value" aria-label="Giá trị"><option value="no">Không</option><option value="yes">Có</option><option value="unknown">Chưa rõ</option></select></div>
+<label>Nguồn<input name="source" required maxlength="100" placeholder="Ví dụ, nhật ký cổng gửi"></label>
+<label>Nội dung căn cứ<input name="basis" required maxlength="500" placeholder="Ví dụ, thư đã hủy trước khi truyền"></label>
+<label><input type="checkbox" name="reviewed"> Đã rà soát nguồn</label>
+<label><input type="checkbox" name="other"> Thuộc Máy B, ngoài phạm vi</label>
+<button name="action" value="add">Thêm căn cứ</button></form>
+<aside>KẾT LUẬN HIỆN TẠI<h3>{{ v2 }}</h3>{{ current.decision.reason }}
+{% for q in current.next_questions %}<p>{{ q.question }}</p>{% endfor %}
+<hr>Thử lần lượt hai căn cứ đã rà soát
+<ol><li>Đã có tác động → Không</li><li>Có khả năng gây hại → Có</li></ol>
+Sau đó thêm “Đã có tác động → Có” để xem cách xử lý mâu thuẫn.</aside></div>
+<h2 id="history">Lịch sử hồ sơ</h2>
+{% for h in history %}<article><strong>Bước {{ h.revision }} · {{ h.label }}</strong>
+{% with r=h.event.record %}{% if r %}
+<p>{{ r.id }} · {{ r.source }} · {{ h.fact }} → {{ h.answer }} · {{ r.reviewed|yesno:"Đã rà soát,Chưa rà soát" }} {% if r.scope == 'Máy B' %} · Ngoài phạm vi{% endif %}{% if h.removed %} · Đã rút{% endif %}</p>{{ r.basis }}
+{% if not h.removed and r.id != 'E1' %}<details><summary>Rút căn cứ {{ r.id }}</summary><form method="post">{% csrf_token %}<input type="hidden" name="id" value="{{ r.id }}"><input name="reason" placeholder="Lý do rút" aria-label="Lý do rút" maxlength="300" required><button name="action" value="withdraw">Xác nhận rút</button></form></details>{% endif %}
+{% else %}<p>Đã rút {{ h.event.evidence_id }} · {{ h.event.reason }}</p>{% endif %}{% endwith %}</article>{% endfor %}
+</section><details><summary>Làm lại cả hai bài thử</summary><form method="post">{% csrf_token %}<button name="action" value="reset">Xóa phiên demo và bắt đầu lại</button></form></details></div>
+{% endblock %}

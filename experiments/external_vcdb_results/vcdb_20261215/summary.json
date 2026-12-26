@@ -1,0 +1,131 @@
+{
+  "dataset": "VCDB joined (không gồm ~5.000 bản ghi web skimmer lặp, theo NOTE.txt của VCDB)",
+  "vcdb_commit": "2c5d47e91c646725835bc9f7bec5b810627561ad",
+  "data_sha256": "e8a3c7d33adc8db4c0ddd7d36ab6d1045a3f6e49a99f1f475fb40160afbde5ef",
+  "records": 11158,
+  "vcdb_labels": {
+    "Confirmed": 11049,
+    "Suspected": 101,
+    "Near miss": 8
+  },
+  "disclosure": {
+    "Yes": 8046,
+    "Potentially": 2093,
+    "None": 710,
+    "Unknown": 224,
+    "No": 85
+  },
+  "main": {
+    "M0": {
+      "labels": {
+        "critical_incident": 8046,
+        "near_miss": 1939,
+        "insufficient_information": 1173
+      },
+      "near_miss_tp": 3,
+      "near_miss_fp": 1936,
+      "near_miss_fn": 5,
+      "near_miss_precision": 0.0015,
+      "decided": 9985,
+      "coverage": 0.8949,
+      "near_miss_on_potentially": 1918
+    },
+    "M1": {
+      "labels": {
+        "critical_incident": 8046,
+        "insufficient_information": 3091,
+        "near_miss": 21
+      },
+      "near_miss_tp": 3,
+      "near_miss_fp": 18,
+      "near_miss_fn": 5,
+      "near_miss_precision": 0.1429,
+      "decided": 8067,
+      "coverage": 0.723,
+      "near_miss_on_potentially": 0
+    },
+    "changed": 1918
+  },
+  "sensitivity_potentially_as_unknown": {
+    "M0": {
+      "labels": {
+        "critical_incident": 8046,
+        "insufficient_information": 3091,
+        "near_miss": 21
+      },
+      "near_miss_tp": 3,
+      "near_miss_fp": 18,
+      "near_miss_fn": 5,
+      "near_miss_precision": 0.1429,
+      "decided": 8067,
+      "coverage": 0.723,
+      "near_miss_on_potentially": 0
+    },
+    "M1": {
+      "labels": {
+        "critical_incident": 8046,
+        "insufficient_information": 3091,
+        "near_miss": 21
+      },
+      "near_miss_tp": 3,
+      "near_miss_fp": 18,
+      "near_miss_fn": 5,
+      "near_miss_precision": 0.1429,
+      "decided": 8067,
+      "coverage": 0.723,
+      "near_miss_on_potentially": 0
+    },
+    "changed": 0
+  },
+  "near_miss_records": [
+    {
+      "incident_id": "5af2b3d0-d95a-11e9-baf3-31037743ca61",
+      "disclosure": "No",
+      "M0": "near_miss",
+      "M1": "near_miss"
+    },
+    {
+      "incident_id": "81A80A64-3F93-42C9-8178-BD72F648F164",
+      "disclosure": "No",
+      "M0": "near_miss",
+      "M1": "near_miss"
+    },
+    {
+      "incident_id": "6B292615-E19E-4D11-9A41-42BDD861489C",
+      "disclosure": null,
+      "M0": "insufficient_information",
+      "M1": "insufficient_information"
+    },
+    {
+      "incident_id": "ADA9CE28-42D7-4AA3-90AA-8AECA9AF66A1",
+      "disclosure": "Yes",
+      "M0": "critical_incident",
+      "M1": "critical_incident"
+    },
+    {
+      "incident_id": "ad9a4f90-89b4-11e8-9447-19cb9b621008",
+      "disclosure": "Unknown",
+      "M0": "insufficient_information",
+      "M1": "insufficient_information"
+    },
+    {
+      "incident_id": "9382FA66-B788-46AB-9E7F-666069DC9DAE",
+      "disclosure": "No",
+      "M0": "insufficient_information",
+      "M1": "insufficient_information"
+    },
+    {
+      "incident_id": "AA6C4CD6-DC5C-49BA-B869-2C962D704DAE",
+      "disclosure": "Yes",
+      "M0": "critical_incident",
+      "M1": "critical_incident"
+    },
+    {
+      "incident_id": "b947dd80-80ff-11e7-8520-b5d4bef506ca",
+      "disclosure": "No",
+      "M0": "near_miss",
+      "M1": "near_miss"
+    }
+  ],
+  "note": "Nhãn VERIS \"Confirmed\" nghĩa là sự cố an ninh đã xác nhận, không đồng nhất với \"tác động đáng kể\" của Ebert Table 1; chỉ số chỉ mang tính tham khảo ngoài."
+}

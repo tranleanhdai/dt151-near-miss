@@ -1,0 +1,32 @@
+{
+  "status": "passed",
+  "rows_compared": 1800,
+  "seed_variant_runs": 6,
+  "compared_fields": [
+    "seed",
+    "variant",
+    "event_id",
+    "input_completeness",
+    "field_validity",
+    "expected_valid",
+    "accepted",
+    "system_error",
+    "validation_rejected",
+    "accepted_completeness",
+    "feedback_state",
+    "lookup_success",
+    "category_match",
+    "category",
+    "status"
+  ],
+  "excluded_non_deterministic_fields": [
+    "created_at",
+    "feedback_at",
+    "feedback_seconds",
+    "submit_ms",
+    "runtime",
+    "tokens",
+    "UUIDs"
+  ],
+  "interpretation": "Same functional outputs in independent fresh SQLite runs; timing is not expected byte-identical."
+}

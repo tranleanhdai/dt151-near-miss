@@ -1,0 +1,53 @@
+{
+  "imported_at_utc": "2026-10-26T05:24:18.513138+00:00",
+  "records": [
+    {
+      "record_id": "bib147",
+      "pages": 20,
+      "sha256": "0d5a48bad93f56f9b4da20fad9b224b79d9f61701f87841957b480e9972959f3",
+      "input": "literature/incoming/A review of medical error reporting system design considerations and a proposed cross-level systems research framework — Holden & Karsh.pdf",
+      "source_url_status": "unknown",
+      "coding_status": "pending"
+    },
+    {
+      "record_id": "bib174",
+      "pages": 7,
+      "sha256": "a345978fc962f1efbc7152dcc5334e59ec05e0d7ce75af13388d71d3b8379b58",
+      "input": "literature/incoming/Critical incident reporting and learning — Mahajan.pdf",
+      "source_url_status": "unknown",
+      "coding_status": "pending"
+    },
+    {
+      "record_id": "bib113",
+      "pages": 12,
+      "sha256": "5332faf17d6fd32e2962c472c56af59aebfdf5f40c601e042ae3e1ca4b66d470",
+      "input": "literature/incoming/intqhc_IncidentreportingsystemsSystematicreview.pdf",
+      "source_url_status": "unknown",
+      "coding_status": "pending"
+    },
+    {
+      "record_id": "bib118",
+      "pages": 13,
+      "sha256": "5e2ec77d74837e985cdc0edde320fcc0c8945231f8d3a40d3f482e6050af77bd",
+      "input": "literature/incoming/bib118_candidate.pdf",
+      "source_url_status": "recorded",
+      "coding_status": "pending"
+    },
+    {
+      "record_id": "bib169",
+      "pages": 87,
+      "sha256": "0a06bb2f429170f9b97cb22bbcea2e46df78e24558122f5b742942501bc53325",
+      "input": "literature/incoming/bib169_candidate.pdf",
+      "source_url_status": "recorded",
+      "coding_status": "pending"
+    },
+    {
+      "record_id": "bib130",
+      "pages": 43,
+      "sha256": "b33ba0dbf45925f85e5aefaa3bccb9ab649337591d6fa47c28102eab6067e907",
+      "input": "literature/incoming/Barriers to Incident Reporting_Accepted_Version_for_UoN_rep.pdf",
+      "source_url_status": "recorded",
+      "coding_status": "pending"
+    }
+  ]
+}

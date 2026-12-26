@@ -1,0 +1,5 @@
+metric,mean_B_minus_A,ci_low,ci_high,unit
+completeness,0.0,0.0,0.0,three paired technical seeds; descriptive only
+runtime_seconds,7.084307233333675,6.1734442586778355,7.995170207989514,three paired technical seeds; descriptive only
+cpu_seconds,6.734375,5.7052376113632,7.7635123886368,three paired technical seeds; descriptive only
+peak_python_mib,1.542327880859375,-1.6801984273181367,4.764854189036887,three paired technical seeds; descriptive only

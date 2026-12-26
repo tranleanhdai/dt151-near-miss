@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block content %}<section class="narrow"><p class="eyebrow">THEO DÕI BÁO CÁO B</p><h1>Một mã riêng.<br>Một cuộc trao đổi.</h1><p>Nhập mã đã nhận khi gửi báo cáo. Mã không được đưa lên địa chỉ trang.</p><form method="post" class="card">{% csrf_token %}{{ form.as_p }}<button class="button">Tra cứu phản hồi →</button></form></section>{% endblock %}

@@ -1,0 +1,1 @@
+Reproducibility passed: 1800 rows across six paired seed/variant runs.

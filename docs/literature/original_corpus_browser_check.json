@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "rows": 95,
+  "checks": [
+    "all_rows",
+    "source_filter",
+    "comparison_filter",
+    "no_matches",
+    "reset",
+    "no_page_errors"
+  ],
+  "browser": "installed Edge headless"
+}

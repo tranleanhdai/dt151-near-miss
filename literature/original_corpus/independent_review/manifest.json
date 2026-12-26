@@ -1,0 +1,13 @@
+{
+  "documents": 13,
+  "themes": 14,
+  "cells_per_reviewer": 182,
+  "completed_reviews": 0,
+  "prior_cell_labels_included": false,
+  "hashes": {
+    "blank_reviewer_A.csv": "0ea7b4ea5bf016c427be5bbe7e82db2414c8a741ac1baa997fd4b7d9889d459b",
+    "blank_reviewer_B.csv": "0ea7b4ea5bf016c427be5bbe7e82db2414c8a741ac1baa997fd4b7d9889d459b",
+    "codebook.md": "62d8d254b6a36aeaa3fa0221c6d526d11e16f634f4d72c37deb531f2ac7734b6",
+    "sources.csv": "9c54ed3e35eb19d48033596131204f765c2dd76581dae8f59962010c89edb1a2"
+  }
+}

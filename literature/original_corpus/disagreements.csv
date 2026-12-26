@@ -1,0 +1,39 @@
+﻿record_id,theme,published,evidence_status,comparison
+bib83,Case-focused,1,needs_more_evidence,published_not_yet_recovered
+bib83,System orientation,0,supported,additional_support
+bib95,Confidentiality,0,supported,additional_support
+bib95,Ease of use,0,supported,additional_support
+bib95,Integration,0,supported,additional_support
+bib165,Case-focused,0,supported,additional_support
+bib165,Confidentiality,0,supported,additional_support
+bib165,Ease of use,0,supported,additional_support
+bib165,Shared ownership and accountability,0,supported,additional_support
+bib165,Standardization,0,supported,additional_support
+bib173,Feedback,0,supported,additional_support
+bib173,Integration,0,supported,additional_support
+bib173,Speed and adaptivity,0,supported,additional_support
+bib94,Integration,0,supported,additional_support
+bib94,Speed and adaptivity,0,supported,additional_support
+bib94,System orientation,0,supported,additional_support
+bib94,Voluntariness,0,supported,additional_support
+bib92,Case-focused,1,unassessed,published_not_yet_recovered
+bib92,Integration,0,supported,additional_support
+bib92,System orientation,0,supported,additional_support
+bib84,Feedback,0,supported,additional_support
+bib84,Integration,0,supported,additional_support
+bib84,Management support,0,supported,additional_support
+bib84,System orientation,0,supported,additional_support
+bib175,Confidentiality,0,supported,additional_support
+bib175,Ease of use,0,supported,additional_support
+bib175,Feedback,0,supported,additional_support
+bib175,Integration,0,supported,additional_support
+bib175,Shared ownership and accountability,0,supported,additional_support
+bib175,Standardization,0,supported,additional_support
+bib178,Confidentiality,0,supported,additional_support
+bib178,Feedback,0,supported,additional_support
+bib178,Impunity,1,unassessed,published_not_yet_recovered
+bib178,Integration,0,supported,additional_support
+bib178,Shared ownership and accountability,0,supported,additional_support
+bib26,Confidentiality,0,supported,additional_support
+bib26,Feedback,0,supported,additional_support
+bib82,System orientation,0,supported,additional_support

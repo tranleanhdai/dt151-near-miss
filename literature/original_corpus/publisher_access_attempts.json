@@ -1,0 +1,403 @@
+{
+  "checked_at_utc": "2026-10-18T03:26:11.865217+00:00",
+  "records": [
+    {
+      "record_id": "bib22",
+      "status": "attempted",
+      "attempts": [
+        {
+          "url": "https://doi.org/10.1016/j.siny.2004.09.012",
+          "outcome": "landing_page_requires_fulltext_check",
+          "final_url": "https://linkinghub.elsevier.com/retrieve/pii/S1744165X04000654",
+          "http_status": 200,
+          "bytes_read": 2599,
+          "title": "Redirecting",
+          "pdf_links": []
+        }
+      ]
+    },
+    {
+      "record_id": "bib127",
+      "status": "attempted",
+      "attempts": [
+        {
+          "url": "https://doi.org/10.1016/j.bpa.2020.04.013",
+          "outcome": "landing_page_requires_fulltext_check",
+          "final_url": "https://linkinghub.elsevier.com/retrieve/pii/S1521689620300318",
+          "http_status": 200,
+          "bytes_read": 2700,
+          "title": "Redirecting",
+          "pdf_links": []
+        }
+      ]
+    },
+    {
+      "record_id": "bib129",
+      "status": "attempted",
+      "attempts": [
+        {
+          "url": "https://doi.org/10.4103/aihb.aihb_80_20",
+          "outcome": "landing_page_requires_fulltext_check",
+          "final_url": "https://www.ovid.com/jnls/adhb/fulltext/10.4103/aihb.aihb_80_20~barriers-and-facilities-in-reporting-medical-errors-a",
+          "http_status": 200,
+          "bytes_read": 393339,
+          "title": "Barriers and Facilities in Reporting Medical... : Advances in Human Biology",
+          "pdf_links": []
+        }
+      ]
+    },
+    {
+      "record_id": "bib163",
+      "status": "attempted",
+      "attempts": [
+        {
+          "url": "https://doi.org/10.1093/ijpp/riab030",
+          "outcome": "access_failed",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    {
+      "record_id": "bib83",
+      "status": "already_retrieved",
+      "attempts": []
+    },
+    {
+      "record_id": "bib95",
+      "status": "already_retrieved",
+      "attempts": []
+    },
+    {
+      "record_id": "bib33",
+      "status": "no_resolved_public_url",
+      "attempts": []
+    },
+    {
+      "record_id": "bib169",
+      "status": "no_resolved_public_url",
+      "attempts": []
+    },
+    {
+      "record_id": "bib113",
+      "status": "attempted",
+      "attempts": [
+        {
+          "url": "https://academic.oup.com/intqhc/article-pdf/28/1/2/17487720/mzv100.pdf",
+          "outcome": "access_failed",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://doi.org/10.1093/intqhc/mzv100",
+          "outcome": "access_failed",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    {
+      "record_id": "bib93",
+      "status": "no_resolved_public_url",
+      "attempts": []
+    },
+    {
+      "record_id": "bib23",
+      "status": "already_retrieved",
+      "attempts": []
+    },
+    {
+      "record_id": "bib165",
+      "status": "already_retrieved",
+      "attempts": []
+    },
+    {
+      "record_id": "bib170",
+      "status": "attempted",
+      "attempts": [
+        {
+          "url": "https://doi.org/10.1111/j.1756-5391.2011.01119.x",
+          "outcome": "access_failed",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    {
+      "record_id": "bib171",
+      "status": "attempted",
+      "attempts": [
+        {
+          "url": "https://cdr.lib.unc.edu/downloads/1n79hd72m",
+          "outcome": "access_failed",
+          "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1006)>"
+        },
+        {
+          "url": "https://doi.org/10.1038/nrclinonc.2015.222",
+          "outcome": "landing_page_requires_fulltext_check",
+          "final_url": "https://www.nature.com/articles/nrclinonc.2015.222",
+          "http_status": 200,
+          "bytes_read": 3038,
+          "title": "Client Challenge",
+          "pdf_links": []
+        }
+      ]
+    },
+    {
+      "record_id": "bib172",
+      "status": "attempted",
+      "attempts": [
+        {
+          "url": "https://doi.org/10.1016/s0001-2092(06)60772-2",
+          "outcome": "access_failed",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    {
+      "record_id": "bib107",
+      "status": "attempted",
+      "attempts": [
+        {
+          "url": "https://doi.org/10.1097/PTS.0000000000000690",
+          "outcome": "access_failed",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://doi.org/10.1097/pts.0000000000000690",
+          "outcome": "access_failed",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    {
+      "record_id": "bib173",
+      "status": "already_retrieved",
+      "attempts": []
+    },
+    {
+      "record_id": "bib130",
+      "status": "attempted",
+      "attempts": [
+        {
+          "url": "https://doi.org/10.1177/0193945921999449",
+          "outcome": "access_failed",
+          "error": "<urlopen error _ssl.c:989: The handshake operation timed out>"
+        }
+      ]
+    },
+    {
+      "record_id": "bib94",
+      "status": "already_retrieved",
+      "attempts": []
+    },
+    {
+      "record_id": "bib146",
+      "status": "attempted",
+      "attempts": [
+        {
+          "url": "https://doi.org/10.1016/j.ccm.2015.05.005",
+          "outcome": "landing_page_requires_fulltext_check",
+          "final_url": "https://linkinghub.elsevier.com/retrieve/pii/S0272523115000660",
+          "http_status": 200,
+          "bytes_read": 2710,
+          "title": "Redirecting",
+          "pdf_links": []
+        }
+      ]
+    },
+    {
+      "record_id": "bib147",
+      "status": "attempted",
+      "attempts": [
+        {
+          "url": "https://doi.org/10.1518/001872007X312487",
+          "outcome": "access_failed",
+          "error": "<urlopen error _ssl.c:989: The handshake operation timed out>"
+        },
+        {
+          "url": "https://doi.org/10.1518/001872007x312487",
+          "outcome": "access_failed",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    {
+      "record_id": "bib92",
+      "status": "already_retrieved",
+      "attempts": []
+    },
+    {
+      "record_id": "bib36",
+      "status": "no_resolved_public_url",
+      "attempts": []
+    },
+    {
+      "record_id": "bib84",
+      "status": "already_retrieved",
+      "attempts": []
+    },
+    {
+      "record_id": "bib118",
+      "status": "attempted",
+      "attempts": [
+        {
+          "url": "http://openurl.ingenta.com/content?genre=article&issn=0114-5916&volume=32&issue=1&spage=19",
+          "outcome": "access_failed",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://doi.org/10.2165/00002018-200932010-00002",
+          "outcome": "landing_page_requires_fulltext_check",
+          "final_url": "https://link.springer.com/10.2165/00002018-200932010-00002",
+          "http_status": 200,
+          "bytes_read": 3038,
+          "title": "Client Challenge",
+          "pdf_links": []
+        }
+      ]
+    },
+    {
+      "record_id": "bib81",
+      "status": "attempted",
+      "attempts": [
+        {
+          "url": "https://qualitysafety.bmj.com/content/qhc/25/2/71.full.pdf",
+          "outcome": "access_failed",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://doi.org/10.1136/bmjqs-2015-004732",
+          "outcome": "access_failed",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    {
+      "record_id": "bib174",
+      "status": "attempted",
+      "attempts": [
+        {
+          "url": "http://bja.oxfordjournals.org/cgi/content/full/105/1/69",
+          "outcome": "access_failed",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "http://bja.oxfordjournals.org/cgi/content/abstract/105/1/69",
+          "outcome": "access_failed",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    {
+      "record_id": "bib164",
+      "status": "attempted",
+      "attempts": [
+        {
+          "url": "https://doi.org/10.1136/bmjqs-2015-004405",
+          "outcome": "access_failed",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    {
+      "record_id": "bib175",
+      "status": "attempted",
+      "attempts": [
+        {
+          "url": "https://doi.org/10.20473/jaki.v9i2.2021.210-217",
+          "outcome": "landing_page_requires_fulltext_check",
+          "final_url": "https://e-journal.unair.ac.id/JAKI/article/view/26962",
+          "http_status": 200,
+          "bytes_read": 74788,
+          "title": "  BARRIERS TO REPORTING PATIENT SAFETY INCIDENT IN HEALTHCARE WORKERS: INTEGRATIVE LITERATURE REVIEW  | Indonesian Journal of Health Administration (Jurnal Administrasi Kesehatan Indonesia)  ",
+          "pdf_links": [
+            "https://e-journal.unair.ac.id/JAKI/article/download/26962/16334"
+          ]
+        }
+      ]
+    },
+    {
+      "record_id": "bib102",
+      "status": "no_resolved_public_url",
+      "attempts": []
+    },
+    {
+      "record_id": "bib176",
+      "status": "attempted",
+      "attempts": [
+        {
+          "url": "https://doi.org/10.1016/S0140-6736(04)15843-1",
+          "outcome": "landing_page_requires_fulltext_check",
+          "final_url": "https://linkinghub.elsevier.com/retrieve/pii/S0140673604158431",
+          "http_status": 200,
+          "bytes_read": 2610,
+          "title": "Redirecting",
+          "pdf_links": []
+        },
+        {
+          "url": "https://doi.org/10.1016/s0140-6736(04)15843-1",
+          "outcome": "landing_page_requires_fulltext_check",
+          "final_url": "https://linkinghub.elsevier.com/retrieve/pii/S0140673604158431",
+          "http_status": 200,
+          "bytes_read": 2610,
+          "title": "Redirecting",
+          "pdf_links": []
+        }
+      ]
+    },
+    {
+      "record_id": "bib177",
+      "status": "attempted",
+      "attempts": [
+        {
+          "url": "https://doi.org/10.1108/09526860810880180",
+          "outcome": "access_failed",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    {
+      "record_id": "bib178",
+      "status": "already_retrieved",
+      "attempts": []
+    },
+    {
+      "record_id": "bib108",
+      "status": "attempted",
+      "attempts": [
+        {
+          "url": "http://qhc.bmjjournals.com/cgi/content/abstract/17/6/400",
+          "outcome": "access_failed",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "http://qhc.bmjjournals.com/cgi/content/full/17/6/400",
+          "outcome": "access_failed",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    {
+      "record_id": "bib26",
+      "status": "already_retrieved",
+      "attempts": []
+    },
+    {
+      "record_id": "bib82",
+      "status": "already_retrieved",
+      "attempts": []
+    },
+    {
+      "record_id": "bib117",
+      "status": "attempted",
+      "attempts": [
+        {
+          "url": "https://doi.org/10.1016/j.ijnurstu.2016.08.019",
+          "outcome": "landing_page_requires_fulltext_check",
+          "final_url": "https://linkinghub.elsevier.com/retrieve/pii/S0020748916301456",
+          "http_status": 200,
+          "bytes_read": 2725,
+          "title": "Redirecting",
+          "pdf_links": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="850" viewBox="0 0 1600 850">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8fbfd"/><stop offset="1" stop-color="#eaf3f7"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#12324a" flood-opacity=".12"/>
+    </filter>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 Z" fill="#168b98"/>
+    </marker>
+    <style>
+      .title{font:700 42px Arial,sans-serif;fill:#102f4b}.sub{font:400 22px Arial,sans-serif;fill:#567083}
+      .head{font:700 27px Arial,sans-serif;fill:#102f4b}.body{font:400 20px Arial,sans-serif;fill:#38566b}
+      .num{font:700 22px Arial,sans-serif;fill:#fff}.lane{font:700 20px Arial,sans-serif;letter-spacing:2px;fill:#168b98}
+      .arrow{fill:none;stroke:#168b98;stroke-width:6;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect width="1600" height="850" rx="34" fill="url(#bg)"/>
+  <text x="800" y="72" text-anchor="middle" class="title">QUY TRÌNH BÁO CÁO VÀ PHẢN HỒI NEAR-MISS</text>
+  <text x="800" y="108" text-anchor="middle" class="sub">Người gửi không cần tài khoản • Người xử lý cần đăng nhập và có quyền</text>
+
+  <text x="95" y="180" class="lane">NGƯỜI GỬI</text>
+  <text x="635" y="180" class="lane">HỆ THỐNG</text>
+  <text x="1170" y="180" class="lane">NGƯỜI XỬ LÝ</text>
+
+  <g filter="url(#shadow)">
+    <rect x="70" y="220" width="330" height="190" rx="26" fill="#fff" stroke="#c8dce7" stroke-width="2"/>
+    <circle cx="120" cy="270" r="25" fill="#168b98"/><text x="120" y="278" text-anchor="middle" class="num">1</text>
+    <text x="160" y="280" class="head">Gửi báo cáo</text>
+    <text x="105" y="330" class="body">Mô tả nguy cơ, chọn nhóm</text>
+    <text x="105" y="362" class="body">và mức độ ưu tiên</text>
+
+    <rect x="480" y="220" width="330" height="190" rx="26" fill="#fff" stroke="#c8dce7" stroke-width="2"/>
+    <circle cx="530" cy="270" r="25" fill="#168b98"/><text x="530" y="278" text-anchor="middle" class="num">2</text>
+    <text x="570" y="280" class="head">Tiếp nhận</text>
+    <text x="515" y="330" class="body">Kiểm tra dữ liệu, lưu báo cáo</text>
+    <text x="515" y="362" class="body">và cấp mã tra cứu riêng</text>
+
+    <rect x="890" y="220" width="330" height="190" rx="26" fill="#fff" stroke="#c8dce7" stroke-width="2"/>
+    <circle cx="940" cy="270" r="25" fill="#168b98"/><text x="940" y="278" text-anchor="middle" class="num">3</text>
+    <text x="980" y="280" class="head">Xem xét</text>
+    <text x="925" y="330" class="body">Phân loại, xác minh và</text>
+    <text x="925" y="362" class="body">đề xuất hành động xử lý</text>
+
+    <rect x="1200" y="500" width="330" height="190" rx="26" fill="#fff" stroke="#c8dce7" stroke-width="2"/>
+    <circle cx="1250" cy="550" r="25" fill="#168b98"/><text x="1250" y="558" text-anchor="middle" class="num">4</text>
+    <text x="1290" y="560" class="head">Cập nhật</text>
+    <text x="1235" y="610" class="body">Ghi trạng thái, hành động</text>
+    <text x="1235" y="642" class="body">và phản hồi được phép xem</text>
+
+    <rect x="635" y="500" width="330" height="190" rx="26" fill="#103552" stroke="#103552" stroke-width="2"/>
+    <circle cx="685" cy="550" r="25" fill="#1aa3ae"/><text x="685" y="558" text-anchor="middle" class="num">5</text>
+    <text x="725" y="560" style="font:700 27px Arial,sans-serif;fill:#fff">Tra cứu phản hồi</text>
+    <text x="670" y="610" style="font:400 20px Arial,sans-serif;fill:#d9edf2">Dùng mã riêng để xem trạng thái</text>
+    <text x="670" y="642" style="font:400 20px Arial,sans-serif;fill:#d9edf2">mà không cần tài khoản</text>
+  </g>
+
+  <path d="M405 315 H465" class="arrow"/>
+  <path d="M815 315 H875" class="arrow"/>
+  <path d="M1225 315 C1430 315 1450 405 1390 485" class="arrow"/>
+  <path d="M1190 595 H985" class="arrow"/>
+  <path d="M630 595 C405 595 250 535 235 430" class="arrow"/>
+
+  <rect x="175" y="750" width="1250" height="52" rx="26" fill="#dcecf1"/>
+  <text x="800" y="783" text-anchor="middle" class="body">Ứng dụng quản lý quy trình; việc xác minh và khắc phục vẫn do người có chuyên môn thực hiện.</text>
+</svg>

@@ -1,0 +1,170 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "check": "hash:upgrade_20261129_v1:experiments/near_miss_upgrade/decision.py",
+      "passed": true
+    },
+    {
+      "check": "hash:upgrade_20261129_v1:experiments/near_miss_upgrade/benchmark.py",
+      "passed": true
+    },
+    {
+      "check": "hash:upgrade_20261129_v1:experiments/paper_alignment/scenarios.py",
+      "passed": true
+    },
+    {
+      "check": "hash:upgrade_20261129_v1:scripts/run_near_miss_upgrade.py",
+      "passed": true
+    },
+    {
+      "check": "hash:upgrade_20261129_v1:experiments/configs/near_miss_upgrade_protocol.json",
+      "passed": true
+    },
+    {
+      "check": "hash:upgrade_20261129_v1:experiments/near_miss_upgrade_results/upgrade_20261129_v1/cases.json",
+      "passed": true
+    },
+    {
+      "check": "hash:upgrade_20261129_v1:experiments/near_miss_upgrade_results/upgrade_20261129_v1/example.json",
+      "passed": true
+    },
+    {
+      "check": "hash:upgrade_20261129_v1:experiments/near_miss_upgrade_results/upgrade_20261129_v1/predictions.json",
+      "passed": true
+    },
+    {
+      "check": "hash:upgrade_20261129_v1:experiments/near_miss_upgrade_results/upgrade_20261129_v1/protocol.json",
+      "passed": true
+    },
+    {
+      "check": "hash:upgrade_20261129_v1:experiments/near_miss_upgrade_results/upgrade_20261129_v1/report.md",
+      "passed": true
+    },
+    {
+      "check": "hash:upgrade_20261129_v1:experiments/near_miss_upgrade_results/upgrade_20261129_v1/summary.json",
+      "passed": true
+    },
+    {
+      "check": "hash:upgrade_20261129_repeat:experiments/near_miss_upgrade/decision.py",
+      "passed": true
+    },
+    {
+      "check": "hash:upgrade_20261129_repeat:experiments/near_miss_upgrade/benchmark.py",
+      "passed": true
+    },
+    {
+      "check": "hash:upgrade_20261129_repeat:experiments/paper_alignment/scenarios.py",
+      "passed": true
+    },
+    {
+      "check": "hash:upgrade_20261129_repeat:scripts/run_near_miss_upgrade.py",
+      "passed": true
+    },
+    {
+      "check": "hash:upgrade_20261129_repeat:experiments/configs/near_miss_upgrade_protocol.json",
+      "passed": true
+    },
+    {
+      "check": "hash:upgrade_20261129_repeat:experiments/near_miss_upgrade_results/upgrade_20261129_repeat/cases.json",
+      "passed": true
+    },
+    {
+      "check": "hash:upgrade_20261129_repeat:experiments/near_miss_upgrade_results/upgrade_20261129_repeat/example.json",
+      "passed": true
+    },
+    {
+      "check": "hash:upgrade_20261129_repeat:experiments/near_miss_upgrade_results/upgrade_20261129_repeat/predictions.json",
+      "passed": true
+    },
+    {
+      "check": "hash:upgrade_20261129_repeat:experiments/near_miss_upgrade_results/upgrade_20261129_repeat/protocol.json",
+      "passed": true
+    },
+    {
+      "check": "hash:upgrade_20261129_repeat:experiments/near_miss_upgrade_results/upgrade_20261129_repeat/report.md",
+      "passed": true
+    },
+    {
+      "check": "hash:upgrade_20261129_repeat:experiments/near_miss_upgrade_results/upgrade_20261129_repeat/summary.json",
+      "passed": true
+    },
+    {
+      "check": "repeatable:cases.json",
+      "passed": true
+    },
+    {
+      "check": "repeatable:predictions.json",
+      "passed": true
+    },
+    {
+      "check": "repeatable:summary.json",
+      "passed": true
+    },
+    {
+      "check": "repeatable:report.md",
+      "passed": true
+    },
+    {
+      "check": "repeatable:protocol.json",
+      "passed": true
+    },
+    {
+      "check": "all_27_supported_cases_preserve_baseline",
+      "passed": true
+    },
+    {
+      "check": "756_predictions_unique",
+      "passed": true
+    },
+    {
+      "check": "empty_human_form:reviewer_form.json",
+      "passed": true
+    },
+    {
+      "check": "empty_human_form:participant_response_template.json",
+      "passed": true
+    },
+    {
+      "check": "link:README.md:workflow/README.md",
+      "passed": true
+    },
+    {
+      "check": "link:README.md:demo/BAT_DAU_O_DAY.md",
+      "passed": true
+    },
+    {
+      "check": "link:README.md:../paper_analysis.md",
+      "passed": true
+    },
+    {
+      "check": "link:README.md:../paper_pdf_review.md",
+      "passed": true
+    },
+    {
+      "check": "link:README.md:decision_guide.md",
+      "passed": true
+    },
+    {
+      "check": "link:README.md:../../experiments/near_miss_upgrade_results/upgrade_20261129_v1/report.md",
+      "passed": true
+    },
+    {
+      "check": "link:README.md:human_study_protocol.md",
+      "passed": true
+    },
+    {
+      "check": "link:README.md:participant_cases.md",
+      "passed": true
+    },
+    {
+      "check": "link:README.md:reviewer_form.json",
+      "passed": true
+    },
+    {
+      "check": "link:README.md:presentation.md",
+      "passed": true
+    }
+  ],
+  "scope": "Artifact integrity and reproducibility only; no human outcomes verified"
+}

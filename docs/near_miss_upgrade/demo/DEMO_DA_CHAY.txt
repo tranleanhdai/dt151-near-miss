@@ -1,0 +1,143 @@
+DT151 | DEMO CAI TIEN NHAN DIEN NEAR-MISS
+Tất cả tình huống và căn cứ dưới đây là giả định diễn tập. Hai hàm phân loại chạy thật.
+
+============================================================================
+BUOC 1/6 | Lời khai chưa được xác minh
+
+Người gửi nghĩ đã hủy bảng lương trước khi gửi ra ngoài. Giá trị nhập là chưa có tác động, nhưng chưa có xác minh.
+
+Đối tượng: event
+Tác động đáng kể đã xảy ra: Không
+Có khả năng tác động đáng kể: Có
+  observation_focus: Có căn cứ theo khai báo
+    Diễn tập: một lần gửi bảng lương giả lập tới người không được phép.
+  significant_impact_occurred: Chưa xác minh
+    Người gửi nói đã hủy nhưng chưa kiểm tra log cổng gửi.
+  significant_impact_possible: Có căn cứ theo khai báo
+    Theo tiêu chí diễn tập, tiết lộ bảng lương nhạy cảm là tác động đáng kể.
+
+BAN CU : SUYT GAY HAU QUA (near_miss)
+BAN MOI: CHUA DU THONG TIN (insufficient_information)
+Lý do: Chưa xác nhận được tình trạng tác động thực tế.
+Cần hỏi thêm: Tác động bất lợi đáng kể đã xảy ra chưa? Nêu phạm vi và thời gian kiểm tra; không có log không có nghĩa là không có tác động.
+
+ĐIỂM CẦN NÓI: Khác biệt nằm ở căn cứ của giá trị False, không ở việc đổi định nghĩa near-miss.
+
+============================================================================
+BUOC 2/6 | Hai nguồn chưa thống nhất
+
+Người phân tích đánh dấu nguồn mâu thuẫn; các giá trị True/False vẫn như bước 1.
+
+Đối tượng: event
+Tác động đáng kể đã xảy ra: Không
+Có khả năng tác động đáng kể: Có
+  observation_focus: Có căn cứ theo khai báo
+    Diễn tập: một lần gửi bảng lương giả lập tới người không được phép.
+  significant_impact_occurred: Nguồn đang mâu thuẫn
+    Diễn tập: ứng dụng báo hủy; cổng ra có dòng truyền chưa đối chiếu được với tài liệu.
+  significant_impact_possible: Có căn cứ theo khai báo
+    Theo tiêu chí diễn tập, tiết lộ bảng lương nhạy cảm là tác động đáng kể.
+
+BAN CU : SUYT GAY HAU QUA (near_miss)
+BAN MOI: CHUA DU THONG TIN (insufficient_information)
+Lý do: Chưa xác nhận được tình trạng tác động thực tế.
+Cần hỏi thêm: Tác động bất lợi đáng kể đã xảy ra chưa? Nêu phạm vi và thời gian kiểm tra; không có log không có nghĩa là không có tác động.
+
+ĐIỂM CẦN NÓI: Chương trình đọc dấu mâu thuẫn do người nhập; không tự đọc log để phát hiện mâu thuẫn.
+
+============================================================================
+BUOC 3/6 | Bổ sung căn cứ: đã chặn trước khi gửi
+
+Sau kiểm tra trong tình huống giả định, xác nhận chưa có tiết lộ. Khả năng gây hậu quả đáng kể vẫn có.
+
+Đối tượng: event
+Tác động đáng kể đã xảy ra: Không
+Có khả năng tác động đáng kể: Có
+  observation_focus: Có căn cứ theo khai báo
+    Diễn tập: một lần gửi bảng lương giả lập tới người không được phép.
+  significant_impact_occurred: Có căn cứ theo khai báo
+    Giả định diễn tập: kiểm tra toàn bộ hàng đợi và cổng gửi xác nhận hủy trước khi truyền; không có bản sao ra ngoài.
+  significant_impact_possible: Có căn cứ theo khai báo
+    Theo tiêu chí diễn tập, tiết lộ bảng lương nhạy cảm là tác động đáng kể.
+
+BAN CU : SUYT GAY HAU QUA (near_miss)
+BAN MOI: SUYT GAY HAU QUA (near_miss)
+Lý do: Có khả năng tác động đáng kể và có căn cứ cho thấy tác động đó chưa xảy ra.
+
+ĐIỂM CẦN NÓI: Bản mới vẫn đưa ra kết luận khi đủ căn cứ; không phải luôn trả chưa đủ thông tin.
+
+============================================================================
+BUOC 4/6 | Nhánh khác: thiệt hại đã xảy ra
+
+Đây là nhánh thay thế bước 3, không phải kết quả của cùng lần kiểm tra. Đã xác nhận tiết lộ đáng kể; tiềm năng còn để trống.
+
+Đối tượng: event
+Tác động đáng kể đã xảy ra: Có
+Có khả năng tác động đáng kể: Chưa biết
+  observation_focus: Có căn cứ theo khai báo
+    Diễn tập: một lần gửi bảng lương giả lập tới người không được phép.
+  significant_impact_occurred: Có căn cứ theo khai báo
+    Nhánh giả định khác: cổng ra và máy nhận xác nhận tài liệu nhạy cảm đã bị chuyển ra ngoài.
+  significant_impact_possible: Chưa xác minh
+    Chưa đánh giá thêm khả năng tiềm tàng.
+
+BAN CU : SU CO CO TAC DONG DANG KE (critical_incident)
+BAN MOI: SU CO CO TAC DONG DANG KE (critical_incident)
+Lý do: Tác động đáng kể đã được khai báo có căn cứ; không cần chờ đánh giá tiềm năng.
+
+ĐIỂM CẦN NÓI: Không gọi là near-miss sau khi tác động đáng kể đã xảy ra. Không chờ dữ kiện tiềm năng để nhận diện sự cố này.
+
+============================================================================
+BUOC 5/6 | Một sự kiện bị chặn chưa chắc là near-miss
+
+Yêu cầu bị chặn trên máy thử không có tài sản quan trọng hay đường gây hậu quả đáng kể.
+
+Đối tượng: event
+Tác động đáng kể đã xảy ra: Không
+Có khả năng tác động đáng kể: Không
+  observation_focus: Có căn cứ theo khai báo
+    Diễn tập khác: yêu cầu không hợp lệ trên máy thử tách mạng.
+  significant_impact_occurred: Có căn cứ theo khai báo
+    Kiểm tra đầy đủ trong diễn tập: chưa có tác động đáng kể.
+  significant_impact_possible: Có căn cứ theo khai báo
+    Máy chỉ chứa dữ liệu mẫu công khai, không kết nối hệ thống khác hoặc dùng lại thông tin đăng nhập; không có đường gây tác động đáng kể theo phạm vi xét.
+
+BAN CU : SU KIEN KHONG CO TAC DONG DANG KE (marginal_incident)
+BAN MOI: SU KIEN KHONG CO TAC DONG DANG KE (marginal_incident)
+Lý do: Có căn cứ cho thấy không có tác động đáng kể thực tế hoặc tiềm tàng trong phạm vi đã xét.
+
+ĐIỂM CẦN NÓI: Phải xét cả bối cảnh và khả năng gây tác động; không đồng nhất mọi lần bị chặn với near-miss.
+
+============================================================================
+BUOC 6/6 | Điểm yếu chưa phải một sự kiện
+
+Review mã phát hiện thiếu kiểm tra quyền. Báo cáo đang mô tả điểm yếu; chưa xét một lần khai thác cụ thể.
+
+Đối tượng: weakness
+Tác động đáng kể đã xảy ra: Chưa biết
+Có khả năng tác động đáng kể: Chưa biết
+  observation_focus: Có căn cứ theo khai báo
+    Review mã diễn tập phát hiện thiếu kiểm tra quyền. Trọng tâm là lỗi kiểm soát, không phải một lần khai thác.
+
+BAN CU : DIEM YEU (vulnerability)
+BAN MOI: DIEM YEU (vulnerability)
+Lý do: Phân loại theo đối tượng chính; các thực thể khác có thể cùng tồn tại.
+
+ĐIỂM CẦN NÓI: Giữ phân biệt đối tượng trong taxonomy; không ép mọi báo cáo thành near-miss.
+
+============================================================================
+KET QUA DA LUU — KIEM CHUNG KY THUAT
+
+27 kịch bản gốc x 7 điều kiện = 189 ca có liên hệ.
+Không phải 189 người hoặc một benchmark độc lập.
+
+Phiên bản                       Kết luận thiếu căn cứ     Tỷ lệ đưa kết luận
+baseline                              72                       84.1%
+guided                                 0                       46.0%
+without_evidence_gate                 63                       79.4%
+without_all_evidence_checks           72                       84.1%
+
+Đánh đổi: yêu cầu xác minh thêm giúp tuân thủ quy tắc căn cứ nhưng giảm số ca kết luận ngay.
+Nhãn mục tiêu do dự án thiết kế. Không diễn giải thành accuracy trên thực tế.
+Chưa có thử nghiệm người thật; không kết luận tăng trust hoặc giảm sự cố.
+

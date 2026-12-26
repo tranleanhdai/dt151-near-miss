@@ -1,0 +1,19 @@
+{
+  "created_at": "2026-12-15T01:40:47.970870+00:00",
+  "source": "experiments/external_vcdb/run.py",
+  "source_sha256": "4e2c702f8c53642142885272d2f037eb65a4dd3ef8d1b0f8055b2555b1327a48",
+  "files": [
+    {
+      "path": "predictions.csv",
+      "sha256": "650d7df7f717c8c1eed78096afc647aa8d85e271073a3547042cabf430027647"
+    },
+    {
+      "path": "summary.json",
+      "sha256": "c506315c2934ee4bbb2f39e746a868a08a8d9f73095bce99664646e6a0476327"
+    },
+    {
+      "path": "report.md",
+      "sha256": "93693e8325eb11e895d6495cf02e3bd7b7a6d6d384f2f3cee7b54bda5cc08466"
+    }
+  ]
+}

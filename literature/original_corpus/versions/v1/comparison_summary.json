@@ -1,0 +1,20 @@
+{
+  "generated_at_utc": "2026-10-18T03:31:24.705991+00:00",
+  "published_documents": 37,
+  "published_themes": 14,
+  "published_links": 209,
+  "fulltexts_retrieved": 12,
+  "documents_with_targeted_evidence": 11,
+  "evidence_links": 105,
+  "themes_with_support": 14,
+  "shared_links": 61,
+  "additional_links": 44,
+  "published_links_on_coded_subset": 63,
+  "published_links_not_yet_recovered": 2,
+  "matching_fraction_of_observed_links": 0.580952380952381,
+  "recovered_fraction_of_published_subset": 0.9682539682539683,
+  "unknown_cells": 413,
+  "accuracy": null,
+  "kappa": null,
+  "limitation": "Single AI, nonblind deductive targeted extraction; unknowns are not negative labels; access-biased subset."
+}

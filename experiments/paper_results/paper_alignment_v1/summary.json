@@ -1,0 +1,282 @@
+{
+  "status": "passed",
+  "started_at": "2026-10-11T16:09:05.030273+00:00",
+  "finished_at": "2026-10-11T16:09:19.600405+00:00",
+  "protocol": {
+    "version": "1.0.0",
+    "source": "https://doi.org/10.1093/cybsec/tyaf019",
+    "status": "Adapted, not reproduction of the literature review",
+    "seeds": [
+      42,
+      123,
+      2026
+    ],
+    "archetypes": 27,
+    "replicas_per_archetype_per_seed": 10,
+    "test_layers": [
+      "Table 1 structured definition checks",
+      "unknown facts and out-of-scope routing",
+      "real application form/lookup/workflow checks for near-miss cases",
+      "acknowledgement/internal/public feedback controls"
+    ],
+    "variants": [
+      "A",
+      "B"
+    ],
+    "feedback_conditions": [
+      "acknowledgement_only",
+      "internal_only",
+      "meaningful_public"
+    ],
+    "delay_seconds": [
+      1800,
+      7200,
+      86400
+    ],
+    "delay_origin": "Author-selected scenario assumptions, not original findings",
+    "routing": "Only curated near_miss cases sent to NearMissReport; other cases retained as scope-review cases in research files. This is not an app-level semantic filter.",
+    "predefined_checks": {
+      "structured_definition_match": "all authored labels",
+      "unknown_is_not_near_miss": true,
+      "all_near_miss_submissions_accepted": true,
+      "A_lookup_unavailable": true,
+      "B_lookup_available": true,
+      "acknowledgement_not_meaningful": true,
+      "internal_feedback_not_public": true,
+      "public_meaningful_coverage": 1
+    },
+    "not_measured": [
+      "human trust",
+      "human usability",
+      "real organizational learning",
+      "actual rate of security incidents",
+      "independent expert classification accuracy"
+    ],
+    "scope_note": "27 archetypes with replicas; neither 810 independent cases nor 810 participants. No inferential significance test."
+  },
+  "protocol_sha256": "66935fb2b6a72b52efc021ccbea574f4ca287ccdf31f4c9bf06457eae93ac6d8",
+  "dataset_manifest": {
+    "generator_version": "1.0.0",
+    "paper_doi": "10.1093/cybsec/tyaf019",
+    "paper_locator": "Table 1; Table 2; Methodology",
+    "created_at": "2026-10-11T16:09:04.452509+00:00",
+    "source_type": "author_created_synthetic",
+    "original_paper_dataset": false,
+    "license": "CC0-1.0 for authored scenarios; referenced taxonomy from CC-BY-4.0 paper",
+    "archetypes": 27,
+    "replicas_per_archetype": 10,
+    "sampling_note": "Balanced coverage chosen by DT151; not paper frequencies or independent participants",
+    "files": [
+      {
+        "path": "data/paper_aligned/scenarios_seed42.json",
+        "sha256": "38c3d8ad94d854664561b3fe06de26669172a4fb754b51518a77847bb88744e8",
+        "seed": 42,
+        "rows": 270,
+        "duplicate_ids": 0,
+        "primary_entity_counts": {
+          "threat_source": 30,
+          "marginal_incident": 30,
+          "critical_incident": 30,
+          "insufficient_information": 30,
+          "vulnerability": 30,
+          "predisposing_condition": 30,
+          "adverse_impact": 30,
+          "threat_actor": 30,
+          "near_miss": 30
+        }
+      },
+      {
+        "path": "data/paper_aligned/scenarios_seed42.csv",
+        "sha256": "e6420b403c66065a3e484f73caeda5351d2e52042110dc9161c6b95112022714",
+        "seed": 42,
+        "rows": 270,
+        "duplicate_ids": 0,
+        "primary_entity_counts": {
+          "threat_source": 30,
+          "marginal_incident": 30,
+          "critical_incident": 30,
+          "insufficient_information": 30,
+          "vulnerability": 30,
+          "predisposing_condition": 30,
+          "adverse_impact": 30,
+          "threat_actor": 30,
+          "near_miss": 30
+        }
+      },
+      {
+        "path": "data/paper_aligned/scenarios_seed123.json",
+        "sha256": "1fddea1ef9b0a2934e518d47ed1896c859d92f25a96b06b3af01ec14e55faa99",
+        "seed": 123,
+        "rows": 270,
+        "duplicate_ids": 0,
+        "primary_entity_counts": {
+          "insufficient_information": 30,
+          "predisposing_condition": 30,
+          "critical_incident": 30,
+          "near_miss": 30,
+          "threat_actor": 30,
+          "marginal_incident": 30,
+          "vulnerability": 30,
+          "adverse_impact": 30,
+          "threat_source": 30
+        }
+      },
+      {
+        "path": "data/paper_aligned/scenarios_seed123.csv",
+        "sha256": "aa14f6c3def19cb9044c17cbfc95737770efb4bafe8610debcdfc17510199b64",
+        "seed": 123,
+        "rows": 270,
+        "duplicate_ids": 0,
+        "primary_entity_counts": {
+          "insufficient_information": 30,
+          "predisposing_condition": 30,
+          "critical_incident": 30,
+          "near_miss": 30,
+          "threat_actor": 30,
+          "marginal_incident": 30,
+          "vulnerability": 30,
+          "adverse_impact": 30,
+          "threat_source": 30
+        }
+      },
+      {
+        "path": "data/paper_aligned/scenarios_seed2026.json",
+        "sha256": "9a158d394c9102a04e0d424f3c1a7afbebb8c2ceafea7e8e69e0c1287f96ea59",
+        "seed": 2026,
+        "rows": 270,
+        "duplicate_ids": 0,
+        "primary_entity_counts": {
+          "predisposing_condition": 30,
+          "insufficient_information": 30,
+          "near_miss": 30,
+          "critical_incident": 30,
+          "vulnerability": 30,
+          "threat_source": 30,
+          "adverse_impact": 30,
+          "threat_actor": 30,
+          "marginal_incident": 30
+        }
+      },
+      {
+        "path": "data/paper_aligned/scenarios_seed2026.csv",
+        "sha256": "1ec3d04e7d74655828dcfa2970ce7613bdd8d38a43fb9dbb0ada091968df94e5",
+        "seed": 2026,
+        "rows": 270,
+        "duplicate_ids": 0,
+        "primary_entity_counts": {
+          "predisposing_condition": 30,
+          "insufficient_information": 30,
+          "near_miss": 30,
+          "critical_incident": 30,
+          "vulnerability": 30,
+          "threat_source": 30,
+          "adverse_impact": 30,
+          "threat_actor": 30,
+          "marginal_incident": 30
+        }
+      }
+    ]
+  },
+  "source_hashes": {
+    "config/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "config/asgi.py": "2494e1f911138b444f8398fbe6a175a433898a3e8f69d037e3c52e684b0daacf",
+    "config/qa_settings.py": "947ba5f6cbaf294177883aefb3af5fbaef8f24d1c3f8d1608aa190ac08347bbc",
+    "config/settings.py": "eb8c4a12be5d0c11d546b0e9fee59539302cd0e5f427819163e3f68f6065afd5",
+    "config/urls.py": "dfd127bcfdb6a276cb827f6ccebecf3e1a71b845a6debad5e9f096a0c6306a23",
+    "config/wsgi.py": "c1ed832c2a0786feb5149ed553edb97a0dec3abf91f510bb5ebedf9214833c53",
+    "reports/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "reports/admin.py": "882aff74c8b4af67b40d02d0abee3cfbbae5ef8ea57984727e5881deb242fd4e",
+    "reports/forms.py": "7f23452a9251f3f38bfd435bcca5e8bbead0b21cc210c95a88bab71968046433",
+    "reports/middleware.py": "7425a7b6a446421f4eaa5ebd58da2df9d05b6667a74e9fa80f00ab91ac0cd562",
+    "reports/migrations/0001_initial.py": "453fd80c64e41af4fb35e20205678b85f889b745edb51498f00dde069d90975f",
+    "reports/migrations/0002_seed_taxonomy.py": "d81a93e9d7f563e43a82431fdb25fb3f2ba2118f55b1cac6fbca5c6d8416cafd",
+    "reports/migrations/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "reports/models.py": "1673a921b4437be70845ed4b175cdc514271820f0291c25228d702b4767435f2",
+    "reports/services.py": "7139e3485f1590eb817a5ac75c8185e4e192987eb2626d75ede4252981e2b792",
+    "reports/taxonomy.py": "a02d10d84a07950a4c3b9f56cbc2d351b9f5affcaa94d71c5f9e8593310a15be",
+    "reports/tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "reports/tests/test_workflow.py": "ad17257948c5011ecab28026723fb740e2c345508ecde819a3c6cf67cc8b8549",
+    "reports/urls.py": "fbcac412fb4ef2867637ca791e3c8e86b904d039f313515668439d655117b1b4",
+    "reports/views.py": "ee0bccb4920608cc50f87eb99a8be367465a7cfbc2e2660dbcb61196b71d8ca5",
+    "dashboard/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "dashboard/urls.py": "cb2d9737869b097ef9f4409526e036261a1a2a9ba30016f11ba54ceca81893b2",
+    "dashboard/views.py": "3c5c4d8752d66f6fdadb2e123573e7cfb5b415c02f8e7fa418b678acf91dc596",
+    "experiments/paper_alignment/scenarios.py": "8ae56196bb221664cc4efc0755e102fdd166b8daea90873a19f695e7c87b3986",
+    "experiments/paper_alignment/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "definition_cases": 810,
+  "distinct_archetypes": 27,
+  "definition_mismatches": 0,
+  "entity_counts": {
+    "threat_source": 90,
+    "marginal_incident": 90,
+    "critical_incident": 90,
+    "insufficient_information": 90,
+    "vulnerability": 90,
+    "predisposing_condition": 90,
+    "adverse_impact": 90,
+    "threat_actor": 90,
+    "near_miss": 90
+  },
+  "scope_review_cases": 720,
+  "application_submissions": 180,
+  "application_check_failures": 0,
+  "groups": [
+    {
+      "variant": "A",
+      "condition": "acknowledgement_only",
+      "reports": 36,
+      "checks_passed": 36,
+      "public_feedback_seen": 0,
+      "response_coverage": null,
+      "time_metric_status": "not_applicable"
+    },
+    {
+      "variant": "A",
+      "condition": "internal_only",
+      "reports": 27,
+      "checks_passed": 27,
+      "public_feedback_seen": 0,
+      "response_coverage": null,
+      "time_metric_status": "not_applicable"
+    },
+    {
+      "variant": "A",
+      "condition": "meaningful_public",
+      "reports": 27,
+      "checks_passed": 27,
+      "public_feedback_seen": 0,
+      "response_coverage": null,
+      "time_metric_status": "not_applicable"
+    },
+    {
+      "variant": "B",
+      "condition": "acknowledgement_only",
+      "reports": 36,
+      "checks_passed": 36,
+      "public_feedback_seen": 0,
+      "response_coverage": 0.0,
+      "time_metric_status": "censored"
+    },
+    {
+      "variant": "B",
+      "condition": "internal_only",
+      "reports": 27,
+      "checks_passed": 27,
+      "public_feedback_seen": 0,
+      "response_coverage": 0.0,
+      "time_metric_status": "censored"
+    },
+    {
+      "variant": "B",
+      "condition": "meaningful_public",
+      "reports": 27,
+      "checks_passed": 27,
+      "public_feedback_seen": 27,
+      "response_coverage": 1.0,
+      "time_metric_status": "observed_scripted"
+    }
+  ],
+  "interpretation": "Definition consistency over authored structured facts, not classification accuracy of natural language; app feedback checks, not original paper experimental results.",
+  "trust_score": null
+}
